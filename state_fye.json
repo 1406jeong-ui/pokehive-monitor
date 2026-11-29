@@ -23,18 +23,6 @@
    }
   }
  },
- "9346289140020": {
-  "title": "Pokemon Trading Card Game: Chaos Rising - Checklane Blister (styles may vary)",
-  "handle": "pokemon-trading-card-game-chaos-rising-checklane-blister-styles-may-vary_fye-000000400471555021",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/GUEST_93683728-7c1a-4ba7-9f5a-5f40cce5c932.webp?v=1790362343",
-  "variants": {
-   "49195840307508": {
-    "title": "Default Title",
-    "available": true,
-    "price": "6.99"
-   }
-  }
- },
  "9334406381876": {
   "title": "Pokémon Trading Card Game: Mega Greninja ex Premium Collection",
   "handle": "pokemon-trading-card-game-mega-greninja-ex-premium-collection_fye-000000196214155923",
@@ -44,6 +32,18 @@
     "title": "Default Title",
     "available": true,
     "price": "39.99"
+   }
+  }
+ },
+ "9346289140020": {
+  "title": "Pokemon Trading Card Game: Chaos Rising - Checklane Blister (styles may vary)",
+  "handle": "pokemon-trading-card-game-chaos-rising-checklane-blister-styles-may-vary_fye-000000400471555021",
+  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/GUEST_93683728-7c1a-4ba7-9f5a-5f40cce5c932.webp?v=1790362343",
+  "variants": {
+   "49195840307508": {
+    "title": "Default Title",
+    "available": true,
+    "price": "6.99"
    }
   }
  },
