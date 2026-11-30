@@ -2287,18 +2287,6 @@
    }
   }
  },
- "9379388162356": {
-  "title": "TUBBZ - One Piece - Monkey D. Luffy - Boxed Edition",
-  "handle": "tubbz-one-piece-monkey-d-luffy-boxed-edition_aec-tubz69179",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4517749-3728958_05cc377c-ae0e-4672-98c9-21b0e8577111.jpg?v=1795970521",
-  "variants": {
-   "49354404659508": {
-    "title": "Default Title",
-    "available": false,
-    "price": "20.49"
-   }
-  }
- },
  "9379388195124": {
   "title": "TUBBZ - One Piece - Nami - Collector's Edition",
   "handle": "tubbz-one-piece-nami-collector-s-edition_aec-tubz69063",
@@ -2344,18 +2332,6 @@
     "title": "Default Title",
     "available": true,
     "price": "9.49"
-   }
-  }
- },
- "9379387605300": {
-  "title": "TUBBZ - One Piece - Roronoa Zoro - Boxed Edition",
-  "handle": "tubbz-one-piece-roronoa-zoro-boxed-edition_aec-tubz69186",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4517750-3728959_d357669d-ddbd-4146-ad08-99fb4f8fafc6.jpg?v=1795970520",
-  "variants": {
-   "49354404102452": {
-    "title": "Default Title",
-    "available": false,
-    "price": "20.49"
    }
   }
  },
@@ -3595,6 +3571,18 @@
     "title": "Default Title",
     "available": true,
     "price": "41.99"
+   }
+  }
+ },
+ "9334133817652": {
+  "title": "One Piece - Ultimate Legends - Tony Tony Chopper 3  Action Figure",
+  "handle": "one-piece-ultimate-legends-tony-tony-chopper-3-action-figure_aec-bndi10341",
+  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4516415-3600907_6f489e40-9292-4d59-9178-dd797832e116.jpg?v=1795712704",
+  "variants": {
+   "49128252277044": {
+    "title": "Default Title",
+    "available": true,
+    "price": "17.99"
    }
   }
  },
