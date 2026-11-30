@@ -2294,7 +2294,7 @@
   "variants": {
    "49354404659508": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "20.49"
    }
   }
@@ -2354,7 +2354,7 @@
   "variants": {
    "49354404102452": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "20.49"
    }
   }
@@ -2389,18 +2389,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4517752-3728961_daf69256-d252-4ba2-bb36-8c32c26c01d2.jpg?v=1795970521",
   "variants": {
    "49354404200756": {
-    "title": "Default Title",
-    "available": true,
-    "price": "20.49"
-   }
-  }
- },
- "9379387474228": {
-  "title": "TUBBZ - One Piece - Nami - Boxed Edition",
-  "handle": "tubbz-one-piece-nami-boxed-edition_aec-tubz69193",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4517751-3728960_646bd768-1ac8-46f1-b9df-da1eb71b1e92.jpg?v=1795970520",
-  "variants": {
-   "49354403971380": {
     "title": "Default Title",
     "available": true,
     "price": "20.49"
