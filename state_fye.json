@@ -386,7 +386,7 @@
   "variants": {
    "49143702880564": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "15.99"
    }
   }
@@ -770,7 +770,7 @@
   "variants": {
    "49143700783412": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "15.99"
    }
   }
@@ -782,7 +782,7 @@
   "variants": {
    "49143698325812": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "25.49"
    }
   }
@@ -2712,7 +2712,7 @@
   "variants": {
    "49246927323444": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "37.49"
    }
   }
@@ -2724,7 +2724,7 @@
   "variants": {
    "49246923325748": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "15.99"
    }
   }
@@ -2736,7 +2736,7 @@
   "variants": {
    "49246923718964": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "15.99"
    }
   }
@@ -2748,7 +2748,7 @@
   "variants": {
    "49246921359668": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "15.99"
    }
   }
@@ -3197,7 +3197,7 @@
   "variants": {
    "49158547374388": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "31.49"
    }
   }
@@ -3437,7 +3437,7 @@
   "variants": {
    "49129606086964": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "41.99"
    }
   }
@@ -3449,7 +3449,7 @@
   "variants": {
    "49129605464372": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "41.99"
    }
   }
@@ -5011,18 +5011,6 @@
     "title": "Default Title",
     "available": true,
     "price": "34.99"
-   }
-  }
- },
- "9332057801012": {
-  "title": "Banpresto One Piece Battle Record Extra Kaido Statue",
-  "handle": "banpresto-one-piece-battle-record-extra-kaido-statue_aec-bpst13650",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4471918-3478354_09c061f7-39b4-4aa1-8c61-496db2f3120a.jpg?v=1795712885",
-  "variants": {
-   "49121801896244": {
-    "title": "Default Title",
-    "available": true,
-    "price": "26.99"
    }
   }
  },
