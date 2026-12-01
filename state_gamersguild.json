@@ -115,52 +115,52 @@
    "53455531639147": {
     "title": "Pikachu",
     "available": true,
-    "price": "22.99"
+    "price": "19.99"
    },
    "53455531671915": {
     "title": "Espeon",
     "available": true,
-    "price": "23.65"
+    "price": "19.99"
    },
    "53455531704683": {
     "title": "Mew",
     "available": true,
-    "price": "21.28"
+    "price": "19.99"
    },
    "53455531737451": {
     "title": "Lapras",
     "available": true,
-    "price": "21.61"
+    "price": "19.99"
    },
    "53455531770219": {
     "title": "Moltres",
     "available": true,
-    "price": "22.45"
+    "price": "19.99"
    },
    "53455531802987": {
     "title": "Zapdos",
     "available": true,
-    "price": "22.99"
+    "price": "19.99"
    },
    "53455531835755": {
     "title": "Umbreon",
     "available": true,
-    "price": "23.46"
+    "price": "19.99"
    },
    "53455531868523": {
     "title": "Mewtwo",
     "available": true,
-    "price": "22.23"
+    "price": "19.99"
    },
    "53455531901291": {
     "title": "Toxtricity",
     "available": true,
-    "price": "22.03"
+    "price": "19.99"
    },
    "53455531934059": {
     "title": "Greninja",
     "available": true,
-    "price": "19.84"
+    "price": "19.99"
    }
   }
  },
@@ -184,7 +184,7 @@
    "53455552905579": {
     "title": "Default Title",
     "available": true,
-    "price": "19.99"
+    "price": "18.49"
    }
   }
  },
@@ -370,7 +370,7 @@
    "51803134132587": {
     "title": "Default Title",
     "available": true,
-    "price": "39.99"
+    "price": "36.99"
    }
   }
  },
@@ -467,6 +467,18 @@
     "title": "Default Title",
     "available": true,
     "price": "114.00"
+   }
+  }
+ },
+ "14932919255403": {
+  "title": "Pokemon TCG: Mega Evolution 4: Chaos Rising - Booster Display Box",
+  "handle": "pokemon-tcg-mega-evolution-4-chaos-rising-booster-display-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-4-chaos-rising-booster-display-box-pre-order-pokemon-1228114964.jpg?v=1773967964",
+  "variants": {
+   "53019870921067": {
+    "title": "Default Title",
+    "available": false,
+    "price": "168.49"
    }
   }
  },
@@ -2621,6 +2633,18 @@
    }
   }
  },
+ "15085471793515": {
+  "title": "Pokémon TCG: 30th Celebration - Battle Deck - Espeon ex",
+  "handle": "pokemon-tcg-30th-celebration-battle-deck-espeon-ex",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-battle-deck-espeon-ex-pre-order-acd-distribution-1247018855.jpg?v=1783111430",
+  "variants": {
+   "53455551791467": {
+    "title": "Default Title",
+    "available": false,
+    "price": "22.43"
+   }
+  }
+ },
  "7161603522765": {
   "title": "Pokemon TCG: Scarlet and Violet - 3 Booster Blister: Dondozo",
   "handle": "pokemon-tcg-scarlet-and-violet-3-booster-blister-dondozo",
@@ -3456,6 +3480,18 @@
    }
   }
  },
+ "14963034161515": {
+  "title": "Pokémon TCG: Mega Evolution 5: Pitch Black: Build & Battle Box",
+  "handle": "pokemon-tcg-mega-evolution-5-pitch-black-build-battle-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-5-pitch-black-build-battle-box-pre-order-acd-distribution-1236517649.webp?v=1777927750",
+  "variants": {
+   "53162598924651": {
+    "title": "Default Title",
+    "available": false,
+    "price": "31.70"
+   }
+  }
+ },
  "14693912215915": {
   "title": "Pokemon TCG: Destined Rivals Three Booster Blister",
   "handle": "pokemon-tcg-destined-rivals-three-booster-blister",
@@ -3523,8 +3559,8 @@
   "variants": {
    "53754178830699": {
     "title": "Default Title",
-    "available": false,
-    "price": "32.72"
+    "available": true,
+    "price": "29.99"
    }
   }
  },
@@ -4476,7 +4512,7 @@
   "variants": {
    "53455524102507": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "45.80"
    }
   }
@@ -6082,18 +6118,6 @@
    }
   }
  },
- "14932919255403": {
-  "title": "Pokemon TCG: Mega Evolution 4: Chaos Rising - Booster Display Box",
-  "handle": "pokemon-tcg-mega-evolution-4-chaos-rising-booster-display-box",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-4-chaos-rising-booster-display-box-pre-order-pokemon-1228114964.jpg?v=1773967964",
-  "variants": {
-   "53019870921067": {
-    "title": "Default Title",
-    "available": true,
-    "price": "168.49"
-   }
-  }
- },
  "6822093521101": {
   "title": "Pokemon Sword & Shield Darkness Ablaze Booster Display",
   "handle": "pokemon-sword-shield-darkness-ablaze-booster-display",
@@ -6867,30 +6891,6 @@
    }
   }
  },
- "15085471793515": {
-  "title": "Pokémon TCG: 30th Celebration - Battle Deck - Espeon ex",
-  "handle": "pokemon-tcg-30th-celebration-battle-deck-espeon-ex",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-battle-deck-espeon-ex-pre-order-acd-distribution-1247018855.jpg?v=1783111430",
-  "variants": {
-   "53455551791467": {
-    "title": "Default Title",
-    "available": false,
-    "price": "22.43"
-   }
-  }
- },
- "14963034161515": {
-  "title": "Pokémon TCG: Mega Evolution 5: Pitch Black: Build & Battle Box",
-  "handle": "pokemon-tcg-mega-evolution-5-pitch-black-build-battle-box",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-5-pitch-black-build-battle-box-pre-order-acd-distribution-1236517649.webp?v=1777927750",
-  "variants": {
-   "53162598924651": {
-    "title": "Default Title",
-    "available": false,
-    "price": "31.70"
-   }
-  }
- },
  "14847419580779": {
   "title": "One Piece TCG: The Time Of Battle Booster Display Box (OP-16)",
   "handle": "one-piece-tcg-title-tba-booster-display-box-op-16",
@@ -7015,7 +7015,19 @@
    "53190968279403": {
     "title": "Default Title",
     "available": false,
-    "price": "181.99"
+    "price": "176.99"
+   }
+  }
+ },
+ "14987517067627": {
+  "title": "One Piece TCG: (EB-05) Heroines Edition vol.2 - Extra Booster Box",
+  "handle": "one-piece-tcg-eb-05-extra-booster-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-eb-05-heroines-edition-vol-2-extra-booster-box-pre-order-gts-1264248763.webp?v=1792795305",
+  "variants": {
+   "53218062369131": {
+    "title": "Default Title",
+    "available": false,
+    "price": "195.92"
    }
   }
  },
@@ -7103,6 +7115,18 @@
    }
   }
  },
+ "15347581026667": {
+  "title": "One Piece TCG: (DP-13) The Dominance of God Double Pack Set Vol. 13",
+  "handle": "one-piece-tcg-dp-13-the-dominance-of-god-double-pack-set-vol-13",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-dp-13-the-dominance-of-god-double-pack-set-vol-13-booster-pack-1267279876.jpg?v=1794591767",
+  "variants": {
+   "54417606050155": {
+    "title": "Default Title",
+    "available": false,
+    "price": "27.99"
+   }
+  }
+ },
  "14792470135147": {
   "title": "One Piece TCG: [DP-09] Double Pack Set Volume 9 [English]",
   "handle": "one-piece-tcg-dp-08-double-pack-volume-9-english",
@@ -7127,18 +7151,6 @@
    }
   }
  },
- "15347581026667": {
-  "title": "One Piece TCG: (DP-13) The Dominance of God Double Pack Set Vol. 13",
-  "handle": "one-piece-tcg-dp-13-the-dominance-of-god-double-pack-set-vol-13",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-dp-13-the-dominance-of-god-double-pack-set-vol-13-booster-pack-1267279876.jpg?v=1794591767",
-  "variants": {
-   "54417606050155": {
-    "title": "Default Title",
-    "available": false,
-    "price": "27.99"
-   }
-  }
- },
  "14868305641835": {
   "title": "One Piece TCG: Mini Tin - Mini Case Set - Luffy/Shanks/Hancock",
   "handle": "one-piece-tcg-mini-tin-mini-case-set-luffy-shanks-hancock",
@@ -7147,7 +7159,7 @@
    "52719074017643": {
     "title": "Shanks (Sunohara Artwork)",
     "available": false,
-    "price": "22.02"
+    "price": "22.22"
    },
    "52719084667243": {
     "title": "Luffy (Sunohara Artwork)",
@@ -7167,12 +7179,12 @@
    "53959895056747": {
     "title": "Luffy (Ryuda Artwork)",
     "available": false,
-    "price": "21.96"
+    "price": "22.25"
    },
    "53959895089515": {
     "title": "Hancock (Ryuda Artwork)",
     "available": false,
-    "price": "24.64"
+    "price": "26.94"
    }
   }
  },
@@ -7196,7 +7208,7 @@
    "52894260855147": {
     "title": "Default Title",
     "available": false,
-    "price": "41.16"
+    "price": "38.54"
    }
   }
  },
@@ -7256,7 +7268,7 @@
    "52623069348203": {
     "title": "Default Title",
     "available": false,
-    "price": "16.64"
+    "price": "15.94"
    }
   }
  },
@@ -7292,7 +7304,7 @@
    "52623137538411": {
     "title": "Default Title",
     "available": false,
-    "price": "13.62"
+    "price": "13.78"
    }
   }
  },
@@ -7376,7 +7388,7 @@
    "53134735114603": {
     "title": "Default Title",
     "available": false,
-    "price": "18.25"
+    "price": "20.77"
    }
   }
  },
@@ -7499,7 +7511,7 @@
    "53437262135659": {
     "title": "Default Title",
     "available": false,
-    "price": "75.77"
+    "price": "82.44"
    }
   }
  },
@@ -8253,18 +8265,6 @@
     "title": "Default Title",
     "available": false,
     "price": "24.99"
-   }
-  }
- },
- "14987517067627": {
-  "title": "One Piece TCG: (EB-05) Heroines Edition vol.2 - Extra Booster Box",
-  "handle": "one-piece-tcg-eb-05-extra-booster-box",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-eb-05-heroines-edition-vol-2-extra-booster-box-pre-order-gts-1264248763.webp?v=1792795305",
-  "variants": {
-   "53218062369131": {
-    "title": "Default Title",
-    "available": false,
-    "price": "199.99"
    }
   }
  }
