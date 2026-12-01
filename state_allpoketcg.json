@@ -1,4 +1,28 @@
 {
+ "15588186652914": {
+  "title": "Aura Seeker Japaneses Pokemon Booster Pack X 50 (LIVE)",
+  "handle": "aura-seeker-japaneses-pokemon-booster-pack-x-50-live",
+  "image": "https://cdn.shopify.com/s/files/1/0622/1280/0754/files/auraseekerpack_1.png?v=1796060400",
+  "variants": {
+   "69617332846834": {
+    "title": "Default Title",
+    "available": true,
+    "price": "249.99"
+   }
+  }
+ },
+ "15588144709874": {
+  "title": "Aura Seeker Japaneses Pokemon Booster Pack X 5 (LIVE)",
+  "handle": "aura-seeker-japaneses-pokemon-booster-box-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0622/1280/0754/files/auraseekerpack.png?v=1796060256",
+  "variants": {
+   "69617014309106": {
+    "title": "Default Title",
+    "available": true,
+    "price": "24.99"
+   }
+  }
+ },
  "15576649007346": {
   "title": "Aura Seeker Japaneses Pokemon Booster Box",
   "handle": "aura-seeker-japaneses-pokemon-booster-box",
@@ -270,7 +294,7 @@
   "variants": {
    "68703407177970": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "399.99"
    }
   }
@@ -282,7 +306,7 @@
   "variants": {
    "68702233362674": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "429.99"
    }
   }
@@ -354,7 +378,7 @@
   "variants": {
    "68349315580146": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "429.99"
    }
   }
@@ -378,7 +402,7 @@
   "variants": {
    "68347491025138": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "99.99"
    }
   }
@@ -882,7 +906,7 @@
   "variants": {
    "50098395611378": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "549.99"
    }
   }
@@ -2022,7 +2046,7 @@
   "variants": {
    "49187258007794": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "319.99"
    }
   }
