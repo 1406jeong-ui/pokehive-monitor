@@ -2527,12 +2527,12 @@
   "variants": {
    "53455545827691": {
     "title": "Sylveon",
-    "available": false,
-    "price": "21.99"
+    "available": true,
+    "price": "49.99"
    },
    "53455545860459": {
     "title": "Greninja",
-    "available": false,
+    "available": true,
     "price": "21.99"
    }
   }
