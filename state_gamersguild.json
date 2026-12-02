@@ -83,6 +83,18 @@
    }
   }
  },
+ "15085472317803": {
+  "title": "Pokémon TCG: 30th Celebration - Knockout Collection",
+  "handle": "pokemon-tcg-30th-celebration-knockout-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-knockout-collection-pre-order-acd-distribution-1247018853.jpg?v=1783111391",
+  "variants": {
+   "53455552905579": {
+    "title": "Default Title",
+    "available": true,
+    "price": "18.49"
+   }
+  }
+ },
  "7039617958093": {
   "title": "Pokémon: Trainer Guess - Legacy",
   "handle": "trainer-guess-legacy",
@@ -104,6 +116,18 @@
     "title": "Default Title",
     "available": true,
     "price": "19.78"
+   }
+  }
+ },
+ "14931989692779": {
+  "title": "Pokemon TCG: League Battle Deck - Mega Lucario ex",
+  "handle": "pokemon-tcg-league-battle-deck-mega-lucario-ex",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-league-battle-deck-mega-lucario-ex-pre-order-pokemon-1227558412.jpg?v=1773787988",
+  "variants": {
+   "53015540662635": {
+    "title": "Default Title",
+    "available": true,
+    "price": "19.99"
    }
   }
  },
@@ -161,30 +185,6 @@
     "title": "Greninja",
     "available": true,
     "price": "19.99"
-   }
-  }
- },
- "14931989692779": {
-  "title": "Pokemon TCG: League Battle Deck - Mega Lucario ex",
-  "handle": "pokemon-tcg-league-battle-deck-mega-lucario-ex",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-league-battle-deck-mega-lucario-ex-pre-order-pokemon-1227558412.jpg?v=1773787988",
-  "variants": {
-   "53015540662635": {
-    "title": "Default Title",
-    "available": true,
-    "price": "19.99"
-   }
-  }
- },
- "15085472317803": {
-  "title": "Pokémon TCG: 30th Celebration - Knockout Collection",
-  "handle": "pokemon-tcg-30th-celebration-knockout-collection",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-knockout-collection-pre-order-acd-distribution-1247018853.jpg?v=1783111391",
-  "variants": {
-   "53455552905579": {
-    "title": "Default Title",
-    "available": true,
-    "price": "18.49"
    }
   }
  },
@@ -260,6 +260,18 @@
    }
   }
  },
+ "15216948707691": {
+  "title": "Pokémon TCG: Mega Evolution 6 - Delta Reign Build & Battle Box",
+  "handle": "pok-mon-tcg-mega-evolution-6-delta-reign-build-battle-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-6-delta-reign-build-battle-box-pre-order-pokemon-1255484574.webp?v=1787359287",
+  "variants": {
+   "53754178830699": {
+    "title": "Default Title",
+    "available": true,
+    "price": "29.99"
+   }
+  }
+ },
  "14843067335019": {
   "title": "Pokemon TCG: Mega Evolutions 2.5 - Ascended Heroes Mini Tin",
   "handle": "pokemon-tcg-mega-evolutions-2-5-ascended-heroes-mini-tin",
@@ -316,6 +328,18 @@
    }
   }
  },
+ "14658337276267": {
+  "title": "Pokemon Charizard ex Special Collection Box",
+  "handle": "pokemon-charizard-ex-special-collection-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-charizard-ex-special-collection-box-pre-order-southern-hobby-53300274364779.jpg?v=1738289640",
+  "variants": {
+   "51803134132587": {
+    "title": "Default Title",
+    "available": true,
+    "price": "36.99"
+   }
+  }
+ },
  "15068142895467": {
   "title": "Pokémon TCG: Mega Evolution - Ascended Heroes Tin",
   "handle": "pokemon-tcg-mega-evolution-ascended-heroes-tin",
@@ -345,7 +369,7 @@
   "variants": {
    "53162527195499": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "37.97"
    }
   }
@@ -359,18 +383,6 @@
     "title": "Default Title",
     "available": true,
     "price": "39.81"
-   }
-  }
- },
- "14658337276267": {
-  "title": "Pokemon Charizard ex Special Collection Box",
-  "handle": "pokemon-charizard-ex-special-collection-box",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-charizard-ex-special-collection-box-pre-order-southern-hobby-53300274364779.jpg?v=1738289640",
-  "variants": {
-   "51803134132587": {
-    "title": "Default Title",
-    "available": true,
-    "price": "36.99"
    }
   }
  },
@@ -467,18 +479,6 @@
     "title": "Default Title",
     "available": true,
     "price": "114.00"
-   }
-  }
- },
- "14932919255403": {
-  "title": "Pokemon TCG: Mega Evolution 4: Chaos Rising - Booster Display Box",
-  "handle": "pokemon-tcg-mega-evolution-4-chaos-rising-booster-display-box",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-4-chaos-rising-booster-display-box-pre-order-pokemon-1228114964.jpg?v=1773967964",
-  "variants": {
-   "53019870921067": {
-    "title": "Default Title",
-    "available": false,
-    "price": "168.49"
    }
   }
  },
@@ -3552,18 +3552,6 @@
    }
   }
  },
- "15216948707691": {
-  "title": "Pokémon TCG: Mega Evolution 6 - Delta Reign Build & Battle Box",
-  "handle": "pok-mon-tcg-mega-evolution-6-delta-reign-build-battle-box",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-6-delta-reign-build-battle-box-pre-order-pokemon-1255484574.webp?v=1787359287",
-  "variants": {
-   "53754178830699": {
-    "title": "Default Title",
-    "available": true,
-    "price": "29.99"
-   }
-  }
- },
  "6948030939341": {
   "title": "Pokemon Sword & Shield Darkness Ablaze Elite Trainer Box",
   "handle": "pokemon-sword-shield-darkness-ablaze-elite-trainer-box",
@@ -6115,6 +6103,18 @@
     "title": "Default Title",
     "available": false,
     "price": "167.09"
+   }
+  }
+ },
+ "14932919255403": {
+  "title": "Pokemon TCG: Mega Evolution 4: Chaos Rising - Booster Display Box",
+  "handle": "pokemon-tcg-mega-evolution-4-chaos-rising-booster-display-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-4-chaos-rising-booster-display-box-pre-order-pokemon-1228114964.jpg?v=1773967964",
+  "variants": {
+   "53019870921067": {
+    "title": "Default Title",
+    "available": false,
+    "price": "168.49"
    }
   }
  },
