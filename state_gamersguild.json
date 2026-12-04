@@ -3758,17 +3758,17 @@
   "variants": {
    "53409358020971": {
     "title": "Mega Meganium ex",
-    "available": false,
+    "available": true,
     "price": "37.67"
    },
    "53409358053739": {
     "title": "Mega Emboar ex",
-    "available": false,
+    "available": true,
     "price": "37.63"
    },
    "53409358086507": {
     "title": "Mega Feraligatr ex",
-    "available": false,
+    "available": true,
     "price": "37.25"
    }
   }
@@ -3912,7 +3912,7 @@
   "variants": {
    "53455524725099": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "38.83"
    }
   }
