@@ -30,7 +30,7 @@
   "variants": {
    "69617332846834": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "249.99"
    }
   }
@@ -42,7 +42,7 @@
   "variants": {
    "69617014309106": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "24.99"
    }
   }
@@ -330,7 +330,7 @@
   "variants": {
    "68702233362674": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "429.99"
    }
   }
@@ -1554,7 +1554,7 @@
   "variants": {
    "49789194928370": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "54.99"
    }
   }
