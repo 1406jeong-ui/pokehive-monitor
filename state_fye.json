@@ -2777,6 +2777,18 @@
    }
   }
  },
+ "9359232139572": {
+  "title": "Funko POP! Anime: One Piece - Usopp",
+  "handle": "funko-pop-anime-one-piece-usopp_aec-fuko94151",
+  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4500673-3726993_fbf7d4f5-23d2-4d80-b4a7-ebae0b3b83f8.jpg?v=1796835034",
+  "variants": {
+   "49246921359668": {
+    "title": "Default Title",
+    "available": true,
+    "price": "14.99"
+   }
+  }
+ },
  "9359231549748": {
   "title": "Funko POP! Anime: One Piece - Roronoa Zoro",
   "handle": "funko-pop-anime-one-piece-roronoa-zoro_aec-fuko94152",
@@ -2918,18 +2930,6 @@
     "title": "Default Title",
     "available": true,
     "price": "72.99"
-   }
-  }
- },
- "9344748355892": {
-  "title": "Banpresto - One Piece - Grandista - Buggy Statue",
-  "handle": "banpresto-one-piece-grandista-buggy-statue_aec-bpst44586",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4511929-3588667_282e2dd9-d292-41fa-999d-d9cd01800291.jpg?v=1796834233",
-  "variants": {
-   "49191737917748": {
-    "title": "Default Title",
-    "available": false,
-    "price": "25.99"
    }
   }
  },
