@@ -439,18 +439,6 @@
    }
   }
  },
- "14876727378283": {
-  "title": "Pokemon TCG: Mega Evolution 3: Perfect Order - Elite Trainer Box",
-  "handle": "pokemon-tcg-mega-evolution-3-perfect-order-elite-trainer-box",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-3-perfect-order-elite-trainer-box-pre-order-pokemon-1216631288.jpg?v=1768438268",
-  "variants": {
-   "52757680718187": {
-    "title": "Default Title",
-    "available": false,
-    "price": "61.15"
-   }
-  }
- },
  "15216947954027": {
   "title": "Pokémon TCG: Mega Evolution 6 - Delta Reign Elite Trainer Box",
   "handle": "pok-mon-tcg-mega-evolution-6-delta-reign-elite-trainer-box",
@@ -6154,6 +6142,18 @@
    }
   }
  },
+ "6822093521101": {
+  "title": "Pokemon Sword & Shield Darkness Ablaze Booster Display",
+  "handle": "pokemon-sword-shield-darkness-ablaze-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-sword-shield-darkness-ablaze-booster-display-old-pokemon-29257027518669.jpg?v=1688052922",
+  "variants": {
+   "40382980325581": {
+    "title": "Default Title",
+    "available": false,
+    "price": "170.80"
+   }
+  }
+ },
  "7268335354061": {
   "title": "Pokemon Scarlet and Violet 4 Paradox Rift - Roaring Moon Elite Trainer - Box",
   "handle": "pokemon-scarlet-and-violet-4-paradox-rift-elite-trainer-box",
@@ -6948,6 +6948,18 @@
     "title": "Default Title",
     "available": false,
     "price": "3065.34"
+   }
+  }
+ },
+ "14876727378283": {
+  "title": "Pokemon TCG: Mega Evolution 3: Perfect Order - Elite Trainer Box",
+  "handle": "pokemon-tcg-mega-evolution-3-perfect-order-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-3-perfect-order-elite-trainer-box-pre-order-pokemon-1216631288.jpg?v=1768438268",
+  "variants": {
+   "52757680718187": {
+    "title": "Default Title",
+    "available": false,
+    "price": "61.15"
    }
   }
  },
