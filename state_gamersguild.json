@@ -476,13 +476,13 @@
   }
  },
  "15247703507307": {
-  "title": "Pokemon TCG: Unova Heavy Hitters Premium Collection (Pre-Order)",
+  "title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
   "handle": "pokemon-tcg-unova-heavy-hitters-premium-collection",
   "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-unova-heavy-hitters-premium-collection-pre-order-pokemon-1259292091.webp?v=1789756873",
   "variants": {
    "53876806025579": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "109.99"
    }
   }
