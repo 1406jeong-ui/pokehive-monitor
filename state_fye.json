@@ -4625,7 +4625,7 @@
   "variants": {
    "49121805631796": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "29.99"
    }
   }
@@ -4673,7 +4673,7 @@
   "variants": {
    "49121805173044": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "26.99"
    }
   }
@@ -4697,7 +4697,7 @@
   "variants": {
    "49121804943668": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "16.99"
    }
   }
@@ -4721,7 +4721,7 @@
   "variants": {
    "49121804583220": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "31.99"
    }
   }
@@ -4769,7 +4769,7 @@
   "variants": {
    "49121803960628": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "34.99"
    }
   }
@@ -4949,7 +4949,7 @@
   "variants": {
    "49121802060084": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "34.99"
    }
   }
@@ -4961,7 +4961,7 @@
   "variants": {
    "49121801994548": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "34.99"
    }
   }
