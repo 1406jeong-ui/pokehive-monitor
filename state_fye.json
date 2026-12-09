@@ -2705,18 +2705,6 @@
    }
   }
  },
- "9359238070580": {
-  "title": "Funko POP! Rides DLX: One Piece - Nami on Tony Tony Chopper",
-  "handle": "funko-pop-rides-dlx-one-piece-nami-on-tony-tony-chopper_aec-fuko94154",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4500676-3726996_ba628fe7-f6aa-48bb-94df-9f247b4ecd8a.jpg?v=1796748367",
-  "variants": {
-   "49246927323444": {
-    "title": "Default Title",
-    "available": false,
-    "price": "31.99"
-   }
-  }
- },
  "9359234466100": {
   "title": "Funko POP! Anime: One Piece - Sanji",
   "handle": "funko-pop-anime-one-piece-sanji_aec-fuko94150",
@@ -4879,6 +4867,18 @@
     "title": "Default Title",
     "available": true,
     "price": "22.99"
+   }
+  }
+ },
+ "9332057997620": {
+  "title": "Banpresto - One Piece - Battle Record - Silvers Rayleigh Statue",
+  "handle": "banpresto-one-piece-battle-record-silvers-rayleigh-statue_aec-bpst11915",
+  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4466895-3467109_1ede6cf4-60b8-43d4-a5f4-f176fc10a47a.jpg?v=1796747797",
+  "variants": {
+   "49121802092852": {
+    "title": "Default Title",
+    "available": true,
+    "price": "26.99"
    }
   }
  },
