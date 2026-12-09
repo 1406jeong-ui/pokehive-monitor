@@ -2712,7 +2712,7 @@
   "variants": {
    "49246927323444": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "31.99"
    }
   }
@@ -4879,18 +4879,6 @@
     "title": "Default Title",
     "available": true,
     "price": "22.99"
-   }
-  }
- },
- "9332057997620": {
-  "title": "Banpresto - One Piece - Battle Record - Silvers Rayleigh Statue",
-  "handle": "banpresto-one-piece-battle-record-silvers-rayleigh-statue_aec-bpst11915",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4466895-3467109_1ede6cf4-60b8-43d4-a5f4-f176fc10a47a.jpg?v=1796747797",
-  "variants": {
-   "49121802092852": {
-    "title": "Default Title",
-    "available": true,
-    "price": "26.99"
    }
   }
  },
