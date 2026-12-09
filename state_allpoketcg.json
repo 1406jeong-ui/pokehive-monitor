@@ -6283,7 +6283,7 @@
   "variants": {
    "47648822821106": {
     "title": "5 x Packs",
-    "available": false,
+    "available": true,
     "price": "89.99"
    }
   }
