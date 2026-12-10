@@ -5803,8 +5803,8 @@
   "variants": {
    "47458092613874": {
     "title": "Default Title",
-    "available": false,
-    "price": "122.99"
+    "available": true,
+    "price": "104.99"
    }
   }
  },
