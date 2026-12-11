@@ -942,7 +942,7 @@
   "variants": {
    "50084680532210": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "54.99"
    }
   }
