@@ -224,18 +224,6 @@
    }
   }
  },
- "14879224037739": {
-  "title": "Pokemon TCG: Anaheim 2025 World Championship Deck: Jose Cruz Galindo-Resendiz - Dragapult ex",
-  "handle": "pokemon-tcg-anaheim-2025-world-championship-deck-jose-cruz-galindo-resendiz-dragapult-ex",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-anaheim-2025-world-championship-deck-jose-cruz-galindo-resendiz-dragapult-ex-pre-order-pokemon-1217354690.webp?v=1768863465",
-  "variants": {
-   "52778090070379": {
-    "title": "Default Title",
-    "available": false,
-    "price": "27.99"
-   }
-  }
- },
  "15027596886379": {
   "title": "Pokémon TCG: First Partner Illustration Collection: Series 3",
   "handle": "pokemon-tcg-first-partner-illustration-collection-series-3",
@@ -6960,6 +6948,18 @@
     "title": "Default Title",
     "available": false,
     "price": "79.31"
+   }
+  }
+ },
+ "14879224037739": {
+  "title": "Pokemon TCG: Anaheim 2025 World Championship Deck: Jose Cruz Galindo-Resendiz - Dragapult ex",
+  "handle": "pokemon-tcg-anaheim-2025-world-championship-deck-jose-cruz-galindo-resendiz-dragapult-ex",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-anaheim-2025-world-championship-deck-jose-cruz-galindo-resendiz-dragapult-ex-pre-order-pokemon-1217354690.webp?v=1768863465",
+  "variants": {
+   "52778090070379": {
+    "title": "Default Title",
+    "available": false,
+    "price": "27.99"
    }
   }
  },
