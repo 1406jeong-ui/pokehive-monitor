@@ -930,7 +930,7 @@
   "variants": {
    "50098395611378": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "549.99"
    }
   }
