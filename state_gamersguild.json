@@ -7110,7 +7110,7 @@
   "variants": {
    "53218062369131": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "185.48"
    }
   }

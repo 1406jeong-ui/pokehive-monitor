@@ -35,6 +35,43 @@
    }
   }
  },
+ "10514616877273": {
+  "title": "Pokemon Collectible Mini Figure",
+  "handle": "langbowang-pokemon-collectible-4-inch-mini-figure",
+  "image": "https://cdn.shopify.com/s/files/1/0096/8736/7740/files/Square_Fix.png?v=1797023043",
+  "variants": {
+   "52190711480537": {
+    "title": "Bulbasaur",
+    "available": true,
+    "price": "11.99"
+   },
+   "52190711513305": {
+    "title": "Charmander",
+    "available": true,
+    "price": "11.99"
+   },
+   "52190711546073": {
+    "title": "Jigglypuff",
+    "available": true,
+    "price": "11.99"
+   },
+   "52190711578841": {
+    "title": "Pikachu",
+    "available": true,
+    "price": "11.99"
+   },
+   "52190711611609": {
+    "title": "Psyduck",
+    "available": true,
+    "price": "11.99"
+   },
+   "52190711644377": {
+    "title": "Squirtle",
+    "available": true,
+    "price": "11.99"
+   }
+  }
+ },
  "9031786954969": {
   "title": "World's Smallest Simon",
   "handle": "worlds-smallest-simon",
