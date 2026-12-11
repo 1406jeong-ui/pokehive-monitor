@@ -212,6 +212,28 @@
    }
   }
  },
+ "15060649869675": {
+  "title": "Pokémon TCG: Mega Forces Tin",
+  "handle": "pok-mon-tcg-mega-forces-tin",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-forces-tin-pre-order-acd-distribution-1244090480.jpg?v=1781304309",
+  "variants": {
+   "53384163623275": {
+    "title": "Mega Dragonite ex",
+    "available": true,
+    "price": "24.98"
+   },
+   "53384163656043": {
+    "title": "Mega Darkrai ex",
+    "available": true,
+    "price": "24.98"
+   },
+   "53384163688811": {
+    "title": "Mega Zeraora ex",
+    "available": true,
+    "price": "26.21"
+   }
+  }
+ },
  "15085471990123": {
   "title": "Pokémon TCG: 30th Celebration - Battle Deck - Umbreon ex",
   "handle": "pokemon-tcg-30th-celebration-battle-deck-umbreon-ex",
@@ -362,6 +384,23 @@
    }
   }
  },
+ "15085471007083": {
+  "title": "Pokémon TCG: 30th Celebration - ex Tin",
+  "handle": "pokemon-tcg-30th-celebration-ex-tin",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-ex-tin-pre-order-pokemon-1247018861.jpg?v=1783111547",
+  "variants": {
+   "53455545827691": {
+    "title": "Sylveon",
+    "available": true,
+    "price": "44.64"
+   },
+   "53455545860459": {
+    "title": "Greninja",
+    "available": true,
+    "price": "48.77"
+   }
+  }
+ },
  "15085464945003": {
   "title": "Pokémon TCG: 30th Celebration - Figure Collection - Mew",
   "handle": "pokemon-tcg-30th-celebration-figure-collection-mew",
@@ -371,6 +410,18 @@
     "title": "Default Title",
     "available": true,
     "price": "53.99"
+   }
+  }
+ },
+ "15085465436523": {
+  "title": "Pokémon TCG: 30th Celebration - Figure Collection - Mewtwo",
+  "handle": "pokemon-tcg-30th-celebration-figure-collection-mewtwo",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-figure-collection-mewtwo-pre-order-pokemon-1247018867.jpg?v=1783111664",
+  "variants": {
+   "53455535997291": {
+    "title": "Default Title",
+    "available": true,
+    "price": "55.15"
    }
   }
  },
@@ -398,15 +449,15 @@
    }
   }
  },
- "15085465436523": {
-  "title": "Pokémon TCG: 30th Celebration - Figure Collection - Mewtwo",
-  "handle": "pokemon-tcg-30th-celebration-figure-collection-mewtwo",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-figure-collection-mewtwo-pre-order-pokemon-1247018867.jpg?v=1783111664",
+ "8870334890189": {
+  "title": "Pokemon TCG: Scarlet and Violet Shrouded Fable: Booster Bundle",
+  "handle": "pokemon-tcg-scarlet-and-violet-shrouded-fable-booster-bundle",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-and-violet-shrouded-fable-booster-bundle-street-date-09-06-2024-order-due-by-06-19-2024-price-20-20-gts-52458800480461.jpg?v=1717540854",
   "variants": {
-   "53455535997291": {
+   "47705765118157": {
     "title": "Default Title",
     "available": true,
-    "price": "55.15"
+    "price": "63.28"
    }
   }
  },
@@ -2342,28 +2393,6 @@
    }
   }
  },
- "15060649869675": {
-  "title": "Pokémon TCG: Mega Forces Tin",
-  "handle": "pok-mon-tcg-mega-forces-tin",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-forces-tin-pre-order-acd-distribution-1244090480.jpg?v=1781304309",
-  "variants": {
-   "53384163623275": {
-    "title": "Mega Dragonite ex",
-    "available": true,
-    "price": "24.98"
-   },
-   "53384163656043": {
-    "title": "Mega Darkrai ex",
-    "available": true,
-    "price": "24.98"
-   },
-   "53384163688811": {
-    "title": "Mega Zeraora ex",
-    "available": true,
-    "price": "26.21"
-   }
-  }
- },
  "8819682476237": {
   "title": "Pokémon TCG: Battle Academy 2024",
   "handle": "pokemon-tcg-battle-academy-2024",
@@ -3136,6 +3165,215 @@
     "title": "Great Ball",
     "available": false,
     "price": "27.81"
+   }
+  }
+ },
+ "15388979331435": {
+  "title": "Pokémon TCG: Mega Evolution 7 - Flowing Fists Booster Bundle (Pre-Order)",
+  "handle": "pok-mon-tcg-mega-evolution-7-flowing-fists-booster-bundle",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-7-flowing-fists-booster-bundle-pre-order-pokemon-1270082720.webp?v=1795653569",
+  "variants": {
+   "54567962018155": {
+    "title": "Default Title",
+    "available": false,
+    "price": "26.94"
+   }
+  }
+ },
+ "14631662518635": {
+  "title": "Pokemon TCG: Scarlet and Violet - Prismatic Evolutions 2 Pack Blister",
+  "handle": "pokemon-tcg-scarlet-and-violet-prismatic-evolutions-2-pack-blister-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-wholesale-pokemon-tcg-scarlet-and-violet-prismatic-evolutions-2-pack-blister-street-date-02-25-2025-order-due-by-12-02-2024-price-8-49-pokemon-53078322545003.jpg?v=1732069204",
+  "variants": {
+   "51718443008363": {
+    "title": "Default Title",
+    "available": false,
+    "price": "26.99"
+   }
+  }
+ },
+ "14782012817771": {
+  "title": "Pokemon TCG: Mega Battle Deck - Mega Gengar ex",
+  "handle": "pokemon-tcg-mega-battle-deck-mega-gengar-ex",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-battle-deck-mega-gengar-ex-pre-order-southern-hobby-1194262997.jpg?v=1758667986",
+  "variants": {
+   "52416722567531": {
+    "title": "Default Title",
+    "available": false,
+    "price": "26.99"
+   }
+  }
+ },
+ "14934162342251": {
+  "title": "Pokemon TCG: Mega Moonlit Tin - Mega Clefable ex",
+  "handle": "pokemon-tcg-mega-moonlit-tin-mega-clefable-ex",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-moonlit-tin-mega-clefable-ex-pre-order-pokemon-1228280676.webp?v=1774054028",
+  "variants": {
+   "53022677434731": {
+    "title": "Default Title",
+    "available": false,
+    "price": "26.99"
+   }
+  }
+ },
+ "7219718815949": {
+  "title": "Pokemon TCG: Paldea Friends Mini Tins - Pikachu",
+  "handle": "pokemon-tcg-paldea-friends-mini-tins-pikachu",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-paldea-friends-mini-tins-pikachu-old-pokemon-31717716721869.jpg?v=1688089093",
+  "variants": {
+   "41608013086925": {
+    "title": "Default Title",
+    "available": false,
+    "price": "27.46"
+   }
+  }
+ },
+ "7014350029005": {
+  "title": "Pokemon Go!: Gift Tin - Pikachu",
+  "handle": "pokemon-pokemon-go-gift-tin-pikachu",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-go-gift-tin-pikachu-old-pokemon-30433863762125.png?v=1688030774",
+  "variants": {
+   "40978435211469": {
+    "title": "Default Title",
+    "available": false,
+    "price": "27.96"
+   }
+  }
+ },
+ "7014353928397": {
+  "title": "Pokemon Go!: Gift Tin - Snorlax",
+  "handle": "pokemon-go-gift-tin-snorlax",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-go-gift-tin-snorlax-old-pokemon-30433896726733.png?v=1688273418",
+  "variants": {
+   "40978443141325": {
+    "title": "Default Title",
+    "available": false,
+    "price": "27.96"
+   }
+  }
+ },
+ "7014354518221": {
+  "title": "Pokemon Go!: Gift Tin - Blissey",
+  "handle": "pokemon-go-gift-tin-blissey",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-go-gift-tin-blissey-old-pokemon-30433896792269.png?v=1688264232",
+  "variants": {
+   "40978443894989": {
+    "title": "Default Title",
+    "available": false,
+    "price": "27.96"
+   }
+  }
+ },
+ "14879224037739": {
+  "title": "Pokemon TCG: Anaheim 2025 World Championship Deck: Jose Cruz Galindo-Resendiz - Dragapult ex",
+  "handle": "pokemon-tcg-anaheim-2025-world-championship-deck-jose-cruz-galindo-resendiz-dragapult-ex",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-anaheim-2025-world-championship-deck-jose-cruz-galindo-resendiz-dragapult-ex-pre-order-pokemon-1217354690.webp?v=1768863465",
+  "variants": {
+   "52778090070379": {
+    "title": "Default Title",
+    "available": false,
+    "price": "27.99"
+   }
+  }
+ },
+ "15083721195883": {
+  "title": "Pokémon TCG: Brilliant Illusions Slim Booster Box (Simplified Chinese)",
+  "handle": "pokemon-tcg-brilliant-illusions-slim-booster-box-simplified-chinese",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-brilliant-illusions-slim-booster-box-simplified-chinese-yy-card-world-1246930291.webp?v=1783039906",
+  "variants": {
+   "53451247354219": {
+    "title": "Default Title",
+    "available": false,
+    "price": "28.21"
+   }
+  }
+ },
+ "15085471564139": {
+  "title": "Pokémon TCG: 30th Celebration - Tech Sticker Collection",
+  "handle": "pokemon-tcg-30th-celebration-tech-sticker-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-tech-sticker-collection-pre-order-acd-distribution-1247018858.jpg?v=1783111489",
+  "variants": {
+   "53826053341547": {
+    "title": "Lucario",
+    "available": false,
+    "price": "29.06"
+   },
+   "53826053374315": {
+    "title": "Alolan Exeggutor",
+    "available": false,
+    "price": "28.21"
+   }
+  }
+ },
+ "15207234503019": {
+  "title": "Pokemon TCG: Blade Awakening [CSV7C] Booster Box [Simplified Chinese]",
+  "handle": "pokemon-tcg-blade-awakening-csv7c-booster-box-simplified-chinese",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-blade-awakening-csv7c-booster-box-simplified-chinese-tcghobby-1254234533.webp?v=1786754649",
+  "variants": {
+   "53725581738347": {
+    "title": "Default Title",
+    "available": false,
+    "price": "28.21"
+   }
+  }
+ },
+ "7219722191053": {
+  "title": "Pokemon TCG: Paldea Friends Mini Tins - Fuecoco",
+  "handle": "pokemon-tcg-paldea-friends-mini-tins-fuecoco",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-paldea-friends-mini-tins-fuecoco-old-pokemon-31717771641037.jpg?v=1688090168",
+  "variants": {
+   "41608020033741": {
+    "title": "Default Title",
+    "available": false,
+    "price": "28.88"
+   }
+  }
+ },
+ "15224624185707": {
+  "title": "Pokemon TCG: Enhanced 2-Pack Blister (Latios, Zekrom, & Palkia)",
+  "handle": "pokemon-tcg-scarlet-violet-2-pack-blister-latios-zekrom-palkia",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-violet-2-pack-blister-latios-zekrom-palkia-pokemon-1256552158.webp?v=1788209231",
+  "variants": {
+   "53782323069291": {
+    "title": "Default Title",
+    "available": false,
+    "price": "28.98"
+   }
+  }
+ },
+ "8916186824909": {
+  "title": "Pokemon TCG: Scarlet and Violet Shrouded Fable: Mini Tin",
+  "handle": "pokemon-tcg-scarlet-and-violet-shrouded-fable-mini-tin",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-and-violet-shrouded-fable-mini-tin-pokemon-1264830850.jpg?v=1793040190",
+  "variants": {
+   "47843351101645": {
+    "title": "Default Title",
+    "available": false,
+    "price": "28.99"
+   }
+  }
+ },
+ "14696082178411": {
+  "title": "Pokemon TCG: Slashing Legends Tin - Zacian",
+  "handle": "pokemon-tcg-slashing-legends-tin-zacian",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-slashing-legends-tin-zacian-pre-order-pokemon-1156478919.jpg?v=1744923678",
+  "variants": {
+   "52008330592619": {
+    "title": "Default Title",
+    "available": false,
+    "price": "28.99"
+   }
+  }
+ },
+ "14696083226987": {
+  "title": "Pokemon TCG: Slashing Legends Tin - Koraidon",
+  "handle": "pokemon-tcg-slashing-legends-tin-koraidon",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-slashing-legends-tin-koraidon-pre-order-pokemon-1156478913.jpg?v=1744923561",
+  "variants": {
+   "52008341078379": {
+    "title": "Default Title",
+    "available": false,
+    "price": "28.99"
    }
   }
  },
@@ -4219,23 +4457,6 @@
    }
   }
  },
- "15085471007083": {
-  "title": "Pokémon TCG: 30th Celebration - ex Tin",
-  "handle": "pokemon-tcg-30th-celebration-ex-tin",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-ex-tin-pre-order-pokemon-1247018861.jpg?v=1783111547",
-  "variants": {
-   "53455545827691": {
-    "title": "Sylveon",
-    "available": true,
-    "price": "44.64"
-   },
-   "53455545860459": {
-    "title": "Greninja",
-    "available": true,
-    "price": "48.77"
-   }
-  }
- },
  "15085458686315": {
   "title": "Pokémon TCG: 30th Celebration - ex Box - Greninja",
   "handle": "pokemon-tcg-30th-celebration-ex-box-greninja",
@@ -4797,18 +5018,6 @@
     "title": "Default Title",
     "available": false,
     "price": "61.15"
-   }
-  }
- },
- "8870334890189": {
-  "title": "Pokemon TCG: Scarlet and Violet Shrouded Fable: Booster Bundle",
-  "handle": "pokemon-tcg-scarlet-and-violet-shrouded-fable-booster-bundle",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-and-violet-shrouded-fable-booster-bundle-street-date-09-06-2024-order-due-by-06-19-2024-price-20-20-gts-52458800480461.jpg?v=1717540854",
-  "variants": {
-   "47705765118157": {
-    "title": "Default Title",
-    "available": true,
-    "price": "63.28"
    }
   }
  },
@@ -5966,6 +6175,791 @@
     "title": "Default Title",
     "available": false,
     "price": "171.50"
+   }
+  }
+ },
+ "7161611157709": {
+  "title": "Pokemon TCG: Scarlet and Violet - Elite Trainer Box: Scarlet",
+  "handle": "pokemon-tcg-scarlet-and-violet-elite-trainer-box-scarlet",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-and-violet-elite-trainer-box-scarlet-pokemon-31385112805581.jpg?v=1688227333",
+  "variants": {
+   "41468721594573": {
+    "title": "Default Title",
+    "available": false,
+    "price": "172.60"
+   }
+  }
+ },
+ "8726539698381": {
+  "title": "Pokemon Scarlet and Violet 4.5 Paldean Fates Booster Bundle",
+  "handle": "pokemon-scarlet-and-violet-4-5-paldean-fates-booster-bundle",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-4-5-paldean-fates-booster-bundle-pre-order-pokemon-51532839289037.jpg?v=1700711940",
+  "variants": {
+   "47312010969293": {
+    "title": "Default Title",
+    "available": false,
+    "price": "173.00"
+   }
+  }
+ },
+ "7236415422669": {
+  "title": "Pokemon Scarlet and Violet 3.5 151 Booster Bundle",
+  "handle": "pokemon-scarlet-and-violet-3-5-151-booster-bundle-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-3-5-151-booster-bundle-pre-order-southern-hobby-31855754051789.jpg?v=1687970649",
+  "variants": {
+   "41670969655501": {
+    "title": "Default Title",
+    "available": false,
+    "price": "177.37"
+   }
+  }
+ },
+ "15216946348395": {
+  "title": "Pokémon TCG: Mega Evolution 6 - Delta Reign Booster Display",
+  "handle": "pok-mon-tcg-mega-evolution-6-delta-reign-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-6-delta-reign-booster-display-pre-order-pokemon-1255484593.webp?v=1787359407",
+  "variants": {
+   "53754172440939": {
+    "title": "Default Title",
+    "available": false,
+    "price": "179.07"
+   }
+  }
+ },
+ "14669303513451": {
+  "title": "Pokemon TCG: Journey Together Elite Trainer Box",
+  "handle": "pokemon-tcg-journey-together-elite-trainer-box-standard",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-journey-together-elite-trainer-box-pre-order-street-date-03-28-2025-price-34-99-pokemon-1132322948.jpg?v=1739995856",
+  "variants": {
+   "51890862883179": {
+    "title": "Default Title",
+    "available": false,
+    "price": "179.23"
+   }
+  }
+ },
+ "15247899066731": {
+  "title": "Pokémon TCG: Deoxys VMAX & VSTAR Battle Box",
+  "handle": "pokemon-tcg-deoxys-vmax-vstar-battle-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-deoxys-vmax-vstar-battle-box-pokemon-1259299611.jpg?v=1789764206",
+  "variants": {
+   "53877255897451": {
+    "title": "Default Title",
+    "available": false,
+    "price": "179.89"
+   }
+  }
+ },
+ "15038971937131": {
+  "title": "Pokemon Temporal Forces - Iron Leaves - Pokemon Center Elite Trainer Box",
+  "handle": "pokemon-temporal-forces-iron-leaves-pokemon-center-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-temporal-forces-iron-leaves-pokemon-center-elite-trainer-box-pokemon-1240745564.jpg?v=1779957886",
+  "variants": {
+   "53310515249515": {
+    "title": "Default Title",
+    "available": false,
+    "price": "180.56"
+   }
+  }
+ },
+ "14945083326827": {
+  "title": "Pokemon TCG: White Flare [SV11W] Deluxe Booster Box [Japanese]",
+  "handle": "pokemon-tcg-white-flare-sv11w-deluxe-booster-box-japanese",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-white-flare-sv11w-deluxe-booster-box-japanese-pokemon-1231470499.avif?v=1775609428",
+  "variants": {
+   "53071922823531": {
+    "title": "Default Title",
+    "available": false,
+    "price": "182.75"
+   }
+  }
+ },
+ "15038956437867": {
+  "title": "Pokémon Paradox Rift - Iron Valiant - Pokémon Center Elite Trainer Box",
+  "handle": "pokemon-paradox-rift-iron-valiant-pokemon-center-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-paradox-rift-iron-valiant-pokemon-center-elite-trainer-box-pokemon-1240745565.jpg?v=1779957913",
+  "variants": {
+   "53310497194347": {
+    "title": "Default Title",
+    "available": false,
+    "price": "183.49"
+   }
+  }
+ },
+ "14843069268331": {
+  "title": "Pokemon TCG: Mega Evolutions 2.5 - Ascended Heroes Elite Trainer Box",
+  "handle": "pokemon-tcg-mega-evolutions-2-5-ascended-heroes-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolutions-2-5-ascended-heroes-elite-trainer-box-pre-order-pokemon-1208377460.jpg?v=1764007279",
+  "variants": {
+   "52611768549739": {
+    "title": "Default Title",
+    "available": false,
+    "price": "189.99"
+   }
+  }
+ },
+ "6698090299597": {
+  "title": "Pokemon TCG: Celebrations Elite Trainer Box",
+  "handle": "pokemon-tcg-celebrations-elite-trainer-box-pre-release-available-10-8-21",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-celebrations-elite-trainer-box-old-pokemon-29257028272333.png?v=1688053087",
+  "variants": {
+   "39919820439757": {
+    "title": "Default Title",
+    "available": false,
+    "price": "190.00"
+   }
+  }
+ },
+ "14619713470827": {
+  "title": "Pokemon TCG: Sun & Moon Elite Trainer Box [Solgaleo] - SM Base Set (SM01)",
+  "handle": "pokemon-tcg-sun-moon-elite-trainer-box-solgaleo-sm-base-set-sm01",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-sun-moon-elite-trainer-box-solgaleo-sm-base-set-sm01-old-pokemon-52904436236651.jpg?v=1727233489",
+  "variants": {
+   "51639920656747": {
+    "title": "Default Title",
+    "available": false,
+    "price": "194.99"
+   }
+  }
+ },
+ "8901770903757": {
+  "title": "Pokemon TCG: Scarlet and Violet Stellar Crown Booster Display",
+  "handle": "pokemon-tcg-scarlet-and-violet-stellar-crown-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-and-violet-stellar-crown-booster-display-pokemon-52604567519437.jpg?v=1726724092",
+  "variants": {
+   "47813593727181": {
+    "title": "Default Title",
+    "available": false,
+    "price": "199.99"
+   }
+  }
+ },
+ "14826940989803": {
+  "title": "Pokemon TCG: Sun & Moon Elite Trainer Box [Lunala] - SM Base Set (SM01)",
+  "handle": "pokemon-tcg-sun-moon-elite-trainer-box-lunala-sm-base-set-sm01",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-sun-moon-elite-trainer-box-lunala-sm-base-set-sm01-old-pokemon-1203624252.jpg?v=1762555988",
+  "variants": {
+   "52548352180587": {
+    "title": "Default Title",
+    "available": false,
+    "price": "199.99"
+   }
+  }
+ },
+ "15038950605163": {
+  "title": "Pokémon Paradox Rift - Roaring Moon - Pokémon Center Elite Trainer Box",
+  "handle": "pokemon-paradox-rift-roaring-moon-pokemon-center-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-paradox-rift-roaring-moon-pokemon-center-elite-trainer-box-pokemon-1240745566.jpg?v=1779957924",
+  "variants": {
+   "53310486675819": {
+    "title": "Default Title",
+    "available": false,
+    "price": "203.14"
+   }
+  }
+ },
+ "14669283459435": {
+  "title": "Pokemon TCG: Journey Together Booster Display",
+  "handle": "pokemon-tcg-journey-together-booster-display-standard",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-journey-together-booster-display-pre-order-street-date-03-28-2025-price-106-99-pokemon-1132316040.jpg?v=1739921514",
+  "variants": {
+   "51890821857643": {
+    "title": "Default Title",
+    "available": false,
+    "price": "203.42"
+   }
+  }
+ },
+ "15067823505771": {
+  "title": "Pokemon TCG: Scarlet & Violet: Prismatic Evolutions - Lucario ex & Tyranitar ex Premium Collection (Sam's Club Exclusive)",
+  "handle": "pokemon-tcg-scarlet-violet-prismatic-evolutions-lucario-ex-tyranitar-ex-premium-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-violet-prismatic-evolutions-lucario-ex-tyranitar-ex-premium-collection-sam-s-club-exclusive-pokemon-1245183961.jpg?v=1781829827",
+  "variants": {
+   "53408382714219": {
+    "title": "Default Title",
+    "available": false,
+    "price": "204.00"
+   }
+  }
+ },
+ "8780986155213": {
+  "title": "Pokemon Scarlet & Violet 6 Twilight Masquerade Booster Box",
+  "handle": "pokemon-scarlet-violet-6-twilight-masquerade-booster-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-violet-6-twilight-masquerade-booster-box-pre-order-discontinue-52133638897869.jpg?v=1710773757",
+  "variants": {
+   "47466722885837": {
+    "title": "Default Title",
+    "available": false,
+    "price": "209.99"
+   }
+  }
+ },
+ "7072811614413": {
+  "title": "Pokemon TCG: Sword & Shield Silver Tempest Elite Trainer Box",
+  "handle": "pokemon-tcg-sword-shield-silver-tempest-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-sword-shield-silver-tempest-elite-trainer-box-old-pokemon-30726310035661.jpg?v=1688285286",
+  "variants": {
+   "41155290071245": {
+    "title": "Default Title",
+    "available": false,
+    "price": "211.28"
+   }
+  }
+ },
+ "14631664746859": {
+  "title": "Pokemon TCG: Scarlet and Violet - Prismatic Evolutions Mini Tin Display (Pack of 8)",
+  "handle": "pokemon-tcg-scarlet-and-violet-prismatic-evolutions-mini-tin-display-pack-of-8-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-wholesale-pokemon-tcg-scarlet-and-violet-prismatic-evolutions-mini-tin-display-pack-of-8-street-date-02-07-2025-order-due-by-12-02-2024-price-67-93-pokemon-53078352363883.jpg?v=1732069381",
+  "variants": {
+   "51718449889643": {
+    "title": "Default Title",
+    "available": false,
+    "price": "213.00"
+   }
+  }
+ },
+ "8901819072717": {
+  "title": "Pokemon TCG: Scarlet and Violet Stellar Crown Elite Trainer Box",
+  "handle": "pokemon-tcg-scarlet-and-violet-stellar-crown-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-and-violet-stellar-crown-elite-trainer-box-pokemon-52605030826189.jpg?v=1726721218",
+  "variants": {
+   "47813718966477": {
+    "title": "Default Title",
+    "available": false,
+    "price": "218.92"
+   }
+  }
+ },
+ "14916385931627": {
+  "title": "Pokemon TCG: Surging Sparks - Pokemon Center Elite Trainer Box (Exclusive)",
+  "handle": "pokemon-tcg-surging-sparks-pokemon-center-elite-trainer-box-exclusive",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-surging-sparks-pokemon-center-elite-trainer-box-exclusive-pokemon-1224823696.jpg?v=1772559766",
+  "variants": {
+   "52962274214251": {
+    "title": "Default Title",
+    "available": false,
+    "price": "235.99"
+   }
+  }
+ },
+ "14869902426475": {
+  "title": "Pokemon TCG: Legends of Johto Pin Collection",
+  "handle": "pokemon-tcg-legends-of-johto-pin-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-legends-of-johto-pin-collection-pokemon-1214014926.jpg?v=1767315009",
+  "variants": {
+   "52726640279915": {
+    "title": "Default Title",
+    "available": false,
+    "price": "245.00"
+   }
+  }
+ },
+ "15073871528299": {
+  "title": "Pokemon: Scarlet & Violet - Paldean Fates | Great Tusk ex & Iron Treads ex Premium Collection",
+  "handle": "pokemon-scarlet-violet-paldean-fates-great-tusk-ex-iron-treads-ex-premium-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-violet-paldean-fates-great-tusk-ex-iron-treads-ex-premium-collection-pokemon-1245920089.jpg?v=1782321851",
+  "variants": {
+   "53421871825259": {
+    "title": "Default Title",
+    "available": false,
+    "price": "256.70"
+   }
+  }
+ },
+ "14776560157035": {
+  "title": "Pokemon TCG: Mega Charizard X ex Ultra-Premium Collection",
+  "handle": "pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-charizard-x-ex-ultra-premium-collection-pre-order-pokemon-1192984669.jpg?v=1757977508",
+  "variants": {
+   "52397951517035": {
+    "title": "Default Title",
+    "available": false,
+    "price": "261.00"
+   }
+  }
+ },
+ "15085465928043": {
+  "title": "Pokémon TCG: 30th Celebration - Ultra Premium Collection - Day",
+  "handle": "pokemon-tcg-30th-celebration-ultra-premium-collection-day",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-ultra-premium-collection-day-pre-order-pokemon-1247018866.jpg?v=1783111648",
+  "variants": {
+   "53455536816491": {
+    "title": "Default Title",
+    "available": false,
+    "price": "267.63"
+   }
+  }
+ },
+ "14916419748203": {
+  "title": "Pokemon TCG: Eevee Evolutions Premium Collection",
+  "handle": "pokemon-tcg-eevee-evolutions-premium-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-eevee-evolutions-premium-collection-pokemon-1224853889.jpg?v=1772571284",
+  "variants": {
+   "52962439004523": {
+    "title": "Default Title",
+    "available": false,
+    "price": "272.00"
+   }
+  }
+ },
+ "8744074379469": {
+  "title": "Pokémon Scarlet and Violet 5 Temporal Forces Booster Box",
+  "handle": "pokemon-scarlet-and-violet-5-temporal-forces-booster-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-5-temporal-forces-booster-box-pre-order-pokemon-51826116296909.jpg?v=1705065961",
+  "variants": {
+   "47367990509773": {
+    "title": "Default Title",
+    "available": false,
+    "price": "272.65"
+   }
+  }
+ },
+ "14745299812715": {
+  "title": "Pokemon TCG: Mega Evolution 1: Enhanced Booster Display",
+  "handle": "pokemon-tcg-mega-evolution-1-enhanced-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-1-enhanced-booster-display-pre-order-pokemon-1182417782.jpg?v=1753916114",
+  "variants": {
+   "52236147491179": {
+    "title": "Default Title",
+    "available": false,
+    "price": "285.00"
+   }
+  }
+ },
+ "8870335381709": {
+  "title": "Pokemon TCG: Scarlet and Violet Shrouded Fable: Mini Tin (10 ct)",
+  "handle": "pokemon-tcg-scarlet-and-violet-shrouded-fable-mini-tin-10-ct",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-and-violet-shrouded-fable-mini-tin-10-ct-pokemon-1264830849.png?v=1793040207",
+  "variants": {
+   "47705766461645": {
+    "title": "Default Title",
+    "available": false,
+    "price": "285.44"
+   }
+  }
+ },
+ "15085467533675": {
+  "title": "Pokémon TCG: 30th Celebration - Ultra Premium Collection - Night",
+  "handle": "pok-mon-tcg-30th-celebration-ultra-premium-collection-night",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-30th-celebration-ultra-premium-collection-night-pre-order-pokemon-1247018864.jpg?v=1783111607",
+  "variants": {
+   "53455539569003": {
+    "title": "Default Title",
+    "available": false,
+    "price": "290.31"
+   }
+  }
+ },
+ "7120938598605": {
+  "title": "Pokemon TCG: Crown Zenith - Premium Figure Collection - Shiny Zamazenta",
+  "handle": "pokemon-tcg-crown-zenith-premium-figure-collection-shiny-zamazenta-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-crown-zenith-premium-figure-collection-shiny-zamazenta-pokemon-31079819149517.jpg?v=1688219956",
+  "variants": {
+   "41347882156237": {
+    "title": "Default Title",
+    "available": false,
+    "price": "295.00"
+   }
+  }
+ },
+ "7228567486669": {
+  "title": "Pokemon Scarlet and Violet 3 Obsidian Flames Elite Trainer",
+  "handle": "pokemon-scarlet-and-violet-3-obsidian-flames-elite-trainer-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-3-obsidian-flames-elite-trainer-pre-order-southern-hobby-31785298854093.webp?v=1687847360",
+  "variants": {
+   "41643293999309": {
+    "title": "Default Title",
+    "available": false,
+    "price": "299.99"
+   }
+  }
+ },
+ "14696075034987": {
+  "title": "Pokemon TCG: Scarlet & Violet - Prismatic Evolutions Super Premium Collection",
+  "handle": "pokemon-prismatic-evolutions-super-premium-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-violet-prismatic-evolutions-super-premium-collection-pre-order-pokemon-1156463898.jpg?v=1744916727",
+  "variants": {
+   "52008123138411": {
+    "title": "Default Title",
+    "available": false,
+    "price": "299.99"
+   }
+  }
+ },
+ "7120934797517": {
+  "title": "Pokemon TCG: Crown Zenith - Premium Figure Collection - Shiny Zacian",
+  "handle": "pokemon-tcg-crown-zenith-premium-figure-collection-shiny-zacian",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-crown-zenith-premium-figure-collection-shiny-zacian-pokemon-31079793950925.jpg?v=1688219954",
+  "variants": {
+   "41347873964237": {
+    "title": "Default Title",
+    "available": false,
+    "price": "312.00"
+   }
+  }
+ },
+ "15067823767915": {
+  "title": "Pokemon TCG: Prismatic Evolutions - 8-Pack Mini Tins (Costco Exclusive)",
+  "handle": "pokemon-tcg-prismatic-evolutions-8-pack-mini-tins-costco-exclusive",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-prismatic-evolutions-8-pack-mini-tins-costco-exclusive-pokemon-1245183960.jpg?v=1781829808",
+  "variants": {
+   "53408383500651": {
+    "title": "Default Title",
+    "available": false,
+    "price": "314.75"
+   }
+  }
+ },
+ "7052397969613": {
+  "title": "Pokemon TCG: Celebrations Ultra Premium Collection",
+  "handle": "pokemon-tcg-celebrations-ultra-premium-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-celebrations-ultra-premium-collection-old-pokemon-30671814066381.jpg?v=1688196017",
+  "variants": {
+   "41105434869965": {
+    "title": "Default Title",
+    "available": false,
+    "price": "323.30"
+   }
+  }
+ },
+ "15038886019435": {
+  "title": "Pokémon Scarlet & Violet - Miraidon - Pokémon Center Elite Trainer Box",
+  "handle": "pokemon-scarlet-violet-miraidon-pokemon-center-elite-trainer-box-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-violet-miraidon-pokemon-center-elite-trainer-box-pokemon-1240745567.jpg?v=1779957936",
+  "variants": {
+   "53310416879979": {
+    "title": "Default Title",
+    "available": false,
+    "price": "323.50"
+   }
+  }
+ },
+ "7120919658701": {
+  "title": "Pokémon TCG: Crown Zenith - Elite Trainer Box",
+  "handle": "pokemon-crown-zenith-elite-trainer-box-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-crown-zenith-elite-trainer-box-pokemon-31079724351693.jpg?v=1688294828",
+  "variants": {
+   "41347853451469": {
+    "title": "Default Title",
+    "available": false,
+    "price": "332.99"
+   }
+  }
+ },
+ "15038870192491": {
+  "title": "Pokémon Scarlet & Violet - Koraidon - Pokémon Center Elite Trainer Box",
+  "handle": "pokemon-scarlet-pokemon-center-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-violet-koraidon-pokemon-center-elite-trainer-box-pokemon-1240745568.jpg?v=1779957945",
+  "variants": {
+   "53310400921963": {
+    "title": "Default Title",
+    "available": false,
+    "price": "334.00"
+   }
+  }
+ },
+ "14657119945067": {
+  "title": "Pokemon TCG: Scarlet and Violet 151 - Blooming Waters Premium Collection",
+  "handle": "pokemon-tcg-scarlet-and-violet-151-blooming-waters-street-date-02-07-2025-price-43-00-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-wholesale-pokemon-tcg-scarlet-and-violet-151-blooming-waters-street-date-02-07-2025-price-43-00-gamers-guild-az-53150152917355.jpg?v=1734574440",
+  "variants": {
+   "51799450976619": {
+    "title": "Default Title",
+    "available": false,
+    "price": "338.99"
+   }
+  }
+ },
+ "15067837301099": {
+  "title": "Pokémon - Obsidian Flames Elite Trainer Box",
+  "handle": "pokemon-obsidian-flames-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-obsidian-flames-elite-trainer-box-pokemon-1245191935.jpg?v=1781836992",
+  "variants": {
+   "53408415154539": {
+    "title": "Default Title",
+    "available": false,
+    "price": "339.99"
+   }
+  }
+ },
+ "14856544026987": {
+  "title": "Pokemon TCG: Team Rocket’s Moltres ex Ultra-Premium Collection",
+  "handle": "pokemon-tcg-team-rocket-s-moltres-ex-ultra-premium-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-team-rocket-s-moltres-ex-ultra-premium-collection-pre-order-pokemon-1210513055.jpg?v=1765241478",
+  "variants": {
+   "52659503268203": {
+    "title": "Default Title",
+    "available": false,
+    "price": "350.99"
+   }
+  }
+ },
+ "6658313355469": {
+  "title": "Pokemon Sword & Shield Vivid Voltage Booster Display",
+  "handle": "pokemon-sword-shield-vivid-voltage-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-sword-shield-vivid-voltage-booster-display-old-pokemon-29257027780813.jpg?v=1688052920",
+  "variants": {
+   "39783246299341": {
+    "title": "Default Title",
+    "available": false,
+    "price": "363.18"
+   }
+  }
+ },
+ "14693903958379": {
+  "title": "Pokemon TCG: Destined Rivals Booster Display",
+  "handle": "pokemon-tcg-destined-rivals-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-destined-rivals-booster-display-pre-order-pokemon-1155183475.jpg?v=1744226719",
+  "variants": {
+   "51994210992491": {
+    "title": "Default Title",
+    "available": false,
+    "price": "371.34"
+   }
+  }
+ },
+ "6658317025485": {
+  "title": "Pokemon Sword & Shield Battle Styles Booster Display",
+  "handle": "pokemon-sword-shield-battle-styles-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-sword-shield-battle-styles-booster-display-old-pokemon-29257027453133.jpg?v=1688052925",
+  "variants": {
+   "39783255834829": {
+    "title": "Default Title",
+    "available": false,
+    "price": "378.65"
+   }
+  }
+ },
+ "7161594839245": {
+  "title": "Pokemon TCG: Scarlet and Violet - Booster Box",
+  "handle": "pokemon-tcg-scarlet-and-violet-booster-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-and-violet-booster-box-pokemon-31384905416909.jpg?v=1688295202",
+  "variants": {
+   "41468677554381": {
+    "title": "Default Title",
+    "available": false,
+    "price": "380.12"
+   }
+  }
+ },
+ "14776563368299": {
+  "title": "Pokemon TCG: Mega Evolution 2 - Phantasmal Flames Display Box",
+  "handle": "pokemon-tcg-mega-evolution-2-phantasmal-flames-display-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-2-phantasmal-flames-display-box-pre-order-pokemon-1192984651.webp?v=1757977155",
+  "variants": {
+   "52418958262635": {
+    "title": "Wave 1",
+    "available": false,
+    "price": "388.00"
+   },
+   "52418958295403": {
+    "title": "Wave 2",
+    "available": false,
+    "price": "388.00"
+   }
+  }
+ },
+ "14941389816171": {
+  "title": "Pokemon TCG: 151 Booster Box [Japanese]",
+  "handle": "pokemon-tcg-151-booster-box-japanese",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-scarlet-and-violet-151-booster-box-japanese-pokemon-1230743777.jpg?v=1774997527",
+  "variants": {
+   "53056513671531": {
+    "title": "Default Title",
+    "available": false,
+    "price": "392.75"
+   }
+  }
+ },
+ "14620999614827": {
+  "title": "Pokemon TCG: SV08 - Surging Sparks - Booster Display",
+  "handle": "pokemon-tcg-sv08-surging-sparks-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-wholesale-pokemon-tcg-sv08-surging-sparks-booster-display-street-date-11-08-2024-order-due-by-10-23-2024-price-109-34-pokemon-52940369363307.jpg?v=1728615710",
+  "variants": {
+   "51663209365867": {
+    "title": "Default Title",
+    "available": false,
+    "price": "395.00"
+   }
+  }
+ },
+ "7228566962381": {
+  "title": "Pokemon Scarlet and Violet 3 Obsidian Flames Booster Box",
+  "handle": "pokemon-scarlet-and-violet-3-obsidian-flames-booster-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-3-obsidian-flames-booster-pre-order-southern-hobby-31785294463181.webp?v=1687847363",
+  "variants": {
+   "41643289084109": {
+    "title": "Default Title",
+    "available": false,
+    "price": "396.99"
+   }
+  }
+ },
+ "15047164592491": {
+  "title": "Pokemon - Ascended Heroes - Pokemon Center Elite Trainer Box",
+  "handle": "pokemon-temporal-forces-iron-leaves-pokemon-center-elite-trainer-box-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-ascended-heroes-pokemon-center-elite-trainer-box-pokemon-1241033934.jpg?v=1780296250",
+  "variants": {
+   "53328555868523": {
+    "title": "Default Title",
+    "available": false,
+    "price": "479.00"
+   }
+  }
+ },
+ "7201291043021": {
+  "title": "Pokemon Scarlet and Violet 2 Paldea Evolved Booster Box",
+  "handle": "pokemon-scarlet-and-violet-2-paldea-evolved-booster-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-2-paldea-evolved-booster-box-southern-hobby-31631037137101.jpg?v=1687984508",
+  "variants": {
+   "41559024500941": {
+    "title": "Default Title",
+    "available": false,
+    "price": "523.49"
+   }
+  }
+ },
+ "6940505440461": {
+  "title": "Pokemon TCG: Sword & Shield Astral Radiance Booster Display",
+  "handle": "pokemon-tcg-sword-shield-astral-radiance-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-sword-shield-astral-radiance-booster-display-old-pokemon-29931502534861.jpg?v=1687913967",
+  "variants": {
+   "40743784349901": {
+    "title": "Default Title",
+    "available": false,
+    "price": "532.41"
+   }
+  }
+ },
+ "14826931388779": {
+  "title": "Pokemon TCG: Sword & Shield 07 Evolving Skies Elite Trainer Box",
+  "handle": "pokemon-tcg-sword-shield-07-evolving-skies-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-sword-shield-07-evolving-skies-elite-trainer-box-pokemon-1203587998.jpg?v=1762548785",
+  "variants": {
+   "52548306927979": {
+    "title": "Default Title",
+    "available": false,
+    "price": "558.14"
+   }
+  }
+ },
+ "15038828806507": {
+  "title": "Pokémon - Paldea Evolved - Pokémon Center Elite Trainer Box",
+  "handle": "pokemon-paldea-evolved-pokemon-center-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-paldea-evolved-pokemon-center-elite-trainer-box-pokemon-1240745569.jpg?v=1779957960",
+  "variants": {
+   "53310324932971": {
+    "title": "Default Title",
+    "available": false,
+    "price": "583.99"
+   }
+  }
+ },
+ "15038806032747": {
+  "title": "Pokémon - Crown Zenith - Pokémon Center Elite Trainer Box Plus",
+  "handle": "pokemon-crown-zenith-pokemon-center-elite-trainer-box-plus",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-crown-zenith-pokemon-center-elite-trainer-box-plus-pokemon-1240745570.jpg?v=1779957969",
+  "variants": {
+   "53310299242859": {
+    "title": "Default Title",
+    "available": false,
+    "price": "604.99"
+   }
+  }
+ },
+ "15067824161131": {
+  "title": "Pokemon: Scarlet and Violet - Paldean Fates Pokemon Center Elite Trainer Box",
+  "handle": "pokemon-scarlet-and-violet-paldean-fates-pokemon-center-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-paldean-fates-pokemon-center-elite-trainer-box-pokemon-1245183959.jpg?v=1781829790",
+  "variants": {
+   "53408384418155": {
+    "title": "Default Title",
+    "available": false,
+    "price": "621.40"
+   }
+  }
+ },
+ "15040112197995": {
+  "title": "Pokémon - Obsidian Flames - Pokémon Center Elite Trainer Box",
+  "handle": "pokemon-paldea-evolved-pokemon-center-elite-trainer-box-copy",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-obsidian-flames-pokemon-center-elite-trainer-box-pokemon-1240794706.jpg?v=1779990628",
+  "variants": {
+   "53312031785323": {
+    "title": "Default Title",
+    "available": false,
+    "price": "699.99"
+   }
+  }
+ },
+ "7236414832845": {
+  "title": "Pokemon Scarlet and Violet 3.5 151 Elite Trainer",
+  "handle": "pokemon-scarlet-and-violet-3-5-151-elite-trainer-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-3-5-151-elite-trainer-pre-order-southern-hobby-31855719219405.jpg?v=1687967767",
+  "variants": {
+   "41670964445389": {
+    "title": "Default Title",
+    "available": false,
+    "price": "758.00"
+   }
+  }
+ },
+ "7018572611789": {
+  "title": "Pokemon TCG: Sword & Shield Lost Origin Booster Display",
+  "handle": "pokemon-tcg-sword-shield-lost-origin-booster-display",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-sword-shield-lost-origin-booster-display-old-pokemon-30473153577165.jpg?v=1688189168",
+  "variants": {
+   "40992810500301": {
+    "title": "Default Title",
+    "available": false,
+    "price": "799.99"
+   }
+  }
+ },
+ "7236412309709": {
+  "title": "Pokemon Scarlet and Violet 3.5 151 Ultra Premium Collection",
+  "handle": "pokemon-scarlet-and-violet-3-5-151-ultra-premium-collection-pre-order",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-3-5-151-ultra-premium-collection-pre-order-old-pokemon-31855668396237.jpg?v=1687965968",
+  "variants": {
+   "41670944686285": {
+    "title": "Default Title",
+    "available": false,
+    "price": "999.99"
+   }
+  }
+ },
+ "6832945430733": {
+  "title": "Pokemon TCG XY Evolutions Sealed Booster Box",
+  "handle": "pokemon-tcg-xy-evolutions-sealed-booster-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-xy-evolutions-sealed-booster-box-old-pokemon-29257027911885.jpg?v=1688053090",
+  "variants": {
+   "40416684835021": {
+    "title": "Default Title",
+    "available": false,
+    "price": "1399.00"
+   }
+  }
+ },
+ "15038788174187": {
+  "title": "Pokemon Scarlet and Violet 3.5 151 - Pokemon Center Exclusive Elite Trainer Box",
+  "handle": "pokemon-scarlet-and-violet-3-5-151-pokemon-center-elite-trainer-boox",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-scarlet-and-violet-3-5-151-pokemon-center-exclusive-elite-trainer-box-pokemon-1240745571.jpg?v=1779957988",
+  "variants": {
+   "53310279418219": {
+    "title": "Default Title",
+    "available": false,
+    "price": "1429.99"
+   }
+  }
+ },
+ "6697304031437": {
+  "title": "Pokemon TCG: Sword & Shield 07 Evolving Skies Booster Display",
+  "handle": "pokemon-tcg-sword-shield-07-evolving-skies-booster-display-pre-release-available-8-27-21",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-sword-shield-07-evolving-skies-booster-display-pokemon-29263057649869.jpg?v=1688052367",
+  "variants": {
+   "39916727238861": {
+    "title": "Default Title",
+    "available": false,
+    "price": "3065.34"
    }
   }
  },
