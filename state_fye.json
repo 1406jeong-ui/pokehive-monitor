@@ -2006,7 +2006,7 @@
   "variants": {
    "49395868533044": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "34.99"
    }
   }
@@ -2018,7 +2018,7 @@
   "variants": {
    "49395868336436": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "30.49"
    }
   }
@@ -2863,18 +2863,6 @@
     "title": "New / DVD / One Piece: Heart of Gold (FUP9717DVD)",
     "available": true,
     "price": "33.99"
-   }
-  }
- },
- "9344078479668": {
-  "title": "One Piece - Zoro Glow In The Dark Figurine",
-  "handle": "one-piece-zoro-glow-in-the-dark-figurine_aec-abss67839",
-  "image": null,
-  "variants": {
-   "49189058183476": {
-    "title": "Default Title",
-    "available": true,
-    "price": "49.99"
    }
   }
  },
