@@ -3293,7 +3293,7 @@
   "variants": {
    "49143702815028": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "23.49"
    }
   }
@@ -4420,18 +4420,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4451978-3437874_b909ce12-7ffb-4b56-86d8-14cf01471f8e.jpg?v=1796834146",
   "variants": {
    "49121845051700": {
-    "title": "Default Title",
-    "available": true,
-    "price": "40.99"
-   }
-  }
- },
- "9332100563252": {
-  "title": "Ensky 1000-595 One Piece Gear Five Mosaic Art Puzzle",
-  "handle": "ensky-1000-595-one-piece-gear-five-mosaic-art-puzzle_aec-bndi29437",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4451976-3437886_8d13051e-7047-41fa-b992-c52040251460.jpg?v=1796834087",
-  "variants": {
-   "49121844920628": {
     "title": "Default Title",
     "available": true,
     "price": "40.99"
