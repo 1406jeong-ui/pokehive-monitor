@@ -71,18 +71,6 @@
    }
   }
  },
- "14962969969003": {
-  "title": "Pokémon TCG: Mega Evolution 5: Pitch Black - 3-Booster Blister",
-  "handle": "pokemon-tcg-mega-evolution-5-pitch-black-3-booster-blister",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-5-pitch-black-3-booster-blister-pre-order-acd-distribution-1236517656.webp?v=1777927887",
-  "variants": {
-   "53162516283755": {
-    "title": "Default Title",
-    "available": false,
-    "price": "18.49"
-   }
-  }
- },
  "15085472317803": {
   "title": "Pokémon TCG: 30th Celebration - Knockout Collection",
   "handle": "pokemon-tcg-30th-celebration-knockout-collection",
@@ -323,18 +311,6 @@
     "title": "Default Title",
     "available": true,
     "price": "35.99"
-   }
-  }
- },
- "14658337276267": {
-  "title": "Pokemon Charizard ex Special Collection Box",
-  "handle": "pokemon-charizard-ex-special-collection-box",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-charizard-ex-special-collection-box-pre-order-southern-hobby-53300274364779.jpg?v=1738289640",
-  "variants": {
-   "51803134132587": {
-    "title": "Default Title",
-    "available": false,
-    "price": "36.99"
    }
   }
  },
@@ -6960,6 +6936,30 @@
     "title": "Default Title",
     "available": false,
     "price": "3065.34"
+   }
+  }
+ },
+ "14658337276267": {
+  "title": "Pokemon Charizard ex Special Collection Box",
+  "handle": "pokemon-charizard-ex-special-collection-box",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-charizard-ex-special-collection-box-pre-order-southern-hobby-53300274364779.jpg?v=1738289640",
+  "variants": {
+   "51803134132587": {
+    "title": "Default Title",
+    "available": false,
+    "price": "36.99"
+   }
+  }
+ },
+ "14962969969003": {
+  "title": "Pokémon TCG: Mega Evolution 5: Pitch Black - 3-Booster Blister",
+  "handle": "pokemon-tcg-mega-evolution-5-pitch-black-3-booster-blister",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-pokemon-pokemon-tcg-mega-evolution-5-pitch-black-3-booster-blister-pre-order-acd-distribution-1236517656.webp?v=1777927887",
+  "variants": {
+   "53162516283755": {
+    "title": "Default Title",
+    "available": false,
+    "price": "18.49"
    }
   }
  },
