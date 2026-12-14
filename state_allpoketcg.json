@@ -7677,8 +7677,8 @@
   "variants": {
    "46149706154226": {
     "title": "Default Title",
-    "available": false,
-    "price": "475.00"
+    "available": true,
+    "price": "2599.99"
    }
   }
  },
