@@ -67,6 +67,7 @@ MERCH_REGEX = r"funko|figure|keychain|playing cards|plush|banpresto|nanoblock|mo
 #  include_regex 제목이 이 패턴과 맞는 상품만 알림
 #  exclude_regex 제목이 이 패턴과 맞는 상품은 알림 안 함
 #  exclude_type_regex 상품 분류/태그가 이 패턴과 맞는 상품은 알림 안 함
+#  include_type_regex 상품 분류(product_type)가 이 패턴과 맞는 상품만 알림
 #  big_image     True 면 카드에 상품 사진을 크게 표시
 STORES = [
     {
@@ -155,6 +156,34 @@ STORES = [
         "big_image": True,
         "color_new": 0xE91E63,
     },
+    {
+        # 게임 매장(shop.com/m/fc3z6xmg0n). 전체 상품 1만5천 개 이상, 대부분 낱장·비디오게임이라
+        # TCG 카테고리만 보고, 분류가 포켓몬/원피스 실봉(부스터·ETB·틴 등)인 것만 알림
+        "name": "Video Game Trader",
+        "url": "https://videogametrader.com",
+        "state": "state_videogametrader.json",
+        "mode": "all",
+        "collections": ["trading-card-games-tcg"],
+        "keywords": [],
+        "include_type_regex": r"^trading card games \(tcg\) >> (pokemon tcg|pokemon tcg \(japanese\)|one piece tcg)\b",
+        "exclude_type_regex": r"sleeve|singles|supplies",
+        "exclude_regex": GRADED_REGEX + r"|\bsleeves?\b|binder|playmat|deck box",
+        "big_image": True,
+        "color_new": 0x34495E,
+    },
+    {
+        # 같은 매장의 원피스 실봉 상품은 위 카테고리에 없어서, 전체 상품 중 최신 2페이지에서 신상품만 확인
+        "name": "Video Game Trader",
+        "url": "https://videogametrader.com",
+        "state": "state_videogametrader_op.json",
+        "mode": "new",
+        "pages": 2,
+        "keywords": [],
+        "include_type_regex": r"^trading card games \(tcg\) >> one piece tcg\b",
+        "exclude_regex": GRADED_REGEX + r"|\bsleeves?\b|binder|playmat|deck box",
+        "big_image": True,
+        "color_new": 0x34495E,
+    },
 ]
 
 MAX_VARIANTS_SHOWN = 5    # 옵션이 많은 상품은 앞의 5개만 링크 표시
@@ -202,6 +231,7 @@ def simplify(p):
         "handle": p["handle"],
         "image": images[0]["src"] if images else None,
         "match_text": norm(" ".join([p["title"], p.get("product_type", ""), " ".join(p.get("tags", []))])),
+        "ptype": norm(p.get("product_type", "")),
         "type_text": norm(" ".join([p.get("product_type", ""), " ".join(p.get("tags", []))])),
         "variants": {
             str(v["id"]): {
@@ -220,6 +250,9 @@ def matches(store, product):
         return False
     ext = store.get("exclude_type_regex")
     if ext and re.search(ext, product.get("type_text", ""), re.IGNORECASE):
+        return False
+    inct = store.get("include_type_regex")
+    if inct and not re.search(inct, product.get("ptype", ""), re.IGNORECASE):
         return False
     inc = store.get("include_regex")
     if inc and not re.search(inc, product["title"], re.IGNORECASE):
@@ -272,7 +305,7 @@ def check_all_mode(store):
             ]
             if restocked:
                 events.append({"kind": "restock", "product": p, "variant_ids": restocked})
-    save_state(path, {pid: {k: v for k, v in p.items() if k not in ("match_text", "type_text")} for pid, p in new.items()})
+    save_state(path, {pid: {k: v for k, v in p.items() if k not in ("match_text", "type_text", "ptype")} for pid, p in new.items()})
     return events, old is None, len(new)
 
 
