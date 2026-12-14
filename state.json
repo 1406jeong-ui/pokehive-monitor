@@ -306,8 +306,8 @@
   "variants": {
    "53842635391294": {
     "title": "Default Title",
-    "available": false,
-    "price": "149.99"
+    "available": true,
+    "price": "99.99"
    }
   }
  },
