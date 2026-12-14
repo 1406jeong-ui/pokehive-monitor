@@ -91,7 +91,7 @@
   "variants": {
    "50831837954265": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "7.99"
    }
   }
