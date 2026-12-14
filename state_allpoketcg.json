@@ -12381,14 +12381,14 @@
   }
  },
  "7743487770866": {
-  "title": "Evolving Skies Elite Trainer Box",
+  "title": "Evolving Skies Elite Trainer Box(live)",
   "handle": "evolving-skies-elite-trainer-box",
-  "image": "https://cdn.shopify.com/s/files/1/0622/1280/0754/products/Untitleddesign_14.png?v=1664477704",
+  "image": "https://cdn.shopify.com/s/files/1/0622/1280/0754/files/aura_seeker_1.png?v=1797288478",
   "variants": {
    "43502093435122": {
     "title": "Default Title",
-    "available": false,
-    "price": "64.99"
+    "available": true,
+    "price": "549.99"
    }
   }
  },
