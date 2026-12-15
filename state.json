@@ -240,14 +240,14 @@
   }
  },
  "12502464921918": {
-  "title": "Pokémon TCG: 30th Celebration Ditto Premium Collection pre-order release novemeber 6",
+  "title": "Pokémon TCG: 30th Celebration Ditto Premium Collection on hand ready to ship",
   "handle": "pokemon-tcg-30th-celebration-ditto-premium-collection-pre-order-release-novemeber-6",
   "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/Pokemon_TCG_30th_Celebration_Ditto_Premium_Collection_EN-copy-scaled.webp?v=1782833308",
   "variants": {
    "53842625855806": {
     "title": "Default Title",
-    "available": false,
-    "price": "89.99"
+    "available": true,
+    "price": "69.99"
    }
   }
  },
