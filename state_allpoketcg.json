@@ -7653,7 +7653,7 @@
   "variants": {
    "46233429639410": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "49.99"
    }
   }
