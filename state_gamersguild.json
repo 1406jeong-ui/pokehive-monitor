@@ -2760,7 +2760,7 @@
   "variants": {
    "53876806025579": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "108.21"
    }
   }
@@ -3168,7 +3168,7 @@
   "variants": {
    "53754172440939": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "156.54"
    }
   }
@@ -6778,7 +6778,7 @@
   "variants": {
    "53455543337323": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "79.31"
    }
   }
@@ -7098,7 +7098,7 @@
   "variants": {
    "53190968279403": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "174.23"
    }
   }
