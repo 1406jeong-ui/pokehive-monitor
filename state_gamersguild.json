@@ -7098,7 +7098,7 @@
   "variants": {
    "52728915132779": {
     "title": "Wave 1",
-    "available": true,
+    "available": false,
     "price": "372.84"
    }
   }
@@ -7194,7 +7194,7 @@
   "variants": {
    "52623667790187": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "26.85"
    }
   }
@@ -7495,7 +7495,7 @@
   "variants": {
    "52816586965355": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "40.78"
    }
   }
