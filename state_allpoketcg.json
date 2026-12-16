@@ -1566,7 +1566,7 @@
   "variants": {
    "49789111173362": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "69.99"
    }
   }
