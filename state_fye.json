@@ -1214,7 +1214,7 @@
   "variants": {
    "49123009560884": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "25.00"
    }
   }
@@ -1672,6 +1672,18 @@
     "title": "Default Title",
     "available": true,
     "price": "29.99"
+   }
+  }
+ },
+ "9397158052148": {
+  "title": "One Piece - Luffy Glow In The Dark Figure",
+  "handle": "one-piece-luffy-glow-in-the-dark-figure_aec-abss67846",
+  "image": null,
+  "variants": {
+   "49446128615732": {
+    "title": "Default Title",
+    "available": true,
+    "price": "49.99"
    }
   }
  },
