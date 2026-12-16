@@ -1578,7 +1578,7 @@
   "variants": {
    "41845736570935": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "4.99"
    }
   }
@@ -8514,7 +8514,7 @@
   "variants": {
    "41845736603703": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "105.99"
    }
   }
@@ -12114,7 +12114,7 @@
   "variants": {
    "41623896096823": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "199.99"
    }
   }
@@ -13038,7 +13038,7 @@
   "variants": {
    "41476061298743": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "125.99"
    }
   }
@@ -15726,7 +15726,7 @@
   "variants": {
    "40670516674615": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "149.99"
    }
   }
@@ -16038,7 +16038,7 @@
   "variants": {
    "40608926335031": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "142.99"
    }
   }
@@ -16890,7 +16890,7 @@
   "variants": {
    "40514276655159": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "163.99"
    }
   }
@@ -16902,7 +16902,7 @@
   "variants": {
    "40514267119671": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "128.99"
    }
   }
@@ -18222,7 +18222,7 @@
   "variants": {
    "40265020244023": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "168.99"
    }
   }
@@ -19626,7 +19626,7 @@
   "variants": {
    "40175609184311": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "142.99"
    }
   }
@@ -20898,7 +20898,7 @@
   "variants": {
    "40068028563511": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "178.99"
    }
   }
@@ -20910,7 +20910,7 @@
   "variants": {
    "40068028465207": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "120.99"
    }
   }
