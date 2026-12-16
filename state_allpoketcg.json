@@ -1998,7 +1998,7 @@
   "variants": {
    "49245041557746": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "499.99"
    }
   }
