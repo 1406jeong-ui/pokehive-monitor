@@ -163,7 +163,7 @@
    "54966784393534": {
     "title": "Default Title",
     "available": true,
-    "price": "1324.99"
+    "price": "1224.99"
    }
   }
  },
@@ -392,30 +392,6 @@
     "title": "Default Title",
     "available": true,
     "price": "17.99"
-   }
-  }
- },
- "12511314641214": {
-  "title": "Pokemon Chaos rising booster pack x10 ready to ship",
-  "handle": "chaos-rising-booster-pack-x1",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/BF8A2F1B-868F-4900-AC1C-45E5C4F1A9AA.jpg?v=1783164217",
-  "variants": {
-   "53861578637630": {
-    "title": "Default Title",
-    "available": true,
-    "price": "54.99"
-   }
-  }
- },
- "12548023845182": {
-  "title": "Pitch Black Pokemon sealed booster pack x10 available now",
-  "handle": "pitch-black-pokemon-sealed-booster-pack-x10-available-now",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/692944_in_1000x1000_41313652-18be-48bd-ad5f-8a339ed88e5a.jpg?v=1785437782",
-  "variants": {
-   "53999876276542": {
-    "title": "Default Title",
-    "available": true,
-    "price": "49.99"
    }
   }
  },
