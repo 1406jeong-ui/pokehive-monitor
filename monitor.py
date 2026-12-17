@@ -167,6 +167,19 @@ STORES = [
         "big_image": True,
         "color_new": 0x34495E,
     },
+    {
+        # 카드 전문점. 상품 수가 적고 태그로 게임이 구분돼서(Pokémon / One Piece) 태그 기준으로 거르고,
+        # 슬리브·플레이매트 같은 용품(Accessories 태그)은 제외
+        "name": "Nova Break",
+        "url": "https://novabreak.com",
+        "state": "state_novabreak.json",
+        "mode": "all",
+        "keywords": ["pokemon", "one piece"],
+        "exclude_type_regex": r"accessor",
+        "exclude_regex": GRADED_REGEX + r"|\bsleeves?\b|playmat|binder\b(?! collection)",
+        "big_image": True,
+        "color_new": 0x00BCD4,
+    },
 ]
 
 MAX_VARIANTS_SHOWN = 5    # 옵션이 많은 상품은 앞의 5개만 링크 표시
