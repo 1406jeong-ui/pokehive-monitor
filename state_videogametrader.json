@@ -22758,7 +22758,7 @@
   "variants": {
    "39985228382263": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "15.99"
    }
   }
