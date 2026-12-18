@@ -3629,7 +3629,7 @@
   "variants": {
    "49121882898740": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "42.99"
    }
   }
