@@ -2640,7 +2640,7 @@
   "variants": {
    "49273800098100": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "129.99"
    }
   }
