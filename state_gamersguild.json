@@ -7572,6 +7572,18 @@
    }
   }
  },
+ "15066163151211": {
+  "title": "One Piece TCG: Baroque Works - Starter Deck (ST-38)",
+  "handle": "one-piece-tcg-title-tba-starter-deck-st-38",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-baroque-works-starter-deck-st-38-pre-order-gts-1264248756.webp?v=1792795229",
+  "variants": {
+   "53403842281835": {
+    "title": "Default Title",
+    "available": false,
+    "price": "18.99"
+   }
+  }
+ },
  "15220140802411": {
   "title": "One Piece TCG: Official Card Sleeves Vol. 16",
   "handle": "one-piece-tcg-official-card-sleeves-vol-16",
@@ -7599,12 +7611,12 @@
    }
   }
  },
- "15066163151211": {
-  "title": "One Piece TCG: Baroque Works - Starter Deck (ST-38)",
-  "handle": "one-piece-tcg-title-tba-starter-deck-st-38",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-baroque-works-starter-deck-st-38-pre-order-gts-1264248756.webp?v=1792795229",
+ "15066160660843": {
+  "title": "One Piece TCG: The Desert Princess and the Pirates - Starter Deck (ST-37)",
+  "handle": "one-piece-tcg-title-tba-starter-deck-st-37",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-the-desert-princess-and-the-pirates-starter-deck-st-37-pre-order-gts-1264248757.webp?v=1792795247",
   "variants": {
-   "53403842281835": {
+   "53403833139563": {
     "title": "Default Title",
     "available": false,
     "price": "18.99"
@@ -7620,18 +7632,6 @@
     "title": "Default Title",
     "available": false,
     "price": "6.33"
-   }
-  }
- },
- "15066160660843": {
-  "title": "One Piece TCG: The Desert Princess and the Pirates - Starter Deck (ST-37)",
-  "handle": "one-piece-tcg-title-tba-starter-deck-st-37",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-the-desert-princess-and-the-pirates-starter-deck-st-37-pre-order-gts-1264248757.webp?v=1792795247",
-  "variants": {
-   "53403833139563": {
-    "title": "Default Title",
-    "available": false,
-    "price": "18.99"
    }
   }
  },
