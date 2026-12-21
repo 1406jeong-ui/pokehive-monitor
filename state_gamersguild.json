@@ -6968,8 +6968,18 @@
   "handle": "pokemon-tcg-stacking-tin-q1-2027",
   "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/pku10788.jpg?v=1797895468",
   "variants": {
-   "55050957259115": {
+   "55051071324523": {
     "title": "Mega Charizard X",
+    "available": false,
+    "price": "14.99"
+   },
+   "55051071357291": {
+    "title": "Mega Charizard Y",
+    "available": false,
+    "price": "14.99"
+   },
+   "55051071390059": {
+    "title": "Mega Gardevoir",
     "available": false,
     "price": "14.99"
    }
