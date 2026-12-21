@@ -84,18 +84,6 @@
    }
   }
  },
- "9698029895897": {
-  "title": "Pokémon Captain Pikachu 2026 Ornament",
-  "handle": "pokemon-captain-pikachu-ornament",
-  "image": "https://cdn.shopify.com/s/files/1/0096/8736/7740/files/QXI1106_01.jpg?v=1775836329",
-  "variants": {
-   "48525265109209": {
-    "title": "Default Title",
-    "available": true,
-    "price": "22.99"
-   }
-  }
- },
  "10546442043609": {
   "title": "Pokémon Trading Card Game: 30th Celebration Mini Tin - Limit 2",
   "handle": "pokemon-trading-card-game-30th-celebration-mini-tin",
@@ -117,6 +105,18 @@
     "title": "Default Title",
     "available": true,
     "price": "50.00"
+   }
+  }
+ },
+ "9698029895897": {
+  "title": "Pokémon Captain Pikachu 2026 Ornament",
+  "handle": "pokemon-captain-pikachu-ornament",
+  "image": "https://cdn.shopify.com/s/files/1/0096/8736/7740/files/QXI1106_01.jpg?v=1775836329",
+  "variants": {
+   "48525265109209": {
+    "title": "Default Title",
+    "available": true,
+    "price": "22.99"
    }
   }
  },
