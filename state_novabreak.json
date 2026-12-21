@@ -167,18 +167,6 @@
    }
   }
  },
- "10360556388628": {
-  "title": "Delta Reign: Build & Battle Box",
-  "handle": "delta-reign-build-battle-box",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/bnb.png?v=1788212622",
-  "variants": {
-   "53918708334868": {
-    "title": "Default Title",
-    "available": false,
-    "price": "28.00"
-   }
-  }
- },
  "10244957012244": {
   "title": "Pitch Black: Build & Battle Box",
   "handle": "pitch-black-build-battle-box",
@@ -212,18 +200,6 @@
     "title": "Default Title",
     "available": true,
     "price": "26.00"
-   }
-  }
- },
- "9886161731860": {
-  "title": "Riftbound - League of Legends TCG: Origins Booster Display",
-  "handle": "riftbound-league-of-legends-tcg-origins-booster-display",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/OriginsBD.png?v=1749596238",
-  "variants": {
-   "50953516876052": {
-    "title": "Default Title",
-    "available": false,
-    "price": "150.00"
    }
   }
  },
@@ -1364,18 +1340,6 @@
     "title": "Default Title",
     "available": true,
     "price": "25.00"
-   }
-  }
- },
- "9886499668244": {
-  "title": "Dragon Shield Perfect Fit Sleeves - Clear",
-  "handle": "dragonshield-perfect-fit",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/Perfectfit.png?v=1749658838",
-  "variants": {
-   "50955129880852": {
-    "title": "Default Title",
-    "available": false,
-    "price": "4.00"
    }
   }
  },
