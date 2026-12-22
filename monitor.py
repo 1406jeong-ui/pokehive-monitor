@@ -49,6 +49,7 @@ BUY_QTYS = [int(q) for q in (os.getenv("BUY_QTYS") or "1,2,5,6").split(",") if q
 GRADED_REGEX = (
     r"\b(PSA|BGS|BVG|CGC|SGC|TAG|PCG|ACE|GMA|HGA|AGS|CSG|ARS|MNT)\b"
     r"(\s+(GEM\s*(MT|MINT)|MINT|NM-MT|PRISTINE|AUTH(ENTIC)?))?\s*\d{1,2}(\.\d)?\b"
+    r"|\bbeckett\b|\bblack label\b|\bgraded\b|\bslab(bed)?\b"
 )
 
 # 카드 상품 제목 패턴 (굿즈를 걸러내기 위함)
@@ -82,6 +83,8 @@ STORES = [
         "name": "Kollect Korner",
         "url": "https://www.kollectkorner.com",
         "state": "state_kollectkorner.json",
+        # 피규어·책·아크릴 케이스·슬리브 등 굿즈 제외: 카드 상품 분류만 알림
+        "include_type_regex": r"^(booster boxes|booster packs|collector boxes|playable decks)",
         "mode": "new",
         "pages": 2,
         "keywords": ["pokemon", "one piece"],
