@@ -144,6 +144,18 @@
    }
   }
  },
+ "10393093079257": {
+  "title": "Pokemon Catch! Figure Keyring Blind Box",
+  "handle": "kw-pokemon-catch-kc-blind",
+  "image": "https://cdn.shopify.com/s/files/1/0096/8736/7740/files/4fd788b0a406c74a29cd24b41b7d67f312f9d24e3fd9f0e8464897be18d333bf.jpg?v=1797532705",
+  "variants": {
+   "51512871420121": {
+    "title": "Default Title",
+    "available": true,
+    "price": "9.99"
+   }
+  }
+ },
  "10546571346137": {
   "title": "Charmander Pokémon Collector Bundle",
   "handle": "charmander-pokemon-collector-bundle",
@@ -213,18 +225,6 @@
     "title": "Default Title",
     "available": true,
     "price": "25.99"
-   }
-  }
- },
- "10393093079257": {
-  "title": "Pokemon Catch! Figure Keyring Blind Box",
-  "handle": "kw-pokemon-catch-kc-blind",
-  "image": "https://cdn.shopify.com/s/files/1/0096/8736/7740/files/4fd788b0a406c74a29cd24b41b7d67f312f9d24e3fd9f0e8464897be18d333bf.jpg?v=1797532705",
-  "variants": {
-   "51512871420121": {
-    "title": "Default Title",
-    "available": true,
-    "price": "9.99"
    }
   }
  },
