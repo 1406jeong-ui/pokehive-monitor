@@ -42,7 +42,7 @@
   "variants": {
    "53918692868372": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "60.00"
    }
   }
