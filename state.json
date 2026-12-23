@@ -1,4 +1,100 @@
 {
+ "12859234550078": {
+  "title": "Pre-Release Stamped CGC Pristine 10 Auto 10 Luci Christian Signed Nami OP04-011",
+  "handle": "ebay-278148483286",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_f4972b9f-b4df-4ad9-8216-b301689e952a.jpg?v=1798063241",
+  "variants": {
+   "55450591428926": {
+    "title": "Default Title",
+    "available": true,
+    "price": "332.49"
+   }
+  }
+ },
+ "12859234484542": {
+  "title": "JSA Signed Dan Green Funko Pop Vinyl YuGiOh Dark Paladin New York Comic Con",
+  "handle": "ebay-287561678264",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_b58b4b8f-3a73-4f62-b1a8-41867c821653.jpg?v=1798063239",
+  "variants": {
+   "55450591297854": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12859234451774": {
+  "title": "Pre-Release Stamped CGC Authentic Auto 10 Luci Christian Signed Nami OP04-011",
+  "handle": "ebay-278148481167",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_2e3ce95c-3554-4261-9645-d3a986581ae9.jpg?v=1798063238",
+  "variants": {
+   "55450591232318": {
+    "title": "Default Title",
+    "available": true,
+    "price": "189.99"
+   }
+  }
+ },
+ "12859234386238": {
+  "title": "PSA GEM 10 Dameon Clarke SIGNED  Ultimate Lifeform Cell BT2-068 LEADER ALT ART",
+  "handle": "ebay-278429546049",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_6ac6a0b3-01dc-4de6-bcf9-71779f629e64.jpg?v=1798063236",
+  "variants": {
+   "55450591134014": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12859234320702": {
+  "title": "PSA AUTH Wayne Grayson SIGNED Lance's Kingdra 102/141 Pokemon VS Japanese 1ST ED",
+  "handle": "ebay-287622784772",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_60eefde4-9c2f-4d6b-a4d3-63a22f9164c9.jpg?v=1798063234",
+  "variants": {
+   "55450591035710": {
+    "title": "Default Title",
+    "available": true,
+    "price": "189.99"
+   }
+  }
+ },
+ "12859234189630": {
+  "title": "Dance Dance Revolution Ultramix, Platinum Hits (Microsoft Xbox, 2003) CIB, NTSC",
+  "handle": "ebay-940117787855",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_b07718ef-e43b-451f-8dcf-fe4667f77bd2.jpg?v=1798063231",
+  "variants": {
+   "55450590708030": {
+    "title": "Default Title",
+    "available": true,
+    "price": "5.70"
+   }
+  }
+ },
+ "12859234091326": {
+  "title": "CGC 9.5 Eric Stuart SIGNED Charizard GX SM211 Sm: Hidden Fates Black Star Promo",
+  "handle": "ebay-287739952236",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_206d9e2a-6af1-47a6-900b-a16c85acfcaa.jpg?v=1798063229",
+  "variants": {
+   "55450590413118": {
+    "title": "Default Title",
+    "available": true,
+    "price": "104.49"
+   }
+  }
+ },
+ "12859233927486": {
+  "title": "PSA AUTH AUTO Eric Stuart SIGNED Charizard V 153/172 Brilliant Stars Full Art",
+  "handle": "ebay-285754416554",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_482d7fee-0a02-4565-b753-cf49eb657cc3.png?v=1798063225",
+  "variants": {
+   "55450590019902": {
+    "title": "Default Title",
+    "available": true,
+    "price": "151.99"
+   }
+  }
+ },
  "12859231240510": {
   "title": "PSA Auth Dan Green SIGNED Token Yami Yugi & Dark Magician TKN5-EN006 Yu-Gi-Oh",
   "handle": "ebay-278429544685",
@@ -5527,18 +5623,6 @@
    "55450142736702": {
     "title": "Default Title",
     "available": true,
-    "price": "7.60"
-   }
-  }
- },
- "12859126612286": {
-  "title": "LEGO The Incredibles - Microsoft Xbox One",
-  "handle": "ebay-287772455236",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_78b8031e-9fcf-4fbc-bf9f-3064f48fa855.jpg?v=1798051244",
-  "variants": {
-   "55450142703934": {
-    "title": "Default Title",
-    "available": false,
     "price": "7.60"
    }
   }
@@ -35490,7 +35574,7 @@
   "variants": {
    "54973318463806": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "35.99"
    }
   }
