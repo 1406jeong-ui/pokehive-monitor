@@ -1,8 +1,80 @@
 {
+ "12859012645182": {
+  "title": "CGC Authentic Auto 10 Signed Colleen Clinkenbeard Monkey.D.Luffy OP10-111 Foil",
+  "handle": "ebay-287427444574",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_2d3f66b6-9681-4dd1-8633-eaa23a27ad80.jpg?v=1798035354",
+  "variants": {
+   "55449479610686": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12859012579646": {
+  "title": "PSA Signed Leah AppleBaum Erika's Exeggcute 043/132 Gym Heroes Regular 1st Ed",
+  "handle": "ebay-277297148230",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_0ec31b74-5e2f-46bc-8a6d-ac2f74922067.jpg?v=1798035353",
+  "variants": {
+   "55449479512382": {
+    "title": "Default Title",
+    "available": true,
+    "price": "104.49"
+   }
+  }
+ },
+ "12859012481342": {
+  "title": "CGC AUTH AUTO 10 Mark Hildreth SIGNED Resource-Gundam C+ Newtype Rising R-004",
+  "handle": "ebay-287791213573",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_a927d969-492a-4829-97ce-c1ae4a2e3a96.jpg?v=1798035346",
+  "variants": {
+   "55449479315774": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12859012448574": {
+  "title": "CGC PRISTINE 10 AUTO 10 Mark Hildreth Heero Yuy Resource RP-024 FOIL Gundam",
+  "handle": "ebay-940158881506",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_b1a2c5fa-2bdb-4431-ada3-788fab124b55.jpg?v=1798035344",
+  "variants": {
+   "55449479283006": {
+    "title": "Default Title",
+    "available": true,
+    "price": "208.99"
+   }
+  }
+ },
+ "12859012415806": {
+  "title": "CGC AU AUTO 10 Ted Lewis SIGNED Giovanni's Persian 8/132 Gym Challenge Holo 2000",
+  "handle": "ebay-940018872250",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_464b92a8-bbd2-45b9-9c90-5ca38336a7db.jpg?v=1798035341",
+  "variants": {
+   "55449475940670": {
+    "title": "Default Title",
+    "available": true,
+    "price": "189.99"
+   }
+  }
+ },
+ "12859012284734": {
+  "title": "JSA Authentic Dan Green SIGNED Funko Pop! Vinyl Yu-Gi-Oh! - Yami Yugi #387",
+  "handle": "ebay-940185181402",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_970a0417-7d7c-4eea-bc26-7c4e6da1232e.jpg?v=1798035336",
+  "variants": {
+   "55449475776830": {
+    "title": "Default Title",
+    "available": true,
+    "price": "75.99"
+   }
+  }
+ },
  "12859012219198": {
   "title": "PSA 10 Schemmel SS4 Son Goku, to Hell and Back DBS Power Absorbed BT20-063",
   "handle": "ebay-276728373468",
-  "image": null,
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_23bdf1f8-e594-4eec-ac84-26984046bab5.png?v=1798035334",
   "variants": {
    "55449475678526": {
     "title": "Default Title",
@@ -26,7 +98,7 @@
  "12859012153662": {
   "title": "PSA Signed Dan Green Yu-Gi-Oh! Monster Reborn LART-EN001 Limited Edition",
   "handle": "ebay-276514952818",
-  "image": null,
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_0907ca4d-0bb5-4cb6-ab30-a67a634e68bf.png?v=1798035328",
   "variants": {
    "55449475580222": {
     "title": "Default Title",
@@ -6323,18 +6395,6 @@
    }
   }
  },
- "12858761249086": {
-  "title": "CGC Pristine 10 Chris Sabat Autographed  Roronoa Zoro (Parallel) ST21-015",
-  "handle": "ebay-287661614363",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_4bea065e-1037-4351-8682-863c297cfae1.jpg?v=1798022125",
-  "variants": {
-   "55447603544382": {
-    "title": "Default Title",
-    "available": true,
-    "price": "208.99"
-   }
-  }
- },
  "12858748961086": {
   "title": "CGC AUTH AUTO 10 Sean Schemmel SIGNED Triple Flash SS4 Son Goku BT4-003 SPR",
   "handle": "ebay-940127807862",
@@ -8984,6 +9044,18 @@
     "title": "Default Title",
     "available": true,
     "price": "104.49"
+   }
+  }
+ },
+ "12858305544510": {
+  "title": "CGC Authentic Signed Brian Donovan Davis Motomiya (Alternate Art) BT3-093 R",
+  "handle": "ebay-277679628346",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_8cae3999-180d-4062-a2a5-e3f18b520803.jpg?v=1798016738",
+  "variants": {
+   "55442000838974": {
+    "title": "Default Title",
+    "available": true,
+    "price": "85.49"
    }
   }
  },
