@@ -1,4 +1,100 @@
 {
+ "12859231011134": {
+  "title": "JSA Signed Matthew Labyorteaux Funko Pop Vinyl YuGiOh Elemental Hero Neos #1870",
+  "handle": "ebay-287561674168",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_c63c10f4-9d31-445b-b61b-5393c8a54336.jpg?v=1798062941",
+  "variants": {
+   "55450573472062": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12859230945598": {
+  "title": "JSA Signed David Felss Funko Pop Vinyl Cartoon Network Chicken #1072",
+  "handle": "ebay-287561673421",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_7b546bfa-c681-4ba2-b86d-1faade022965.jpg?v=1798062940",
+  "variants": {
+   "55450573340990": {
+    "title": "Default Title",
+    "available": true,
+    "price": "85.49"
+   }
+  }
+ },
+ "12859230912830": {
+  "title": "JSA Signed Kyle Hebert Funko Pop Dragon Ball Son Gohan Beast #1703",
+  "handle": "ebay-278337104770",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_38f0c243-34e7-4ae0-8fb2-6a48c859927e.jpg?v=1798062938",
+  "variants": {
+   "55450573308222": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12859230847294": {
+  "title": "CGC 9.5 AUTO 10 Eric Stuart SIGNED Charizard V SWSH050 Holo Black Star Promo",
+  "handle": "ebay-940090061798",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_cd31b022-2c2c-465f-bb77-7d9516a2eceb.jpg?v=1798062934",
+  "variants": {
+   "55450573111614": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12859230814526": {
+  "title": "Dead or Alive 3 (Microsoft Xbox, 2001) Complete In Box, NTSC",
+  "handle": "ebay-940117783233",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_97d89d31-1e8b-4e2e-bf7f-a9e80ae48f4b.jpg?v=1798062931",
+  "variants": {
+   "55450573078846": {
+    "title": "Default Title",
+    "available": true,
+    "price": "9.50"
+   }
+  }
+ },
+ "12859230781758": {
+  "title": "CGC AUTHENTIC Eric Stuart SIGNED Charizard V SWSH050 Holo Black Star Promo 2020",
+  "handle": "ebay-287728004011",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_aef9c4b1-a046-44c9-a436-6af92e1ce8f9.jpg?v=1798062929",
+  "variants": {
+   "55450573046078": {
+    "title": "Default Title",
+    "available": true,
+    "price": "104.49"
+   }
+  }
+ },
+ "12859230716222": {
+  "title": "CGC AUTH AUTO 10 Marc Thompson SIGNED Gengar Cosmos Holo 057/091 Trick or Trade",
+  "handle": "ebay-287785736449",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_c52d964a-286b-47dd-a82b-9a5f2d534486.jpg?v=1798062927",
+  "variants": {
+   "55450572849470": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
+ "12859230650686": {
+  "title": "PSA AUTH AUTO Eric Stuart SIGNED Charizard V SWSH050 Holo Black Star Promo 2020",
+  "handle": "ebay-285750920083",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_f5acec66-d544-457d-a41b-a2fcbef7a6bd.png?v=1798062925",
+  "variants": {
+   "55450572652862": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
  "12859227111742": {
   "title": "JSA Signed Sam Vincent Funko Pop Vinyl Cartoon Network Edd Double D #1898",
   "handle": "ebay-287561667756",
@@ -5382,7 +5478,7 @@
   "variants": {
    "55450142703934": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "7.60"
    }
   }
