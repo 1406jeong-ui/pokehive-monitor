@@ -77,6 +77,11 @@ STORES = [
         "state": "state.json",
         "mode": "all",
         "keywords": POKEHIVE_KEYWORDS,
+        # 이베이에서 옮겨 온 사인 카드·등급 카드(슬랩)·사인 펀코 등은 제외
+        # (태그 Ebay / signed / slabs, 또는 제목에 PSA·CGC·JSA·Signed·Auto·Funko 등)
+        "exclude_type_regex": r"\bebay\b|\bsigned\b|\bslabs?\b|playmats?|\bpins\b",
+        "exclude_regex": GRADED_REGEX + r"|\bjsa\b|\bsigned\b|\bauto(graph)?\b|funko|uncut sheet|"
+                         r"play ?/? ?mat|desk mat|yu-?gi-?oh",
         "color_new": 0x3498DB,
     },
     {
