@@ -1,4 +1,88 @@
 {
+ "12857061179710": {
+  "title": "JSA Signed Elizabeth Maxwell Funko Pop! Dragon Ball Super Saiyan Caulifla 816",
+  "handle": "ebay-276827832704",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_31a99459-1885-4d27-9c3e-4650470985f3.jpg?v=1797992756",
+  "variants": {
+   "55437851722046": {
+    "title": "Default Title",
+    "available": true,
+    "price": "85.49"
+   }
+  }
+ },
+ "12857061081406": {
+  "title": "JSA Signed Dave Wittenberg Funko Naruto Shippuden Kakashi Hatake AAA w Protector",
+  "handle": "ebay-276827831276",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_fbc61ff7-1c67-4d19-a7a5-d1ffb7ba244e.jpg?v=1797992754",
+  "variants": {
+   "55437851590974": {
+    "title": "Default Title",
+    "available": true,
+    "price": "189.99"
+   }
+  }
+ },
+ "12857060983102": {
+  "title": "PSA Signed Marc Thompson Camerupt EX Deoxys 4/107 Holo Rare Maxie",
+  "handle": "ebay-276747605502",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_8b43a911-99bb-476d-be68-5e4d3a3e8c75.png?v=1797992753",
+  "variants": {
+   "55437851525438": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
+ "12857060917566": {
+  "title": "JSA Signed Dameon Clarke Funko Pop! Vinyl: DBZ Perfect Cell 13 with Protector",
+  "handle": "ebay-286280835718",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_9153999f-8b8a-4664-80da-9ff8f5f73896.jpg?v=1797992751",
+  "variants": {
+   "55437851459902": {
+    "title": "Default Title",
+    "available": true,
+    "price": "142.49"
+   }
+  }
+ },
+ "12857060852030": {
+  "title": "JSA Signed Alyson Rosenfeld Funko Pikachu Diamond 842 2021 NYCC w Protector",
+  "handle": "ebay-286280820701",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_63033c9f-d65e-4b59-8e46-4244a5b22f86.jpg?v=1797992749",
+  "variants": {
+   "55437851394366": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
+ "12857060786494": {
+  "title": "JSA Monica Rial Funko 374 My Hero Academia Tsuyu Asui NYCC Fall Con w Protector",
+  "handle": "ebay-286280818538",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_a24062ac-7dfb-4e1d-959c-9ae240346b7f.jpg?v=1797992747",
+  "variants": {
+   "55437851328830": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
+ "12857060720958": {
+  "title": "CGC AUTHENTIC AUTO 10 Eric Vale SIGNED Sanji 25th Anniv. OP01-013 One Piece",
+  "handle": "ebay-287672576322",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_c57348b9-90a6-425d-99d0-6cb7ef128fbc.jpg?v=1797992745",
+  "variants": {
+   "55437851263294": {
+    "title": "Default Title",
+    "available": true,
+    "price": "132.99"
+   }
+  }
+ },
  "12857060622654": {
   "title": "JSA Christopher Sabat Funko Dragon Ball Super Saiyan 2 Vegeta with Protector",
   "handle": "ebay-276827811059",
@@ -306,7 +390,7 @@
   "variants": {
    "55437839958334": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "123.49"
    }
   }
