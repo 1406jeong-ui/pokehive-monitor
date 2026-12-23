@@ -7058,18 +7058,6 @@
    }
   }
  },
- "14792352137579": {
-  "title": "One Piece TCG: \"Paramount War\" Starter Deck EX -Luffy & Ace- [ST-30] [English]",
-  "handle": "one-piece-tcg-st-30-paramount-war-starter-deck-ex-luffy-and-ace-st-30-english",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-paramount-war-starter-deck-ex-luffy-ace-st-30-english-pre-order-agd-1228258098.webp?v=1774040186",
-  "variants": {
-   "52463189098859": {
-    "title": "Default Title",
-    "available": false,
-    "price": "25.80"
-   }
-  }
- },
  "14868305641835": {
   "title": "One Piece TCG: Mini Tin - Mini Case Set - Luffy/Shanks/Hancock",
   "handle": "one-piece-tcg-mini-tin-mini-case-set-luffy-shanks-hancock",
@@ -8454,6 +8442,18 @@
     "title": "Default Title",
     "available": false,
     "price": "164.99"
+   }
+  }
+ },
+ "14792352137579": {
+  "title": "One Piece TCG: \"Paramount War\" Starter Deck EX -Luffy & Ace- [ST-30] [English]",
+  "handle": "one-piece-tcg-st-30-paramount-war-starter-deck-ex-luffy-and-ace-st-30-english",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-paramount-war-starter-deck-ex-luffy-ace-st-30-english-pre-order-agd-1228258098.webp?v=1774040186",
+  "variants": {
+   "52463189098859": {
+    "title": "Default Title",
+    "available": false,
+    "price": "25.80"
    }
   }
  }
