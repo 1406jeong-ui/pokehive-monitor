@@ -7029,23 +7029,6 @@
    }
   }
  },
- "14847419580779": {
-  "title": "One Piece TCG: The Time Of Battle Booster Display Box (OP-16)",
-  "handle": "one-piece-tcg-title-tba-booster-display-box-op-16",
-  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-the-time-of-battle-booster-display-box-op-16-pre-order-gts-1232517127.webp?v=1776293291",
-  "variants": {
-   "52623658189163": {
-    "title": "Wave 1",
-    "available": false,
-    "price": "175.14"
-   },
-   "52623658221931": {
-    "title": "Wave 2",
-    "available": false,
-    "price": "176.67"
-   }
-  }
- },
  "15347581026667": {
   "title": "One Piece TCG: (DP-13) The Dominance of God Double Pack Set Vol. 13",
   "handle": "one-piece-tcg-dp-13-the-dominance-of-god-double-pack-set-vol-13",
@@ -8454,6 +8437,23 @@
     "title": "Default Title",
     "available": false,
     "price": "62.09"
+   }
+  }
+ },
+ "14847419580779": {
+  "title": "One Piece TCG: The Time Of Battle Booster Display Box (OP-16)",
+  "handle": "one-piece-tcg-title-tba-booster-display-box-op-16",
+  "image": "https://cdn.shopify.com/s/files/1/0565/9705/3645/files/gamers-guild-az-one-piece-tcg-one-piece-tcg-the-time-of-battle-booster-display-box-op-16-pre-order-gts-1232517127.webp?v=1776293291",
+  "variants": {
+   "52623658189163": {
+    "title": "Wave 1",
+    "available": false,
+    "price": "175.14"
+   },
+   "52623658221931": {
+    "title": "Wave 2",
+    "available": false,
+    "price": "176.67"
    }
   }
  }
