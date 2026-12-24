@@ -330,7 +330,7 @@
   "variants": {
    "52031723340052": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "9.00"
    }
   }
@@ -342,7 +342,7 @@
   "variants": {
    "52031722127636": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "10.00"
    }
   }
