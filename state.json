@@ -1,4 +1,100 @@
 {
+ "12862391812414": {
+  "title": "CGC Gem Mint 10 Signed Ted Lewis Gastly 092/165 Scarlet Violet 151 Reverse Holo",
+  "handle": "ebay-278094718476",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_51f4b1f3-4e21-4a8c-8d14-b754de895a27.jpg?v=1798144242",
+  "variants": {
+   "55475540721982": {
+    "title": "Default Title",
+    "available": true,
+    "price": "104.49"
+   }
+  }
+ },
+ "12862391746878": {
+  "title": "PSA Signed Dan Green Dark Burning Magic Legendary Decks II LDK2-ENS05 Limited Ed",
+  "handle": "ebay-287275887860",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_62bf89c1-1cbf-4325-81bb-3db8ae930fb6.jpg?v=1798144240",
+  "variants": {
+   "55475540656446": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12862391681342": {
+  "title": "PSA Signed Eric Stuart Lord of D. BPT-004 2002 Collectors Tin Limited Edition",
+  "handle": "ebay-287275879089",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_6350ee71-09c1-41a1-88c0-83569750bee8.jpg?v=1798144238",
+  "variants": {
+   "55475540590910": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
+ "12862391615806": {
+  "title": "PSA Signed Michele Knotz Pokémon Misty's Tentacool 057/132 Gym Heroes Regular",
+  "handle": "ebay-287275876959",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_27d7d453-3d04-4b82-82f9-2082ee738ab6.jpg?v=1798144237",
+  "variants": {
+   "55475540525374": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
+ "12862391517502": {
+  "title": "PSA Signed Megan Hollingshead YuGiOh! Art Token Mai Valentine Legendary Duelists",
+  "handle": "ebay-287275867853",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_d716e87d-0160-4c09-903c-6b89d14dc7e1.jpg?v=1798144235",
+  "variants": {
+   "55475540427070": {
+    "title": "Default Title",
+    "available": true,
+    "price": "94.99"
+   }
+  }
+ },
+ "12862391451966": {
+  "title": "PSA Authentic Auto Signed Lex Lang Digimon Omnimon BT1-084 SR Alternative Art",
+  "handle": "ebay-277899638574",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_4ca3f391-4c61-4fc3-ba18-917dd69f9152.jpg?v=1798144232",
+  "variants": {
+   "55475540361534": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12862391386430": {
+  "title": "PSA Signed Wayne Grayson Pokemon Machop 53/108 Power Keepers Reverse Holo",
+  "handle": "ebay-277899629925",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_4e5554a2-f587-4fff-8a4c-00223eabde95.jpg?v=1798144230",
+  "variants": {
+   "55475540263230": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12862391320894": {
+  "title": "PSA Leah Applebaum Signed Erika's Clefairy 40/132 Gym Challenge Regular 1st Ed",
+  "handle": "ebay-287275862703",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_135df44c-956c-46e8-ba6c-eeb22dba4491.jpg?v=1798144229",
+  "variants": {
+   "55475540230462": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
  "12862380671294": {
   "title": "PSA Wayne Grayson Signed Time Wizard RP01-EN035 Retro Pack (2020 Date Reprint)",
   "handle": "ebay-277899627880",
@@ -2106,7 +2202,7 @@
   "variants": {
    "55474384601406": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "11.40"
    }
   }
