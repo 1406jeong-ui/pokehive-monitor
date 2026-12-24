@@ -287,30 +287,6 @@
    }
   }
  },
- "10133974024468": {
-  "title": "White Flare Booster Pack",
-  "handle": "white-flare-booster-pack",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/whiteflareboosterpack.png?v=1772598306",
-  "variants": {
-   "52031723340052": {
-    "title": "Default Title",
-    "available": false,
-    "price": "9.00"
-   }
-  }
- },
- "10133973729556": {
-  "title": "Black Bolt Booster Pack",
-  "handle": "black-bolt-booster-pack",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/BlackBoltBoosterPack.png?v=1772598139",
-  "variants": {
-   "52031722127636": {
-    "title": "Default Title",
-    "available": false,
-    "price": "10.00"
-   }
-  }
- },
  "15577293029652": {
   "title": "Unova Mini Tin Display",
   "handle": "unova-mini-tin-display-1",
@@ -692,18 +668,6 @@
     "title": "Default Title",
     "available": true,
     "price": "110.00"
-   }
-  }
- },
- "10350754496788": {
-  "title": "Yu-Gi-Oh!: Magnificent Maestros",
-  "handle": "yu-gi-oh-magnificent-maestros",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/MagMaestro.png?v=1787293294",
-  "variants": {
-   "53701369856276": {
-    "title": "Default Title",
-    "available": false,
-    "price": "25.00"
    }
   }
  },
