@@ -144,54 +144,6 @@
    }
   }
  },
- "10546576654553": {
-  "title": "Squirtle Pokémon Collector Bundle",
-  "handle": "squirtle-pokemon-collector-bundle",
-  "image": "https://cdn.shopify.com/s/files/1/0096/8736/7740/files/squirtle_bundle.png?v=1797629956",
-  "variants": {
-   "52378209911001": {
-    "title": "Default Title",
-    "available": false,
-    "price": "25.99"
-   }
-  }
- },
- "10546572722393": {
-  "title": "Jigglypuff Pokémon Collector Bundle",
-  "handle": "jigglypuff-pokemon-collector-bundle",
-  "image": "https://cdn.shopify.com/s/files/1/0096/8736/7740/files/jigglypuff_bundle.png?v=1797629956",
-  "variants": {
-   "52378190119129": {
-    "title": "Default Title",
-    "available": false,
-    "price": "25.99"
-   }
-  }
- },
- "10546576163033": {
-  "title": "Psyduck Pokémon Collector Bundle",
-  "handle": "psyduck-pokemon-collector-bundle",
-  "image": "https://cdn.shopify.com/s/files/1/0096/8736/7740/files/psyduck_bundle.png?v=1797629956",
-  "variants": {
-   "52378208501977": {
-    "title": "Default Title",
-    "available": false,
-    "price": "25.99"
-   }
-  }
- },
- "10546562531545": {
-  "title": "Bulbasaur Pokémon Collector Bundle",
-  "handle": "bulbasaur-pokemon-collector-bundle",
-  "image": "https://cdn.shopify.com/s/files/1/0096/8736/7740/files/Bublbasaur_bundle.png?v=1797629956",
-  "variants": {
-   "52378089324761": {
-    "title": "Default Title",
-    "available": false,
-    "price": "25.99"
-   }
-  }
- },
  "9031786954969": {
   "title": "World's Smallest Simon",
   "handle": "worlds-smallest-simon",
