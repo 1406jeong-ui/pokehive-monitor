@@ -35,7 +35,7 @@
    },
    "52190711513305": {
     "title": "Charmander",
-    "available": true,
+    "available": false,
     "price": "11.99"
    },
    "52190711546073": {
@@ -151,7 +151,7 @@
   "variants": {
    "52378182353113": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "25.99"
    }
   }
