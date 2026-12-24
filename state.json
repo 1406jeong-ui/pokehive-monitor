@@ -1,4 +1,16 @@
 {
+ "12862402560318": {
+  "title": "CGC MINT+ 9.5 Auto 10 Dan Green Team Rocket's Tyranitar Prerelease Stamp 096/182",
+  "handle": "ebay-278094732413",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_7dbc1a2e-50e7-4655-8860-687c6e76f081.jpg?v=1798144528",
+  "variants": {
+   "55475602456894": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
  "12862393385278": {
   "title": "PSA Signed Wayne Grayson Pokemon TCG Aerodactyl Fossil 1 Unlimited Holo Rare",
   "handle": "ebay-277899677099",
@@ -2287,18 +2299,6 @@
    "55474384634174": {
     "title": "Default Title",
     "available": true,
-    "price": "11.40"
-   }
-  }
- },
- "12862227054910": {
-  "title": "Star Wars Jedi Knight Collection - Nintendo Switch Game + Box",
-  "handle": "ebay-287800244230",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_00e46b1e-d1b1-4931-a9a3-1f8b98083ab5.jpg?v=1798140027",
-  "variants": {
-   "55474384601406": {
-    "title": "Default Title",
-    "available": false,
     "price": "11.40"
    }
   }
@@ -38996,6 +38996,18 @@
     "title": "Default Title",
     "available": true,
     "price": "142.49"
+   }
+  }
+ },
+ "12859193655614": {
+  "title": "CGC AU AUTO 10 Matthew Labyorteaux SIGNED Generation Next LED6-EN014 1st Edition",
+  "handle": "ebay-287049184992",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_5bd1c093-8747-4861-a9b7-df1bdf5a052c.jpg?v=1798059939",
+  "variants": {
+   "55450449740094": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
    }
   }
  },
