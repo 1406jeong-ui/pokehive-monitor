@@ -1,16 +1,4 @@
 {
- "15451256258836": {
-  "title": "30th Celebration Battle Deck",
-  "handle": "30th-celebration-battle-deck",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/30deck.png?v=1793471709",
-  "variants": {
-   "67952013607188": {
-    "title": "Default Title",
-    "available": false,
-    "price": "22.00"
-   }
-  }
- },
  "10360557732116": {
   "title": "Delta Reign: Booster Display",
   "handle": "delta-reign-booster-display",
@@ -155,18 +143,6 @@
    }
   }
  },
- "15445921235220": {
-  "title": "Star Trek - Draft Night",
-  "handle": "star-trek-draft-night",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/aasdsdaasd.png?v=1793225332",
-  "variants": {
-   "67926317236500": {
-    "title": "Default Title",
-    "available": false,
-    "price": "85.00"
-   }
-  }
- },
  "10389480079636": {
   "title": "30th Celebration Figure Collection (Random Style)",
   "handle": "30th-celebration-figure-collection-random-style",
@@ -236,18 +212,6 @@
     "title": "Default Title",
     "available": true,
     "price": "26.00"
-   }
-  }
- },
- "15626148806932": {
-  "title": "Mox Sapphire - Matte Dual Art Sleeves",
-  "handle": "mox-sapphire-matte-dual-art-sleeves",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/xccvrfgtd.png?v=1797530278",
-  "variants": {
-   "69115736162580": {
-    "title": "Default Title",
-    "available": false,
-    "price": "18.00"
    }
   }
  },
@@ -611,18 +575,6 @@
    }
   }
  },
- "15485207707924": {
-  "title": "My Little Pony Trading Card Game: Hearth's Warming Eve Collector Bundle",
-  "handle": "my-little-pony-trading-card-game-hearths-warming-eve-collector-bundle",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/fewwrewrwre.png?v=1794611456",
-  "variants": {
-   "68087457448212": {
-    "title": "Default Title",
-    "available": false,
-    "price": "7.00"
-   }
-  }
- },
  "15474345738516": {
   "title": "Final Fantasy TCG: Memories of Life Booster Box",
   "handle": "final-fantasy-tcg-memories-of-life-booster-box",
@@ -647,42 +599,6 @@
    }
   }
  },
- "15451356692756": {
-  "title": "My Little Pony Trading Card Game: Hearth's Warming Eve Collector Box",
-  "handle": "my-little-pony-trading-card-game-hearths-warming-eve-collector-box",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/mglkfmgf.png?v=1793471932",
-  "variants": {
-   "67952378937620": {
-    "title": "Default Title",
-    "available": false,
-    "price": "17.00"
-   }
-  }
- },
- "15451260616980": {
-  "title": "My Little Pony Trading Card Game: Hearth's Warming Eve Gift Box",
-  "handle": "my-little-pony-gift",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/mlpc.png?v=1793471860",
-  "variants": {
-   "67952032088340": {
-    "title": "Default Title",
-    "available": false,
-    "price": "87.00"
-   }
-  }
- },
- "15451258290452": {
-  "title": "My Little Pony Trading Card Game: Hearth's Warming Eve Booster Display",
-  "handle": "my-little-pony",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/asddasda.png?v=1793471770",
-  "variants": {
-   "67952024518932": {
-    "title": "Default Title",
-    "available": false,
-    "price": "36.00"
-   }
-  }
- },
  "10350699610388": {
   "title": "Palworld TCG: Legends Awaken: Booster Display",
   "handle": "palworld-tcg-legends-awaken-booster-display",
@@ -691,42 +607,6 @@
    "53701292097812": {
     "title": "Default Title",
     "available": true,
-    "price": "40.00"
-   }
-  }
- },
- "15445921464596": {
-  "title": "Star Trek Commander Deck - Klingon Fury",
-  "handle": "star-trek-commander-deck-klingon-fury",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/ljkkkljkj.png?v=1793225756",
-  "variants": {
-   "67926317531412": {
-    "title": "Default Title",
-    "available": false,
-    "price": "40.00"
-   }
-  }
- },
- "15445921399060": {
-  "title": "Star Trek Commander Deck - Federation Fleet",
-  "handle": "star-trek-commander-deck-federation-fleet",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/jkljkljl.png?v=1793225664",
-  "variants": {
-   "67926317400340": {
-    "title": "Default Title",
-    "available": false,
-    "price": "40.00"
-   }
-  }
- },
- "15445921267988": {
-  "title": "Star Trek Scene Box Set",
-  "handle": "star-trek-scene-box-set",
-  "image": "https://cdn.shopify.com/s/files/1/0766/4448/3348/files/ertreterret.png?v=1793225405",
-  "variants": {
-   "67926317269268": {
-    "title": "Default Title",
-    "available": false,
     "price": "40.00"
    }
   }
