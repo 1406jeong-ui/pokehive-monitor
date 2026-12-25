@@ -367,6 +367,18 @@
    }
   }
  },
+ "9332140540212": {
+  "title": "Nanoblock - Pokemon RS Series - Ceruledge Building Kit",
+  "handle": "nanoblock-pokemon-rs-series-ceruledge-building-kit_aec-bndi28937",
+  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4428437-3396315_2da71a03-456c-4792-824f-2fbd4ca7819e.jpg?v=1797525344",
+  "variants": {
+   "49121886732596": {
+    "title": "Default Title",
+    "available": true,
+    "price": "23.00"
+   }
+  }
+ },
  "9332140769588": {
   "title": "Nanoblock - Pokemon RS Series - Sprigatito Building Kit",
   "handle": "nanoblock-pokemon-rs-series-sprigatito-building-kit_aec-bndi24540",
@@ -652,18 +664,6 @@
     "title": "Default Title",
     "available": true,
     "price": "14.00"
-   }
-  }
- },
- "9332140540212": {
-  "title": "Nanoblock - Pokemon RS Series - Ceruledge Building Kit",
-  "handle": "nanoblock-pokemon-rs-series-ceruledge-building-kit_aec-bndi28937",
-  "image": "https://cdn.shopify.com/s/files/1/0790/7436/1652/files/4428437-3396315_2da71a03-456c-4792-824f-2fbd4ca7819e.jpg?v=1797525344",
-  "variants": {
-   "49121886732596": {
-    "title": "Default Title",
-    "available": true,
-    "price": "23.00"
    }
   }
  },
