@@ -1,4 +1,40 @@
 {
+ "12869680496958": {
+  "title": "MLB 08: The Show (Sony PSP, 2008) Complete In Box",
+  "handle": "ebay-287768442013",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_15caf6f9-71bc-4588-8791-4bb79a1bf290.jpg?v=1798211429",
+  "variants": {
+   "55504926245182": {
+    "title": "Default Title",
+    "available": true,
+    "price": "5.70"
+   }
+  }
+ },
+ "12869680431422": {
+  "title": "PSA Sam Riegel Megazowler LCJW-EN147 Legendary Collection 4: Joey's World 1st Ed",
+  "handle": "ebay-277352969350",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_4dce88ac-cb75-41f5-b09f-f84113ec9c73.jpg?v=1798211427",
+  "variants": {
+   "55504925983038": {
+    "title": "Default Title",
+    "available": true,
+    "price": "132.99"
+   }
+  }
+ },
+ "12869680365886": {
+  "title": "Nba Live 08 - PlayStation Portable Complete In Box",
+  "handle": "ebay-287768421846",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_bdaafc3e-85d0-42a7-b4f8-bda7ae9db901.jpg?v=1798211426",
+  "variants": {
+   "55504925851966": {
+    "title": "Default Title",
+    "available": true,
+    "price": "6.65"
+   }
+  }
+ },
  "12869665980734": {
   "title": "PSA AUTH Eric Stuart Signed Blue-Eyes Shining Dragon LCKC-EN008 1st Edition",
   "handle": "ebay-278421195126",
@@ -12906,7 +12942,7 @@
   "variants": {
    "55476730921278": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "20.90"
    }
   }
