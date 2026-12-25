@@ -1,4 +1,88 @@
 {
+ "12870158090558": {
+  "title": "CGC AUTO 10 Signed Eric Stuart Weedle 86/112 FireRed & LeafGreen Reverse Holo",
+  "handle": "ebay-277623424644",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_0b4e28f7-d292-4ed0-b1d2-719a6cee1ac9.jpg?v=1798224638",
+  "variants": {
+   "55505951654206": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12870157828414": {
+  "title": "CGC AUTO 10 Signed Eric Stuart Token: Kaiba (MP24-EN052) 1st Edition",
+  "handle": "ebay-287049199978",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_e69413f6-2978-44f8-a3f0-b1efed728817.jpg?v=1798224638",
+  "variants": {
+   "55505951392062": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
+ "12870157533502": {
+  "title": "De Blob - Nintendo Wii Complete In Box",
+  "handle": "ebay-940140383535",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_1119a323-c117-428e-a370-c1df4db5f5ab.jpg?v=1798224635",
+  "variants": {
+   "55505951097150": {
+    "title": "Default Title",
+    "available": true,
+    "price": "7.60"
+   }
+  }
+ },
+ "12870157238590": {
+  "title": "JAPANESE Pokemon TCG Sword And Shield Pokemon GO Special Set Box",
+  "handle": "ebay-940060686736",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_aaa3b1e3-5267-46b0-a96a-bf11b0fa23b8.jpg?v=1798224633",
+  "variants": {
+   "55505950802238": {
+    "title": "Default Title",
+    "available": true,
+    "price": "218.50"
+   }
+  }
+ },
+ "12870156910910": {
+  "title": "CGC MINT 9 Metagross 11/107 EX Deoxys Holo POKEMON 2005",
+  "handle": "ebay-940060685486",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_b32df2c8-7d87-4e9b-8d97-153efd55bf67.jpg?v=1798224631",
+  "variants": {
+   "55505950441790": {
+    "title": "Default Title",
+    "available": true,
+    "price": "332.49"
+   }
+  }
+ },
+ "12870156452158": {
+  "title": "CGC 8.5 Team Aqua's Walrein 6/95 Ex Team Magma vs Aqua Holo POKEMON 2004 swirl",
+  "handle": "ebay-287700103198",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_a83b95ac-206f-4ddc-b315-c8d5b3c7e959.jpg?v=1798224629",
+  "variants": {
+   "55505950015806": {
+    "title": "Default Title",
+    "available": true,
+    "price": "94.99"
+   }
+  }
+ },
+ "12870156091710": {
+  "title": "CGC AUTO 10 Signed Eric Stuart Brock's Scouting (179/159) Journey Together Holo",
+  "handle": "ebay-277623416982",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_e677cc72-6e8a-408d-bc5b-d3eb508f5374.jpg?v=1798224628",
+  "variants": {
+   "55505949491518": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
  "12870130794814": {
   "title": "Dragon Ball Z: Budokai Tenkaichi 2 (Nintendo Wii, 2006) No Manual",
   "handle": "ebay-287775174797",
@@ -26622,7 +26706,7 @@
   "variants": {
    "55468360040766": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "104.49"
    }
   }
