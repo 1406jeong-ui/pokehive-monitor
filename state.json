@@ -29814,7 +29814,7 @@
   "variants": {
    "55464442954046": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "246.99"
    }
   }
