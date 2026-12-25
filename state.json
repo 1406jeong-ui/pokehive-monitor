@@ -1,4 +1,16 @@
 {
+ "12870368231742": {
+  "title": "Assassin's Creed Valhalla - Standard Edition - Sony PlayStation 5 Game + Box",
+  "handle": "ebay-940143285195",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/1_1e961aaf-2cdd-4405-94b6-abde1034a48d.jpg?v=1798231526",
+  "variants": {
+   "55506288836926": {
+    "title": "Default Title",
+    "available": true,
+    "price": "11.40"
+   }
+  }
+ },
  "12870360203582": {
   "title": "PSA Signed Wayne Grayson Kunai with Chain BP03-EN210 Shatterfoil 1st Edition",
   "handle": "ebay-285843213438",
@@ -21030,7 +21042,7 @@
   "variants": {
    "55473847304510": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "12.35"
    }
   }
