@@ -271,7 +271,7 @@
   "variants": {
    "46459744747737": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "0.99"
    }
   }
