@@ -91,27 +91,27 @@
    "48433953800500": {
     "title": "S",
     "available": true,
-    "price": "24.99"
+    "price": "10.00"
    },
    "48433953833268": {
     "title": "M",
     "available": true,
-    "price": "24.99"
+    "price": "10.00"
    },
    "48433953866036": {
     "title": "L",
     "available": false,
-    "price": "24.99"
+    "price": "10.00"
    },
    "48433953898804": {
     "title": "XL",
     "available": true,
-    "price": "24.99"
+    "price": "10.00"
    },
    "48433953931572": {
     "title": "2X",
     "available": true,
-    "price": "24.99"
+    "price": "10.00"
    }
   }
  },
