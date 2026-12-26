@@ -902,7 +902,7 @@
   "variants": {
    "49189060870452": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "14.99"
    }
   }
@@ -2294,7 +2294,7 @@
   "variants": {
    "49354404135220": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "8.99"
    }
   }
@@ -3401,7 +3401,7 @@
   "variants": {
    "49131059282228": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "10.49"
    }
   }
