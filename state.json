@@ -14999,18 +14999,6 @@
    }
   }
  },
- "12862742593854": {
-  "title": "CGC AUTH AUTO 10 Signed Michele Knotz Blaziken Vmax TG15/TG30 Pokemon Full Art",
-  "handle": "ebay-287531240295",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_4c0b2a2e-883f-41e9-bf97-e2d855fe3f16.jpg?v=1798152641",
-  "variants": {
-   "55477699969342": {
-    "title": "Default Title",
-    "available": true,
-    "price": "142.49"
-   }
-  }
- },
  "12862742430014": {
   "title": "CGC 10 AUTO 10 John Gremillion Signed  Dracule Mihawk OP01-070 Alt Art One Piece",
   "handle": "ebay-278290581982",
@@ -25196,30 +25184,6 @@
     "title": "Default Title",
     "available": true,
     "price": "132.99"
-   }
-  }
- },
- "12861796221246": {
-  "title": "CGC AUTH Pokemon Topps Series 1 Eric Stuart SIGNED TV10 James - FIRST PRINT",
-  "handle": "ebay-940090068563",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_3d57899c-aef4-4041-93cc-ee579a0195aa.jpg?v=1798132236",
-  "variants": {
-   "55472046276926": {
-    "title": "Default Title",
-    "available": true,
-    "price": "85.49"
-   }
-  }
- },
- "12861796188478": {
-  "title": "CGC AU AUTO 10 Pokemon Topps Series 1 Eric Stuart SIGNED TV10 James  FIRST PRINT",
-  "handle": "ebay-940090066997",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_cea408f5-1b3e-469a-a443-85e5f71dc343.jpg?v=1798132234",
-  "variants": {
-   "55472046244158": {
-    "title": "Default Title",
-    "available": true,
-    "price": "94.99"
    }
   }
  },
@@ -58055,18 +58019,6 @@
    }
   }
  },
- "12859192770878": {
-  "title": "PSA 8 Dark Celebi 4/101 - EX Hidden Legends Holo - VINTAGE POKEMON 2004",
-  "handle": "ebay-287779715699",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_ac9545ef-c791-4e9e-a742-00aaf5acba90.jpg?v=1798059628",
-  "variants": {
-   "55450447774014": {
-    "title": "Default Title",
-    "available": false,
-    "price": "356.25"
-   }
-  }
- },
  "12859192738110": {
   "title": "PSA AUTH AUTO Eric Stuart SIGNED Poliwhirl 176/165 IR SV 151 POKEMON 2023",
   "handle": "ebay-287569906371",
@@ -68802,7 +68754,7 @@
   "variants": {
    "55449533940030": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "104.49"
    }
   }
