@@ -188,6 +188,17 @@ STORES = [
         "big_image": True,
         "color_new": 0x00BCD4,
     },
+    {
+        # 작은 카드 매장(상품 20여 개). 제목에 Pokemon / One Piece가 들어간 상품만 알림
+        "name": "Safari Zone",
+        "url": "https://safari-zone.com",
+        "state": "state_safarizone.json",
+        "mode": "all",
+        "keywords": ["pokemon", "one piece"],
+        "exclude_regex": GRADED_REGEX + r"|\bsleeves?\b|playmat|swag",
+        "big_image": True,
+        "color_new": 0x8BC34A,
+    },
 ]
 
 MAX_VARIANTS_SHOWN = 5    # 옵션이 많은 상품은 앞의 5개만 링크 표시
