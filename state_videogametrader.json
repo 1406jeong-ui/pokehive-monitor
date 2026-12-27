@@ -846,7 +846,7 @@
   "variants": {
    "40608926236727": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "6.99"
    }
   }
@@ -3080,6 +3080,18 @@
     "title": "Default Title",
     "available": false,
     "price": "1.49"
+   }
+  }
+ },
+ "15493544509495": {
+  "title": "Pokemon TCG | Mega Rayquaza ex Premium Tournament Collection - New",
+  "handle": "pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection-new",
+  "image": "https://cdn.shopify.com/s/files/1/0363/6845/files/Pokemon-Mega-Rayquaza-ex-Premium-Tournament-Collection-box_76b79a57-792c-4fae-9444-b637790b95eb.jpg?v=1798368165",
+  "variants": {
+   "68066840707127": {
+    "title": "Default Title",
+    "available": false,
+    "price": "86.99"
    }
   }
  },
