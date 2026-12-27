@@ -1,4 +1,76 @@
 {
+ "12874211000638": {
+  "title": "PSA AUTH AUTO Wayne Grayson SIGNED Jinzo RA03-EN099 Platinum Secret Rare 1st Ed.",
+  "handle": "ebay-940198738164",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_d7cb7dfc-b608-437d-a8be-9ce63e76cb67.jpg?v=1798400436",
+  "variants": {
+   "55535921135934": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12874210869566": {
+  "title": "PSA AUTH AUTO Michael Haigney SIGNED Charmander 50/82 1st Edition - Team Rocket",
+  "handle": "ebay-940198738846",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_81df974a-ad4a-4763-a2d9-627992b06cb2.jpg?v=1798400434",
+  "variants": {
+   "55535921004862": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
+ "12874210804030": {
+  "title": "PSA AUTH AUTO Joshua Seth SIGNED WarGreymon P-050 Promo Foil Digimon CCG",
+  "handle": "ebay-940198737989",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_2beb14a3-a6a0-4c1f-8283-7cc7ba2e5e99.jpg?v=1798400432",
+  "variants": {
+   "55535920906558": {
+    "title": "Default Title",
+    "available": true,
+    "price": "104.49"
+   }
+  }
+ },
+ "12874210738494": {
+  "title": "CGC 10 Typhlosion No. 157 - Neo Premium File Holo Japanese VINTAGE POKEMON 1999",
+  "handle": "ebay-287820062420",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_9eefe218-2246-4216-8278-e02ba7e12f32.jpg?v=1798400429",
+  "variants": {
+   "55535920808254": {
+    "title": "Default Title",
+    "available": true,
+    "price": "95.00"
+   }
+  }
+ },
+ "12874210672958": {
+  "title": "PSA GEM MT 10 Tyranitar EX 91/98 Full Art Holo - XY Ancient Origins",
+  "handle": "ebay-287820064397",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_0be948dc-8ec3-4c73-90aa-886a2ba8b8d1.jpg?v=1798400426",
+  "variants": {
+   "55535920709950": {
+    "title": "Default Title",
+    "available": true,
+    "price": "3325.00"
+   }
+  }
+ },
+ "12874210640190": {
+  "title": "PSA AU AUTO Michael Haigney SIGNED Blaine 17/132 1st Edition Gym Challenge Holo",
+  "handle": "ebay-287820063191",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_44624d2f-27e0-40ac-942e-259687717d1b.jpg?v=1798400424",
+  "variants": {
+   "55535920677182": {
+    "title": "Default Title",
+    "available": true,
+    "price": "284.99"
+   }
+  }
+ },
  "12874206544190": {
   "title": "CGC 10 AUTO 10 Tara Sands SIGNED Bulbasaur 133/132 IR Mega Evolution STAMPED",
   "handle": "ebay-940198735419",
@@ -116,18 +188,6 @@
     "title": "Default Title",
     "available": true,
     "price": "151.99"
-   }
-  }
- },
- "12874197532990": {
-  "title": "PSA AU Dan Green SIGNED BLS - Envoy of the Beginning QCSR   RA03-EN132 Yugioh",
-  "handle": "ebay-287820051007",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_24d6b96b-8629-45c8-8581-1e5b375f0667.jpg?v=1798399525",
-  "variants": {
-   "55535865921854": {
-    "title": "Default Title",
-    "available": true,
-    "price": "123.49"
    }
   }
  },
@@ -87318,7 +87378,7 @@
   "variants": {
    "55437980336446": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "132.99"
    }
   }
