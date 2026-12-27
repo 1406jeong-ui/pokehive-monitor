@@ -1,0 +1,2921 @@
+{
+ "15596000870582": {
+  "title": "Pokemon TCG: 30th Anniversary Binder Collection",
+  "handle": "pokemon-tcg-30th-anniversary-binder-collection",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/964699885_1938146727566802_7119011772472396277_n.jpg?v=1798338719",
+  "variants": {
+   "68648351367350": {
+    "title": "Default Title",
+    "available": false,
+    "price": "40.00"
+   }
+  }
+ },
+ "15575820271798": {
+  "title": "Pokemon TCG: 30th Anniversary Booster Bundle",
+  "handle": "pokemon-tcg-30th-anniversary-booster-bundle",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/26PEkgset487MWT_4080638b-9202-4eff-ad57-8f31e2dde119.png?v=1797528776",
+  "variants": {
+   "68437934506166": {
+    "title": "Default Title",
+    "available": false,
+    "price": "47.55"
+   }
+  }
+ },
+ "15575802282166": {
+  "title": "Pokemon TCG: 30th Anniversary Ultra Premium Collection - Set of Day and Night",
+  "handle": "pokemon-tcg-30th-anniversary-ultra-premium-collection-set-of-day-and-night-2",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/Main_Website_Product_Templat_30_1e2eea74-f0a8-4d22-9189-92ef10dab3a7.png?v=1797525901",
+  "variants": {
+   "68437875228854": {
+    "title": "Default Title",
+    "available": false,
+    "price": "570.00"
+   }
+  }
+ },
+ "15575818633398": {
+  "title": "Pokemon TCG: 30th Anniversary Poster Collection Box",
+  "handle": "pokemon-tcg-30th-anniversary-poster-collection-box-1",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/26PEkgset481MWT_9ea1f186-8a08-4041-9ca0-0f103ffc9cab.png?v=1797528695",
+  "variants": {
+   "68437927231670": {
+    "title": "Default Title",
+    "available": false,
+    "price": "18.99"
+   }
+  }
+ },
+ "15575816994998": {
+  "title": "Pokemon TCG: 30th Anniversary Figure Collection Box Set",
+  "handle": "pokemon-tcg-30th-anniversary-figure-collection-box-set-1",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/26PEkgset682MWT_84fedf68-b59c-4751-ac52-9076af13c118.png?v=1797528501",
+  "variants": {
+   "68437923561654": {
+    "title": "Default Title",
+    "available": false,
+    "price": "80.00"
+   }
+  }
+ },
+ "15572692566198": {
+  "title": "Pokemon TCG: 30th Anniversary Elite Trainer Box",
+  "handle": "pokemon-tcg-30th-anniversary-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/26PEkgset488MWT_17717210-403a-48ec-951e-e603ca0f7c8e.png?v=1794590318",
+  "variants": {
+   "68422428491958": {
+    "title": "Default Title",
+    "available": false,
+    "price": "70.01"
+   }
+  }
+ },
+ "15432024228022": {
+  "title": "Marvel HeroClix: 25th Anniversary Bundle Offer - Preorder",
+  "handle": "marvel-heroclix-25th-anniversary-bundle-offer-preorder",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/26PEkgset678MWT.png?v=1792696558",
+  "variants": {
+   "67723079712950": {
+    "title": "Default Title",
+    "available": false,
+    "price": "410.00"
+   }
+  }
+ },
+ "8745975611574": {
+  "title": "Savage Swag: Scalper T",
+  "handle": "savage-swag-scalper-t",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/unisex-classic-tee-black-front-6997d58d567af.jpg?v=1771558304",
+  "variants": {
+   "44917358821558": {
+    "title": "Black / S",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917358854326": {
+    "title": "Black / M",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917358887094": {
+    "title": "Black / L",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917358919862": {
+    "title": "Black / XL",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917358952630": {
+    "title": "Black / 2XL",
+    "available": true,
+    "price": "12.50"
+   },
+   "44917358985398": {
+    "title": "Black / 3XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "44917359018166": {
+    "title": "Black / 4XL",
+    "available": true,
+    "price": "17.00"
+   },
+   "44917359050934": {
+    "title": "Black / 5XL",
+    "available": true,
+    "price": "19.00"
+   },
+   "44917359083702": {
+    "title": "Navy / S",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359116470": {
+    "title": "Navy / M",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359149238": {
+    "title": "Navy / L",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359182006": {
+    "title": "Navy / XL",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359214774": {
+    "title": "Navy / 2XL",
+    "available": true,
+    "price": "12.50"
+   },
+   "44917359247542": {
+    "title": "Navy / 3XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "44917359280310": {
+    "title": "Navy / 4XL",
+    "available": true,
+    "price": "17.00"
+   },
+   "44917359313078": {
+    "title": "Navy / 5XL",
+    "available": true,
+    "price": "19.00"
+   },
+   "44917359345846": {
+    "title": "Dark Heather / S",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359378614": {
+    "title": "Dark Heather / M",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359411382": {
+    "title": "Dark Heather / L",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359444150": {
+    "title": "Dark Heather / XL",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359476918": {
+    "title": "Dark Heather / 2XL",
+    "available": true,
+    "price": "12.50"
+   },
+   "44917359509686": {
+    "title": "Dark Heather / 3XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "44917359542454": {
+    "title": "Charcoal / S",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359575222": {
+    "title": "Charcoal / M",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359607990": {
+    "title": "Charcoal / L",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359640758": {
+    "title": "Charcoal / XL",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359673526": {
+    "title": "Charcoal / 2XL",
+    "available": true,
+    "price": "12.50"
+   },
+   "44917359706294": {
+    "title": "Charcoal / 3XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "44917359739062": {
+    "title": "Graphite Heather / S",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359771830": {
+    "title": "Graphite Heather / M",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359804598": {
+    "title": "Graphite Heather / L",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359837366": {
+    "title": "Graphite Heather / XL",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917359870134": {
+    "title": "Graphite Heather / 2XL",
+    "available": true,
+    "price": "12.50"
+   },
+   "44917359902902": {
+    "title": "Graphite Heather / 3XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "44917359935670": {
+    "title": "Graphite Heather / 4XL",
+    "available": true,
+    "price": "17.00"
+   },
+   "44917359968438": {
+    "title": "Graphite Heather / 5XL",
+    "available": true,
+    "price": "19.00"
+   },
+   "44917360001206": {
+    "title": "Brown Savana / S",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360033974": {
+    "title": "Brown Savana / M",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360066742": {
+    "title": "Brown Savana / L",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360099510": {
+    "title": "Brown Savana / XL",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360132278": {
+    "title": "Brown Savana / 2XL",
+    "available": true,
+    "price": "12.50"
+   },
+   "44917360165046": {
+    "title": "Brown Savana / 3XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "44917360197814": {
+    "title": "Sport Grey / S",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360230582": {
+    "title": "Sport Grey / M",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360263350": {
+    "title": "Sport Grey / L",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360296118": {
+    "title": "Sport Grey / XL",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360328886": {
+    "title": "Sport Grey / 2XL",
+    "available": true,
+    "price": "12.50"
+   },
+   "44917360361654": {
+    "title": "Sport Grey / 3XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "44917360394422": {
+    "title": "Sport Grey / 4XL",
+    "available": true,
+    "price": "17.00"
+   },
+   "44917360427190": {
+    "title": "Sport Grey / 5XL",
+    "available": true,
+    "price": "19.00"
+   },
+   "44917360459958": {
+    "title": "Ash / S",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360492726": {
+    "title": "Ash / M",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360525494": {
+    "title": "Ash / L",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360558262": {
+    "title": "Ash / XL",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360591030": {
+    "title": "Ash / 2XL",
+    "available": true,
+    "price": "12.50"
+   },
+   "44917360623798": {
+    "title": "Ash / 3XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "44917360656566": {
+    "title": "Ash / 4XL",
+    "available": true,
+    "price": "17.00"
+   },
+   "44917360689334": {
+    "title": "Ash / 5XL",
+    "available": true,
+    "price": "19.00"
+   },
+   "44917360722102": {
+    "title": "White / S",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360754870": {
+    "title": "White / M",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360787638": {
+    "title": "White / L",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360820406": {
+    "title": "White / XL",
+    "available": true,
+    "price": "10.50"
+   },
+   "44917360853174": {
+    "title": "White / 2XL",
+    "available": true,
+    "price": "12.50"
+   },
+   "44917360885942": {
+    "title": "White / 3XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "44917360918710": {
+    "title": "White / 4XL",
+    "available": true,
+    "price": "17.00"
+   },
+   "44917360951478": {
+    "title": "White / 5XL",
+    "available": true,
+    "price": "19.00"
+   }
+  }
+ },
+ "7613297852598": {
+  "title": "Savage Swag: Visor",
+  "handle": "visor",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/visor-black-front-66d7a1d590ae2.jpg?v=1725407711",
+  "variants": {
+   "42275622813878": {
+    "title": "Default Title",
+    "available": true,
+    "price": "19.50"
+   }
+  }
+ },
+ "7547053703350": {
+  "title": "Savage Swag: Men’s premium tank top",
+  "handle": "savage-swag-men-s-premium-tank-top",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/mens-premium-tank-top-athletic-heather-front-66d7a6471e2d7.jpg?v=1725408856",
+  "variants": {
+   "42073400967350": {
+    "title": "Black / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401000118": {
+    "title": "Black / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401032886": {
+    "title": "Black / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401065654": {
+    "title": "Black / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401098422": {
+    "title": "Black / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073401131190": {
+    "title": "Black / 3XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42073401163958": {
+    "title": "Team Royal / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401196726": {
+    "title": "Team Royal / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401229494": {
+    "title": "Team Royal / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401262262": {
+    "title": "Team Royal / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401295030": {
+    "title": "Team Royal / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073401360566": {
+    "title": "Red / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401393334": {
+    "title": "Red / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401426102": {
+    "title": "Red / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401458870": {
+    "title": "Red / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401491638": {
+    "title": "Red / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073401557174": {
+    "title": "Charcoal Heather / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401589942": {
+    "title": "Charcoal Heather / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401622710": {
+    "title": "Charcoal Heather / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401655478": {
+    "title": "Charcoal Heather / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401688246": {
+    "title": "Charcoal Heather / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073401721014": {
+    "title": "Charcoal Heather / 3XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42073401753782": {
+    "title": "Harbor Blue / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401786550": {
+    "title": "Harbor Blue / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401819318": {
+    "title": "Harbor Blue / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401852086": {
+    "title": "Harbor Blue / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401884854": {
+    "title": "Harbor Blue / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073401917622": {
+    "title": "Harbor Blue / 3XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42073401950390": {
+    "title": "Navy / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073401983158": {
+    "title": "Navy / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402015926": {
+    "title": "Navy / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402048694": {
+    "title": "Navy / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402081462": {
+    "title": "Navy / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073402146998": {
+    "title": "Military Green / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402179766": {
+    "title": "Military Green / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402212534": {
+    "title": "Military Green / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402245302": {
+    "title": "Military Green / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402278070": {
+    "title": "Military Green / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073402343606": {
+    "title": "Coral / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402376374": {
+    "title": "Coral / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402409142": {
+    "title": "Coral / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402441910": {
+    "title": "Coral / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402474678": {
+    "title": "Coral / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073402540214": {
+    "title": "Athletic Heather / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402572982": {
+    "title": "Athletic Heather / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402605750": {
+    "title": "Athletic Heather / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402638518": {
+    "title": "Athletic Heather / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402671286": {
+    "title": "Athletic Heather / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073402704054": {
+    "title": "Athletic Heather / 3XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42073402736822": {
+    "title": "Squash / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402769590": {
+    "title": "Squash / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402835126": {
+    "title": "Squash / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402900662": {
+    "title": "Squash / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073402966198": {
+    "title": "Squash / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073403130038": {
+    "title": "Pacific Blue / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073403195574": {
+    "title": "Pacific Blue / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073403261110": {
+    "title": "Pacific Blue / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073403359414": {
+    "title": "Pacific Blue / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073403424950": {
+    "title": "Pacific Blue / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073403523254": {
+    "title": "Pacific Blue / 3XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42073403556022": {
+    "title": "Mint / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073403588790": {
+    "title": "Mint / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073403654326": {
+    "title": "Mint / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073403719862": {
+    "title": "Mint / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073403883702": {
+    "title": "White / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073403949238": {
+    "title": "White / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073404014774": {
+    "title": "White / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073404080310": {
+    "title": "White / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073404145846": {
+    "title": "White / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073404211382": {
+    "title": "White / 3XL",
+    "available": true,
+    "price": "22.00"
+   }
+  }
+ },
+ "7547052720310": {
+  "title": "Savage Swag: Gaming mouse pad",
+  "handle": "savage-swag-gaming-mouse-pad",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/gamemat1-Main_Website_Product_Template.png?v=1725477938",
+  "variants": {
+   "42073394217142": {
+    "title": "18″×16″",
+    "available": true,
+    "price": "15.50"
+   },
+   "42073394249910": {
+    "title": "36″×18″",
+    "available": true,
+    "price": "23.50"
+   }
+  }
+ },
+ "7547050066102": {
+  "title": "Savage Swag: Mouse pad",
+  "handle": "savage-swag-mouse-pad",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/mouse-pad-white-front-66d7a6bb8a0dc.jpg?v=1725408959",
+  "variants": {
+   "42073381241014": {
+    "title": "Default Title",
+    "available": true,
+    "price": "12.50"
+   }
+  }
+ },
+ "7547045118134": {
+  "title": "Savage Swag: Pom-Pom Beanie",
+  "handle": "savage-swag-pom-pom-beanie",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/pom-pom-knit-cap-black-front-66d7a80db9fbf.jpg?v=1725409314",
+  "variants": {
+   "42073357582518": {
+    "title": "Black",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357615286": {
+    "title": "Navy",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357648054": {
+    "title": "Royal/ Heather Grey",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357680822": {
+    "title": "Red",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357713590": {
+    "title": "Dark Heather Grey/ Red",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357746358": {
+    "title": "Dark Heather Grey/ Navy",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357779126": {
+    "title": "Dark Heather Grey/ Black",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357811894": {
+    "title": "Dark Heather Grey",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357844662": {
+    "title": "Neon Pink",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357877430": {
+    "title": "Heather Grey",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357910198": {
+    "title": "Gold",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073357942966": {
+    "title": "Neon Green",
+    "available": true,
+    "price": "18.00"
+   }
+  }
+ },
+ "7547044724918": {
+  "title": "Savage Swag: Ribbed knit beanie",
+  "handle": "savage-swag-ribbed-knit-beanie",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/ribbed-knit-beanie-black-front-66d7a84d352c4.jpg?v=1725409375",
+  "variants": {
+   "42073356501174": {
+    "title": "Black",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073356533942": {
+    "title": "Navy",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073356566710": {
+    "title": "Olive",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073356599478": {
+    "title": "Mustard",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073356632246": {
+    "title": "Light Grey Melange",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073356665014": {
+    "title": "Beige",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073356697782": {
+    "title": "Acid Green",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073356730550": {
+    "title": "Light Blue",
+    "available": true,
+    "price": "20.00"
+   }
+  }
+ },
+ "7547021590710": {
+  "title": "Savage Swag: Muscle Shirt",
+  "handle": "savage-swag-muscle-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/unisex-muscle-shirt-black-front-66d7aa7c00f1c.jpg?v=1725409921",
+  "variants": {
+   "42073268945078": {
+    "title": "Black / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073268977846": {
+    "title": "Black / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073269010614": {
+    "title": "Black / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073269043382": {
+    "title": "Black / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073269076150": {
+    "title": "Black / 2XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42073269108918": {
+    "title": "White / S",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073269141686": {
+    "title": "White / M",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073269174454": {
+    "title": "White / L",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073269207222": {
+    "title": "White / XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42073269239990": {
+    "title": "White / 2XL",
+    "available": true,
+    "price": "20.00"
+   }
+  }
+ },
+ "7547020411062": {
+  "title": "Savage Swag: Men’s Long Sleeve Shirt",
+  "handle": "savage-swag-men-s-long-sleeve-shirt",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/mens-long-sleeve-shirt-black-front-66d7a2d8c0903.jpg?v=1725407978",
+  "variants": {
+   "42073259638966": {
+    "title": "Black / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073259671734": {
+    "title": "Black / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073259704502": {
+    "title": "Black / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073259737270": {
+    "title": "Black / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073259770038": {
+    "title": "Black / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073259802806": {
+    "title": "Black / 3XL",
+    "available": true,
+    "price": "23.00"
+   },
+   "42073259835574": {
+    "title": "Black / 4XL",
+    "available": true,
+    "price": "25.00"
+   },
+   "42073259868342": {
+    "title": "Navy / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073259901110": {
+    "title": "Navy / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073259933878": {
+    "title": "Navy / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073259966646": {
+    "title": "Navy / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073259999414": {
+    "title": "Navy / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073260032182": {
+    "title": "Navy / 3XL",
+    "available": true,
+    "price": "23.00"
+   },
+   "42073260064950": {
+    "title": "Navy / 4XL",
+    "available": true,
+    "price": "25.00"
+   },
+   "42073260097718": {
+    "title": "Maroon / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260130486": {
+    "title": "Maroon / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260163254": {
+    "title": "Maroon / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260196022": {
+    "title": "Maroon / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260228790": {
+    "title": "Maroon / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073260261558": {
+    "title": "Red / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260294326": {
+    "title": "Red / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260327094": {
+    "title": "Red / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260359862": {
+    "title": "Red / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260392630": {
+    "title": "Red / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073260425398": {
+    "title": "Red / 3XL",
+    "available": true,
+    "price": "23.00"
+   },
+   "42073260458166": {
+    "title": "Red / 4XL",
+    "available": true,
+    "price": "25.00"
+   },
+   "42073260490934": {
+    "title": "Royal / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260523702": {
+    "title": "Royal / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260556470": {
+    "title": "Royal / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260589238": {
+    "title": "Royal / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260622006": {
+    "title": "Royal / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073260654774": {
+    "title": "Royal / 3XL",
+    "available": true,
+    "price": "23.00"
+   },
+   "42073260687542": {
+    "title": "Military Green / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260720310": {
+    "title": "Military Green / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260753078": {
+    "title": "Military Green / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260785846": {
+    "title": "Military Green / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260818614": {
+    "title": "Military Green / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073260851382": {
+    "title": "Military Green / 3XL",
+    "available": true,
+    "price": "23.00"
+   },
+   "42073260884150": {
+    "title": "Military Green / 4XL",
+    "available": true,
+    "price": "25.00"
+   },
+   "42073260916918": {
+    "title": "Indigo Blue / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260949686": {
+    "title": "Indigo Blue / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073260982454": {
+    "title": "Indigo Blue / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261015222": {
+    "title": "Indigo Blue / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261047990": {
+    "title": "Indigo Blue / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073261080758": {
+    "title": "Indigo Blue / 3XL",
+    "available": true,
+    "price": "23.00"
+   },
+   "42073261113526": {
+    "title": "Sport Grey / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261146294": {
+    "title": "Sport Grey / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261179062": {
+    "title": "Sport Grey / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261211830": {
+    "title": "Sport Grey / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261244598": {
+    "title": "Sport Grey / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073261277366": {
+    "title": "Sport Grey / 3XL",
+    "available": true,
+    "price": "23.00"
+   },
+   "42073261310134": {
+    "title": "Sport Grey / 4XL",
+    "available": true,
+    "price": "25.00"
+   },
+   "42073261342902": {
+    "title": "Light Blue / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261375670": {
+    "title": "Light Blue / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261408438": {
+    "title": "Light Blue / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261441206": {
+    "title": "Light Blue / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261473974": {
+    "title": "Light Blue / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073261506742": {
+    "title": "Light Blue / 3XL",
+    "available": true,
+    "price": "23.00"
+   },
+   "42073261539510": {
+    "title": "Sand / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261572278": {
+    "title": "Sand / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261605046": {
+    "title": "Sand / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261637814": {
+    "title": "Sand / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261670582": {
+    "title": "Sand / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073261703350": {
+    "title": "Light Pink / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261736118": {
+    "title": "Light Pink / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261768886": {
+    "title": "Light Pink / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261801654": {
+    "title": "Light Pink / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261834422": {
+    "title": "Light Pink / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073261932726": {
+    "title": "White / S",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261965494": {
+    "title": "White / M",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073261998262": {
+    "title": "White / L",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073262031030": {
+    "title": "White / XL",
+    "available": true,
+    "price": "18.50"
+   },
+   "42073262063798": {
+    "title": "White / 2XL",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073262096566": {
+    "title": "White / 3XL",
+    "available": true,
+    "price": "23.00"
+   },
+   "42073262129334": {
+    "title": "White / 4XL",
+    "available": true,
+    "price": "25.00"
+   }
+  }
+ },
+ "7547013267638": {
+  "title": "Savage Swag: Trucker Cap",
+  "handle": "trucker-cap",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/blackhat-Main_Website_Product_Template.png?v=1725477996",
+  "variants": {
+   "42073225134262": {
+    "title": "Black",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073225167030": {
+    "title": "Black/ White",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073225199798": {
+    "title": "Navy",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073225232566": {
+    "title": "Navy/ White",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073225265334": {
+    "title": "Red",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073225298102": {
+    "title": "Brown/ Khaki",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073225330870": {
+    "title": "Rustic Orange/ Khaki",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073225363638": {
+    "title": "Pink",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073225396406": {
+    "title": "Khaki",
+    "available": true,
+    "price": "20.50"
+   },
+   "42073225429174": {
+    "title": "White",
+    "available": true,
+    "price": "20.50"
+   }
+  }
+ },
+ "7547018117302": {
+  "title": "Savage Swag: All-over print bandana",
+  "handle": "savage-swag-all-over-print-bandana",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/all-over-print-bandana-white-s-front-6a5e57b05ee9e.jpg?v=1784567739",
+  "variants": {
+   "42073245941942": {
+    "title": "S",
+    "available": true,
+    "price": "12.00"
+   },
+   "42073245974710": {
+    "title": "M",
+    "available": true,
+    "price": "13.50"
+   },
+   "42073246007478": {
+    "title": "L",
+    "available": true,
+    "price": "14.50"
+   }
+  }
+ },
+ "7541980135606": {
+  "title": "Savage Swag: Unisex Sweatshirt",
+  "handle": "unisex-sweatshirt",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/unisex-crew-neck-sweatshirt-light-blue-front-66d7a9c652b2f.jpg?v=1725409753",
+  "variants": {
+   "42060985401526": {
+    "title": "Black / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060985434294": {
+    "title": "Black / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060985467062": {
+    "title": "Black / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060985499830": {
+    "title": "Black / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060985532598": {
+    "title": "Black / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060985565366": {
+    "title": "Black / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060985598134": {
+    "title": "Black / 4XL",
+    "available": true,
+    "price": "29.00"
+   },
+   "42060985630902": {
+    "title": "Black / 5XL",
+    "available": true,
+    "price": "31.00"
+   },
+   "42060985663670": {
+    "title": "Navy / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060985696438": {
+    "title": "Navy / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060985729206": {
+    "title": "Navy / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060985761974": {
+    "title": "Navy / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060985794742": {
+    "title": "Navy / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060985827510": {
+    "title": "Navy / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060985860278": {
+    "title": "Navy / 4XL",
+    "available": true,
+    "price": "29.00"
+   },
+   "42060985893046": {
+    "title": "Navy / 5XL",
+    "available": true,
+    "price": "31.00"
+   },
+   "42060985958582": {
+    "title": "Maroon / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986056886": {
+    "title": "Maroon / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986089654": {
+    "title": "Maroon / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986122422": {
+    "title": "Maroon / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986155190": {
+    "title": "Maroon / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060986187958": {
+    "title": "Red / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986220726": {
+    "title": "Red / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986253494": {
+    "title": "Red / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986286262": {
+    "title": "Red / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986319030": {
+    "title": "Red / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060986351798": {
+    "title": "Red / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060986384566": {
+    "title": "Red / 4XL",
+    "available": true,
+    "price": "29.00"
+   },
+   "42060986417334": {
+    "title": "Red / 5XL",
+    "available": true,
+    "price": "31.00"
+   },
+   "42060986450102": {
+    "title": "Dark Heather / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986482870": {
+    "title": "Dark Heather / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986515638": {
+    "title": "Dark Heather / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986548406": {
+    "title": "Dark Heather / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986581174": {
+    "title": "Dark Heather / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060986613942": {
+    "title": "Dark Heather / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060986646710": {
+    "title": "Dark Heather / 4XL",
+    "available": true,
+    "price": "29.00"
+   },
+   "42060986679478": {
+    "title": "Dark Heather / 5XL",
+    "available": true,
+    "price": "31.00"
+   },
+   "42060986712246": {
+    "title": "Indigo Blue / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986745014": {
+    "title": "Indigo Blue / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986777782": {
+    "title": "Indigo Blue / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986810550": {
+    "title": "Indigo Blue / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986843318": {
+    "title": "Indigo Blue / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060986876086": {
+    "title": "Indigo Blue / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060986908854": {
+    "title": "Military Green / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986941622": {
+    "title": "Military Green / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060986974390": {
+    "title": "Military Green / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987007158": {
+    "title": "Military Green / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987039926": {
+    "title": "Military Green / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060987072694": {
+    "title": "Military Green / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060987105462": {
+    "title": "Light Blue / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987138230": {
+    "title": "Light Blue / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987170998": {
+    "title": "Light Blue / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987203766": {
+    "title": "Light Blue / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987236534": {
+    "title": "Light Blue / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060987269302": {
+    "title": "Light Blue / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060987302070": {
+    "title": "Sport Grey / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987334838": {
+    "title": "Sport Grey / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987367606": {
+    "title": "Sport Grey / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987400374": {
+    "title": "Sport Grey / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987433142": {
+    "title": "Sport Grey / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060987465910": {
+    "title": "Sport Grey / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060987498678": {
+    "title": "Sport Grey / 4XL",
+    "available": true,
+    "price": "29.00"
+   },
+   "42060987531446": {
+    "title": "Sport Grey / 5XL",
+    "available": true,
+    "price": "31.00"
+   },
+   "42060987564214": {
+    "title": "Light Pink / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987596982": {
+    "title": "Light Pink / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987629750": {
+    "title": "Light Pink / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987662518": {
+    "title": "Light Pink / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987695286": {
+    "title": "Light Pink / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060987728054": {
+    "title": "Light Pink / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060987760822": {
+    "title": "White / S",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987793590": {
+    "title": "White / M",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987826358": {
+    "title": "White / L",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987859126": {
+    "title": "White / XL",
+    "available": true,
+    "price": "22.00"
+   },
+   "42060987891894": {
+    "title": "White / 2XL",
+    "available": true,
+    "price": "24.50"
+   },
+   "42060987924662": {
+    "title": "White / 3XL",
+    "available": true,
+    "price": "26.50"
+   },
+   "42060987957430": {
+    "title": "White / 4XL",
+    "available": true,
+    "price": "29.00"
+   },
+   "42060987990198": {
+    "title": "White / 5XL",
+    "available": true,
+    "price": "31.00"
+   }
+  }
+ },
+ "7541827010742": {
+  "title": "Savage Swag: Unisex Hoodie",
+  "handle": "unisex-hoodie",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/unisex-heavy-blend-hoodie-white-front-66d7a9fdc3658.jpg?v=1725409809",
+  "variants": {
+   "42060588744886": {
+    "title": "Black / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060588777654": {
+    "title": "Black / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060588810422": {
+    "title": "Black / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060588843190": {
+    "title": "Black / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060588875958": {
+    "title": "Black / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060588908726": {
+    "title": "Black / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060588941494": {
+    "title": "Black / 4XL",
+    "available": true,
+    "price": "32.00"
+   },
+   "42060588974262": {
+    "title": "Black / 5XL",
+    "available": true,
+    "price": "34.50"
+   },
+   "42060589007030": {
+    "title": "Navy / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589039798": {
+    "title": "Navy / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589072566": {
+    "title": "Navy / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589105334": {
+    "title": "Navy / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589138102": {
+    "title": "Navy / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060589170870": {
+    "title": "Navy / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060589203638": {
+    "title": "Navy / 4XL",
+    "available": true,
+    "price": "32.00"
+   },
+   "42060589236406": {
+    "title": "Navy / 5XL",
+    "available": true,
+    "price": "34.50"
+   },
+   "42060589269174": {
+    "title": "Maroon / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589301942": {
+    "title": "Maroon / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589334710": {
+    "title": "Maroon / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589367478": {
+    "title": "Maroon / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589400246": {
+    "title": "Maroon / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060589433014": {
+    "title": "Maroon / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060589465782": {
+    "title": "Red / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589498550": {
+    "title": "Red / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589531318": {
+    "title": "Red / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589564086": {
+    "title": "Red / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589596854": {
+    "title": "Red / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060589629622": {
+    "title": "Red / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060589662390": {
+    "title": "Red / 4XL",
+    "available": true,
+    "price": "32.00"
+   },
+   "42060589695158": {
+    "title": "Red / 5XL",
+    "available": true,
+    "price": "34.50"
+   },
+   "42060589727926": {
+    "title": "Dark Heather / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589760694": {
+    "title": "Dark Heather / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589793462": {
+    "title": "Dark Heather / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589826230": {
+    "title": "Dark Heather / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060589858998": {
+    "title": "Dark Heather / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060589891766": {
+    "title": "Dark Heather / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060589957302": {
+    "title": "Dark Heather / 4XL",
+    "available": true,
+    "price": "32.00"
+   },
+   "42060589990070": {
+    "title": "Dark Heather / 5XL",
+    "available": true,
+    "price": "34.50"
+   },
+   "42060590022838": {
+    "title": "Indigo Blue / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590055606": {
+    "title": "Indigo Blue / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590088374": {
+    "title": "Indigo Blue / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590121142": {
+    "title": "Indigo Blue / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590153910": {
+    "title": "Indigo Blue / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060590186678": {
+    "title": "Indigo Blue / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060590219446": {
+    "title": "Irish Green / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590252214": {
+    "title": "Irish Green / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590284982": {
+    "title": "Irish Green / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590317750": {
+    "title": "Irish Green / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590350518": {
+    "title": "Irish Green / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060590383286": {
+    "title": "Military Green / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590416054": {
+    "title": "Military Green / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590448822": {
+    "title": "Military Green / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590481590": {
+    "title": "Military Green / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590514358": {
+    "title": "Military Green / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060590547126": {
+    "title": "Military Green / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060590579894": {
+    "title": "Military Green / 4XL",
+    "available": true,
+    "price": "32.00"
+   },
+   "42060590612662": {
+    "title": "Military Green / 5XL",
+    "available": true,
+    "price": "34.50"
+   },
+   "42060590645430": {
+    "title": "Sport Grey / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590678198": {
+    "title": "Sport Grey / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590710966": {
+    "title": "Sport Grey / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590743734": {
+    "title": "Sport Grey / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590776502": {
+    "title": "Sport Grey / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060590809270": {
+    "title": "Sport Grey / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060590842038": {
+    "title": "Sport Grey / 4XL",
+    "available": true,
+    "price": "32.00"
+   },
+   "42060590874806": {
+    "title": "Sport Grey / 5XL",
+    "available": true,
+    "price": "34.50"
+   },
+   "42060590907574": {
+    "title": "Light Blue / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590940342": {
+    "title": "Light Blue / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060590973110": {
+    "title": "Light Blue / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591005878": {
+    "title": "Light Blue / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591038646": {
+    "title": "Light Blue / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060591104182": {
+    "title": "Light Blue / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060591169718": {
+    "title": "Light Blue / 4XL",
+    "available": true,
+    "price": "32.00"
+   },
+   "42060591202486": {
+    "title": "Light Blue / 5XL",
+    "available": true,
+    "price": "34.50"
+   },
+   "42060591235254": {
+    "title": "Light Pink / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591268022": {
+    "title": "Light Pink / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591300790": {
+    "title": "Light Pink / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591333558": {
+    "title": "Light Pink / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591366326": {
+    "title": "Light Pink / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060591399094": {
+    "title": "Light Pink / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060591431862": {
+    "title": "Light Pink / 4XL",
+    "available": true,
+    "price": "32.00"
+   },
+   "42060591464630": {
+    "title": "Light Pink / 5XL",
+    "available": true,
+    "price": "34.50"
+   },
+   "42060591497398": {
+    "title": "White / S",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591530166": {
+    "title": "White / M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591562934": {
+    "title": "White / L",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591595702": {
+    "title": "White / XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42060591628470": {
+    "title": "White / 2XL",
+    "available": true,
+    "price": "27.50"
+   },
+   "42060591661238": {
+    "title": "White / 3XL",
+    "available": true,
+    "price": "30.00"
+   },
+   "42060591694006": {
+    "title": "White / 4XL",
+    "available": true,
+    "price": "32.00"
+   },
+   "42060591726774": {
+    "title": "White / 5XL",
+    "available": true,
+    "price": "34.50"
+   }
+  }
+ },
+ "7541274509494": {
+  "title": "Savage Swag: Structured Twill Cap",
+  "handle": "structured-twill-cap",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/closed-back-structured-cap-black-front-66d7a7c612c4b.jpg?v=1725409284",
+  "variants": {
+   "42059185717430": {
+    "title": "Multicam Black / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059185750198": {
+    "title": "Multicam Black / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059185782966": {
+    "title": "Dark Navy / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059185815734": {
+    "title": "Dark Navy / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059185848502": {
+    "title": "Black / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059185881270": {
+    "title": "Black / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059185914038": {
+    "title": "Royal Blue / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059185946806": {
+    "title": "Royal Blue / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059185979574": {
+    "title": "Red / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186012342": {
+    "title": "Red / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186045110": {
+    "title": "Olive / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186077878": {
+    "title": "Olive / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186110646": {
+    "title": "Dark Grey / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186143414": {
+    "title": "Dark Grey / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186176182": {
+    "title": "Multicam Green / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186208950": {
+    "title": "Multicam Green / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186241718": {
+    "title": "Grey / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186274486": {
+    "title": "Grey / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186307254": {
+    "title": "Khaki / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186340022": {
+    "title": "Khaki / L/XL",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186372790": {
+    "title": "White / S/M",
+    "available": true,
+    "price": "25.50"
+   },
+   "42059186405558": {
+    "title": "White / L/XL",
+    "available": true,
+    "price": "25.50"
+   }
+  }
+ },
+ "7541824585910": {
+  "title": "Savage Swag: Men's classic tee",
+  "handle": "mens-classic-tee",
+  "image": "https://cdn.shopify.com/s/files/1/0344/5401/2043/files/unisex-classic-tee-black-front-66d7aa44ef476.jpg?v=1725409884",
+  "variants": {
+   "42060570689718": {
+    "title": "Maroon / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060570722486": {
+    "title": "Maroon / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060570755254": {
+    "title": "Maroon / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060570788022": {
+    "title": "Maroon / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060570820790": {
+    "title": "Maroon / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060570853558": {
+    "title": "Maroon / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060570886326": {
+    "title": "Maroon / 4XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42060570919094": {
+    "title": "Maroon / 5XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42060570951862": {
+    "title": "Black / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060570984630": {
+    "title": "Black / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571017398": {
+    "title": "Black / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571050166": {
+    "title": "Black / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571082934": {
+    "title": "Black / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571115702": {
+    "title": "Black / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060571148470": {
+    "title": "Black / 4XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42060571181238": {
+    "title": "Black / 5XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42060571214006": {
+    "title": "Navy / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571246774": {
+    "title": "Navy / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571279542": {
+    "title": "Navy / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571312310": {
+    "title": "Navy / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571345078": {
+    "title": "Navy / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571377846": {
+    "title": "Navy / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060571410614": {
+    "title": "Navy / 4XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42060571443382": {
+    "title": "Navy / 5XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42060571476150": {
+    "title": "Purple / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571508918": {
+    "title": "Purple / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571541686": {
+    "title": "Purple / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571574454": {
+    "title": "Purple / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571607222": {
+    "title": "Purple / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571639990": {
+    "title": "Purple / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060571672758": {
+    "title": "Red / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571705526": {
+    "title": "Red / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571738294": {
+    "title": "Red / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571771062": {
+    "title": "Red / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571803830": {
+    "title": "Red / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571836598": {
+    "title": "Red / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060571869366": {
+    "title": "Red / 4XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42060571902134": {
+    "title": "Red / 5XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42060571934902": {
+    "title": "Dark Chocolate / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060571967670": {
+    "title": "Dark Chocolate / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572000438": {
+    "title": "Dark Chocolate / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572033206": {
+    "title": "Dark Chocolate / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572065974": {
+    "title": "Dark Chocolate / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572098742": {
+    "title": "Dark Chocolate / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060572131510": {
+    "title": "Royal / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572164278": {
+    "title": "Royal / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572197046": {
+    "title": "Royal / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572229814": {
+    "title": "Royal / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572262582": {
+    "title": "Royal / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572295350": {
+    "title": "Royal / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060572328118": {
+    "title": "Charcoal / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572360886": {
+    "title": "Charcoal / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572393654": {
+    "title": "Charcoal / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572426422": {
+    "title": "Charcoal / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572459190": {
+    "title": "Charcoal / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572491958": {
+    "title": "Charcoal / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060572524726": {
+    "title": "Military Green / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572557494": {
+    "title": "Military Green / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572590262": {
+    "title": "Military Green / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572623030": {
+    "title": "Military Green / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572655798": {
+    "title": "Military Green / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572688566": {
+    "title": "Military Green / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060572721334": {
+    "title": "Military Green / 4XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42060572754102": {
+    "title": "Military Green / 5XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42060572786870": {
+    "title": "Azalea / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572819638": {
+    "title": "Azalea / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572852406": {
+    "title": "Azalea / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572885174": {
+    "title": "Azalea / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572917942": {
+    "title": "Azalea / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060572950710": {
+    "title": "Azalea / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060572983478": {
+    "title": "Gold / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573016246": {
+    "title": "Gold / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573049014": {
+    "title": "Gold / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573081782": {
+    "title": "Gold / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573114550": {
+    "title": "Gold / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573147318": {
+    "title": "Gold / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060573180086": {
+    "title": "Gold / 4XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42060573212854": {
+    "title": "Gold / 5XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42060573245622": {
+    "title": "Sport Grey / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573278390": {
+    "title": "Sport Grey / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573311158": {
+    "title": "Sport Grey / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573343926": {
+    "title": "Sport Grey / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573376694": {
+    "title": "Sport Grey / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573409462": {
+    "title": "Sport Grey / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060573442230": {
+    "title": "Sport Grey / 4XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42060573474998": {
+    "title": "Sport Grey / 5XL",
+    "available": true,
+    "price": "20.00"
+   },
+   "42060573507766": {
+    "title": "Sand / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573540534": {
+    "title": "Sand / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573573302": {
+    "title": "Sand / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573606070": {
+    "title": "Sand / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573638838": {
+    "title": "Sand / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573671606": {
+    "title": "Sand / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060573704374": {
+    "title": "White / S",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573737142": {
+    "title": "White / M",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573769910": {
+    "title": "White / L",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573802678": {
+    "title": "White / XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573835446": {
+    "title": "White / 2XL",
+    "available": true,
+    "price": "15.00"
+   },
+   "42060573868214": {
+    "title": "White / 3XL",
+    "available": true,
+    "price": "16.00"
+   },
+   "42060573900982": {
+    "title": "White / 4XL",
+    "available": true,
+    "price": "18.00"
+   },
+   "42060573933750": {
+    "title": "White / 5XL",
+    "available": true,
+    "price": "20.00"
+   }
+  }
+ }
+}
