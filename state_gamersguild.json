@@ -7097,7 +7097,7 @@
   "variants": {
    "52623045067115": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "20.80"
    }
   }
