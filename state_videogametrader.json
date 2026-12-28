@@ -18870,7 +18870,7 @@
   "variants": {
    "40229928566839": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "39.99"
    }
   }
