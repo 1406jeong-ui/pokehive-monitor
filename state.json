@@ -44267,18 +44267,6 @@
    }
   }
  },
- "12859622949182": {
-  "title": "CGC Mint 9.5 Colleen Clinkenbeard Autographed One Piece Monkey.D.Luffy OP12-015",
-  "handle": "ebay-278163076998",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_48dc94c1-3865-4316-8d77-7f5e7ed9cf78.jpg?v=1798091138",
-  "variants": {
-   "55454086693182": {
-    "title": "Default Title",
-    "available": true,
-    "price": "113.99"
-   }
-  }
- },
  "12859622916414": {
   "title": "CGC Authentic Auto 10 Colleen Clinkenbeard Signed Monkey.D.Luffy OP12-015",
   "handle": "ebay-287445169483",
@@ -81450,7 +81438,7 @@
   "variants": {
    "55440642375998": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "123.49"
    }
   }
