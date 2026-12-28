@@ -8130,7 +8130,7 @@
   "variants": {
    "41950008934455": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "14.99"
    }
   }
