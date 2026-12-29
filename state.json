@@ -1,4 +1,28 @@
 {
+ "12882433573182": {
+  "title": "CGC AUTH Sean Schemmel SIGNED SS Son Goku, Pride of the Saiyans BT10-065 R Foil",
+  "handle": "ebay-940203117600",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_f9dd5638-0595-4ede-8e55-42027e9f4e47.jpg?v=1798560627",
+  "variants": {
+   "55587687465278": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
+ "12882433474878": {
+  "title": "PSA AUTH Lisa Ortiz SIGNED Gym Badge Sabrina XY208 Holo Pokemon League Stamp",
+  "handle": "ebay-287823414370",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_f8a57202-fbb1-4bd7-88c5-8b72f1b10465.jpg?v=1798560625",
+  "variants": {
+   "55587686449470": {
+    "title": "Default Title",
+    "available": true,
+    "price": "132.99"
+   }
+  }
+ },
  "12882426331454": {
   "title": "PSA GEM MT 10 Team Rocket's Moltres ex 229/182 SIR Destined Rivals POKEMON 2025",
   "handle": "ebay-940203105273",
@@ -91194,7 +91218,7 @@
   "variants": {
    "54973318463806": {
     "title": "Default Title",
-    "available": false,
+    "available": true,
     "price": "35.99"
    }
   }
