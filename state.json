@@ -114,7 +114,7 @@
   "variants": {
    "55588243276094": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "2660.00"
    }
   }
