@@ -1,4 +1,28 @@
 {
+ "12882481316158": {
+  "title": "CGC AUTH AUTO 10 Eric Stuart SIGNED Blue-Eyes Shining Dragon LCKC-EN008 1st Ed.",
+  "handle": "ebay-940203174605",
+  "image": null,
+  "variants": {
+   "55587924738366": {
+    "title": "Default Title",
+    "available": true,
+    "price": "113.99"
+   }
+  }
+ },
+ "12882481185086": {
+  "title": "CGC AU AUTO 10 Dan Green SIGNED Dark Magician (QCSR) TN23-EN001 25th Anniversary",
+  "handle": "ebay-287823490307",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_f94d1e40-2a24-4b13-aa3f-c0c44f7b5f83.jpg?v=1798562125",
+  "variants": {
+   "55587924607294": {
+    "title": "Default Title",
+    "available": true,
+    "price": "123.49"
+   }
+  }
+ },
  "12882433573182": {
   "title": "CGC AUTH Sean Schemmel SIGNED SS Son Goku, Pride of the Saiyans BT10-065 R Foil",
   "handle": "ebay-940203117600",
@@ -44291,18 +44315,6 @@
    }
   }
  },
- "12859612496190": {
-  "title": "PSA Signed Megan Hollingshead Salamence Secret Wonders 18/132 Holo Rare",
-  "handle": "ebay-285752244002",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_e971c8df-6062-4ee7-b651-312737e21897.png?v=1798090844",
-  "variants": {
-   "55454033215806": {
-    "title": "Default Title",
-    "available": true,
-    "price": "132.99"
-   }
-  }
- },
  "12859612397886": {
   "title": "CGC GEM MINT 10 Karen Fukuhara Psyduck 024/203 Evolving Skies Reverse Holo",
   "handle": "ebay-278163067031",
@@ -48869,18 +48881,6 @@
   "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_10c8d386-a93d-4e45-8c54-f8039f6a199b.jpg?v=1798080945",
   "variants": {
    "55451017609534": {
-    "title": "Default Title",
-    "available": true,
-    "price": "123.49"
-   }
-  }
- },
- "12859335541054": {
-  "title": "PSA Darren Dunstan Toon Dark Magician Girl JUMP-EN010 SJ Magazine Promo Ltd Ed",
-  "handle": "ebay-277703165383",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_6841aa26-1a7d-4fae-90d0-a6455c964d9d.jpg?v=1798080944",
-  "variants": {
-   "55451017576766": {
     "title": "Default Title",
     "available": true,
     "price": "123.49"
@@ -58664,18 +58664,6 @@
     "title": "Default Title",
     "available": true,
     "price": "19.00"
-   }
-  }
- },
- "12859190346046": {
-  "title": "PSA AUTH AUTO SIGNED MATTHEW LABYORTEAUX Jaden Elemental HERO NEOS CT03-EN001",
-  "handle": "ebay-287622456716",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_d5e1cbb1-c645-4c82-a4c6-0fcfc1a375f7.jpg?v=1798059034",
-  "variants": {
-   "55450443088190": {
-    "title": "Default Title",
-    "available": true,
-    "price": "161.49"
    }
   }
  },
