@@ -1,4 +1,16 @@
 {
+ "12884100251966": {
+  "title": "POKEMON DELTA REIGN SLEEVED BOOSTER PACK! LIVE STREAM RIPS ONLY 11/05/2026",
+  "handle": "ebay-940066040494",
+  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_9bf9132a-18a5-4409-9541-3f1a77801822.jpg?v=1798612526",
+  "variants": {
+   "55597290783038": {
+    "title": "Default Title",
+    "available": true,
+    "price": "11.39"
+   }
+  }
+ },
  "12884096745790": {
   "title": "#001 - Delta Reign Sleeved pack x1",
   "handle": "ebay-287705328013",
@@ -9102,7 +9114,7 @@
   "variants": {
    "55482567065918": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "161.49"
    }
   }
