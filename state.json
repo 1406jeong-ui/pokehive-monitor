@@ -14915,18 +14915,6 @@
    }
   }
  },
- "12862833197374": {
-  "title": "PSA AUTHENTIC Dan Green SIGNED Dark Magician SDY-006 Starter Deck Yugi Unlimited",
-  "handle": "ebay-940178734268",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_bec4641c-6177-4945-81ce-506dba47f8ee.jpg?v=1798155038",
-  "variants": {
-   "55478514286910": {
-    "title": "Default Title",
-    "available": false,
-    "price": "237.49"
-   }
-  }
- },
  "12862833164606": {
   "title": "PSA AUTH Dan Green SIGNED Dark Magician Gold Secret Rare MVP1-ENGV3 MOVIE PROMO",
   "handle": "ebay-940178733680",
@@ -34302,7 +34290,7 @@
   "variants": {
    "55464367849790": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "189.99"
    }
   }
