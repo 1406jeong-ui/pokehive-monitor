@@ -647,18 +647,6 @@
    }
   }
  },
- "12874359832894": {
-  "title": "PSA 8 Shaymin EX 77a/108 XY Collection Promo Full Art Holo POKEMON 2017",
-  "handle": "ebay-287820139683",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_18894477-24e5-449f-befb-470fadb47c3d.jpg?v=1798405825",
-  "variants": {
-   "55536340926782": {
-    "title": "Default Title",
-    "available": true,
-    "price": "380.00"
-   }
-  }
- },
  "12874219127102": {
   "title": "PSA 8 Groudon EX 150/160 Full Art Holo - XY: Primal Clash - POKEMON 2015",
   "handle": "ebay-940198744244",
@@ -14934,7 +14922,7 @@
   "variants": {
    "55478514286910": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "237.49"
    }
   }
