@@ -33102,7 +33102,7 @@
   "variants": {
    "55465155494206": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "189.99"
    }
   }
@@ -58146,7 +58146,7 @@
   "variants": {
    "55450449445182": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "189.99"
    }
   }
