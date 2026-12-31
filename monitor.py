@@ -90,8 +90,7 @@ STORES = [
         "state": "state_kollectkorner.json",
         # 피규어·책·아크릴 케이스·슬리브 등 굿즈 제외: 카드 상품 분류만 알림
         "include_type_regex": r"^(booster boxes|booster packs|collector boxes|playable decks)",
-        "mode": "new",
-        "pages": 2,
+        "mode": "all",  # 신상품 + 재입고 (전체 1,500개 정도라 매분 전체 확인)
         "keywords": ["pokemon", "one piece"],
         "color_new": 0x9B59B6,
     },
@@ -99,11 +98,13 @@ STORES = [
         "name": "Collector Store",
         "url": "https://collectorstore.com",
         "state": "state_collectorstore.json",
-        "mode": "new",
-        "pages": 2,
+        # 신상품 + 재입고. 전체 상품이 1만6천 개 이상이라 포켓몬·원피스 상품 카테고리만 확인
+        # (예전에 등록된 30th ETB 재입고처럼, 오래된 상품이 다시 들어오는 경우도 잡기 위함)
+        "mode": "all",
+        "collections": ["games-pokemon", "games-one-piece"],
         "keywords": ["pokemon", "one piece"],
-        # 등급 카드(슬랩) 제외: 제목에 "PSA 10", "CGC 9.5", "BGS 9.5", "TAG 10" 같은 표기가 있으면 알림 안 함
-        "exclude_regex": GRADED_REGEX,
+        # 등급 카드(슬랩)·공동 개봉(*Break*) 상품 제외
+        "exclude_regex": GRADED_REGEX + r"|\*break\*",
         "color_new": 0xE67E22,
     },
     {
@@ -163,12 +164,16 @@ STORES = [
         "color_new": 0x34495E,
     },
     {
-        # 같은 매장의 원피스 실봉 상품은 위 카테고리에 없어서, 전체 상품 중 최신 2페이지에서 신상품만 확인
+        # 같은 매장의 원피스 실봉 상품 (위 카테고리에 없음)
         "name": "Video Game Trader",
         "url": "https://videogametrader.com",
         "state": "state_videogametrader_op.json",
-        "mode": "new",
-        "pages": 2,
+        # 원피스 상품이 들어 있는 카테고리가 없어서 전체 상품(1만5천 개 이상)을 봐야 함.
+        # 서버 부담을 줄이려고 10분마다 한 번 전체 확인하고, 원피스 실봉 상품만 기록
+        "mode": "all",
+        "every_minutes": 10,
+        "page_delay": 0.3,
+        "store_matched_only": True,
         "keywords": [],
         "include_type_regex": r"^trading card games \(tcg\) >> one piece tcg\b",
         "exclude_regex": GRADED_REGEX + r"|\bsleeves?\b|binder|playmat|deck box",
@@ -235,7 +240,7 @@ def fetch_products(store, max_pages=None):
                     seen_ids.add(p["id"])
                     products.append(p)
             page += 1
-            time.sleep(1)  # 서버에 부담 주지 않도록
+            time.sleep(store.get("page_delay", 1))  # 서버에 부담 주지 않도록
     return products
 
 
@@ -302,10 +307,14 @@ def save_state(path, data):
 def check_all_mode(store):
     """신상품 + 재입고 (전체 상품 비교)"""
     path = HERE / store["state"]
-    new = {str(p["id"]): simplify(p) for p in fetch_products(store)}
     old = load_state(path)
     if isinstance(old, dict) and "seen" in old:  # 이전에 "new" 모드로 저장된 기록이면 기준선부터 다시
         old = None
+    # 상품이 아주 많은 쇼핑몰은 매분 대신 N분마다 한 번만 전체 확인
+    every = store.get("every_minutes")
+    if every and old and time.time() - old.get("_checked_at", 0) < every * 60:
+        return [], False, None
+    new = {str(p["id"]): simplify(p) for p in fetch_products(store)}
     events = []
     if old is not None:
         for pid, p in new.items():
@@ -320,7 +329,11 @@ def check_all_mode(store):
             ]
             if restocked:
                 events.append({"kind": "restock", "product": p, "variant_ids": restocked})
-    save_state(path, {pid: {k: v for k, v in p.items() if k not in ("match_text", "type_text", "ptype")} for pid, p in new.items()})
+    keep = {pid: p for pid, p in new.items() if not store.get("store_matched_only") or matches(store, p)}
+    data = {pid: {k: v for k, v in p.items() if k not in ("match_text", "type_text", "ptype")} for pid, p in keep.items()}
+    if every:
+        data["_checked_at"] = time.time()
+    save_state(path, data)
     return events, old is None, len(new)
 
 
@@ -471,6 +484,8 @@ def main():
         try:
             checker = check_all_mode if store["mode"] == "all" else check_new_mode
             events, first_run, count = checker(store)
+            if count is None:  # 확인 주기가 아직 안 된 쇼핑몰
+                continue
             if first_run:
                 print(f"[{store['name']}] 기준선 저장 완료: 상품 {count}개")
                 continue
