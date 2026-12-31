@@ -59,18 +59,6 @@
    }
   }
  },
- "9148463612072": {
-  "title": "Pokemon: Journey Together REGULAR Booster Box",
-  "handle": "pokemon-journey-together-regular-booster-box",
-  "image": "https://cdn.shopify.com/s/files/1/0653/5646/4296/files/1_fdca5363-8ca7-4a94-a2d2-1203ed858b2c.jpg?v=1760023130",
-  "variants": {
-   "54076859318440": {
-    "title": "Default Title",
-    "available": true,
-    "price": "184.99"
-   }
-  }
- },
  "10305072038056": {
   "title": "Pokemon: Japanese 30th Celebration Booster Pack",
   "handle": "pokemon-30th-celebration-japanese-booster-pack",
@@ -11384,6 +11372,18 @@
     "title": "Default Title",
     "available": false,
     "price": "164.99"
+   }
+  }
+ },
+ "9148463612072": {
+  "title": "Pokemon: Journey Together REGULAR Booster Box",
+  "handle": "pokemon-journey-together-regular-booster-box",
+  "image": "https://cdn.shopify.com/s/files/1/0653/5646/4296/files/1_fdca5363-8ca7-4a94-a2d2-1203ed858b2c.jpg?v=1760023130",
+  "variants": {
+   "54076859318440": {
+    "title": "Default Title",
+    "available": false,
+    "price": "184.99"
    }
   }
  },
