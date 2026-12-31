@@ -29226,7 +29226,7 @@
   "variants": {
    "55468949569854": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "284.99"
    }
   }
@@ -33188,18 +33188,6 @@
     "title": "Default Title",
     "available": true,
     "price": "151.99"
-   }
-  }
- },
- "12860738339134": {
-  "title": "CGC AUTH AUTO 10 Mick Foley SIGNED The Boulder, Ready to Rumble 13/54 Foil MTG",
-  "handle": "ebay-940159675768",
-  "image": "https://cdn.shopify.com/s/files/1/0722/8951/7886/files/57_2b800c35-50d9-427c-8211-330022a66072.jpg?v=1798116639",
-  "variants": {
-   "55465155002686": {
-    "title": "Default Title",
-    "available": false,
-    "price": "132.99"
    }
   }
  },
