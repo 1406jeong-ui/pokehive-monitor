@@ -6,7 +6,7 @@
   "variants": {
    "68437927231670": {
     "title": "Default Title",
-    "available": true,
+    "available": false,
     "price": "19.99"
    }
   }
