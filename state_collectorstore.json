@@ -35,18 +35,6 @@
    }
   }
  },
- "8776246001832": {
-  "title": "Pokemon: Scarlet & Violet Prismatic Evolutions Elite Trainer Box",
-  "handle": "pokemon-scarlet-violet-prismatic-evolutions-elite-trainer-box",
-  "image": "https://cdn.shopify.com/s/files/1/0653/5646/4296/files/pokemon-scarlet-violet-prismatic-evolutions-elite-trainer-box-944806.png?v=1737025268",
-  "variants": {
-   "51120892444840": {
-    "title": "Default Title",
-    "available": true,
-    "price": "149.99"
-   }
-  }
- },
  "9622307504296": {
   "title": "Pokemon: 30th Celebration Elite Trainer Box",
   "handle": "pokemon-30th-celebration-elite-trainer-box",
@@ -11384,6 +11372,18 @@
     "title": "Default Title",
     "available": false,
     "price": "184.99"
+   }
+  }
+ },
+ "8776246001832": {
+  "title": "Pokemon: Scarlet & Violet Prismatic Evolutions Elite Trainer Box",
+  "handle": "pokemon-scarlet-violet-prismatic-evolutions-elite-trainer-box",
+  "image": "https://cdn.shopify.com/s/files/1/0653/5646/4296/files/pokemon-scarlet-violet-prismatic-evolutions-elite-trainer-box-944806.png?v=1737025268",
+  "variants": {
+   "51120892444840": {
+    "title": "Default Title",
+    "available": false,
+    "price": "149.99"
    }
   }
  },
