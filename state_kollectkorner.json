@@ -6,12 +6,12 @@
   "variants": {
    "55093710782748": {
     "title": "Kid/Killer",
-    "available": false,
+    "available": true,
     "price": "34.99"
    },
    "55093710815516": {
     "title": "Rayleigh/ Shakuyaku",
-    "available": false,
+    "available": true,
     "price": "34.99"
    }
   }
