@@ -751,7 +751,7 @@
    "53224169767080": {
     "title": "Default Title",
     "available": true,
-    "price": "9.49"
+    "price": "9.99"
    }
   }
  },
@@ -10531,7 +10531,7 @@
    "55834213843112": {
     "title": "Default Title",
     "available": false,
-    "price": "19.99"
+    "price": "24.99"
    }
   }
  },
@@ -11443,7 +11443,7 @@
    "55809479540904": {
     "title": "Default Title",
     "available": true,
-    "price": "17.99"
+    "price": "23.99"
    }
   }
  },
@@ -13399,7 +13399,7 @@
    "55311833923752": {
     "title": "Default Title",
     "available": false,
-    "price": "12.99"
+    "price": "18.99"
    }
   }
  },
@@ -13411,7 +13411,7 @@
    "68407834345640": {
     "title": "Default Title",
     "available": false,
-    "price": "6.99"
+    "price": "10.99"
    }
   }
  },
